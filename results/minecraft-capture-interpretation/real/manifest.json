@@ -1,0 +1,54 @@
+{
+  "admission-mask.png": {
+    "bytes": 169,
+    "sha256": "13c468e653a69c42557fa28a82476a7e181916a7e414221b76e2c77a967b0f4c"
+  },
+  "calibration.json": {
+    "bytes": 4432,
+    "sha256": "c05f611213b2e41d2d79ead447c950ab926293a77d11670511d92d48c2f8c7a4"
+  },
+  "camera.json": {
+    "bytes": 603,
+    "sha256": "0fb767ce2816eb0de9092f69119d3578a838869a90c7c075d6628db90aab89c9"
+  },
+  "capture-context.json": {
+    "bytes": 761,
+    "sha256": "18a0d7d21e752f03824fe51d97a79d4f006915ea14dc424fd893ae53fd4b246d"
+  },
+  "interpretation.json": {
+    "bytes": 7123,
+    "sha256": "b4652d8ceeb8c30125a94325a33f4a5971179b1ebadba53d10abd2f09aee3a06"
+  },
+  "observations.json": {
+    "bytes": 214884,
+    "sha256": "600f670d03a15d2a30c6eb0c0b22e08fa95c60f786f61532acfc098fce5ab479"
+  },
+  "original.png": {
+    "bytes": 26755,
+    "sha256": "56289b633a833f4bd47c7d53621d3d20d0c29e370d7792c31dcaa310187a4b13"
+  },
+  "pixels.jsonl": {
+    "bytes": 783304,
+    "sha256": "9428b437a3aca586d317ce5e81b7127d53af43f84c3903b4e122feb6f1520924"
+  },
+  "raw-crop.png": {
+    "bytes": 535,
+    "sha256": "c3b09b6c28e1ae3c2a360581ef468965705cfc44e96859c3d4d1adf6c04be3bb"
+  },
+  "reconstruction.json": {
+    "bytes": 3762,
+    "sha256": "e66f3372deba328498c8e545bc6d5ba2e164474cc28ffc3316887c02020823f0"
+  },
+  "result.json": {
+    "bytes": 11348,
+    "sha256": "67e710c3877c5a5ab2e3513d9a6faf82cbe6f5c1bb76edec2cef7b882439f47d"
+  },
+  "solver.stderr.txt": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "solver.stdout.txt": {
+    "bytes": 4,
+    "sha256": "79c249c41246912b018ddd2ca39cff4a39b62545990b2eea828cff67ab5aa043"
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "base_commit": "0098f672b4796066420c1ad638354f5783bfa941",
+  "files": {
+    ".gitattributes": {
+      "bytes": 264,
+      "git_blob_sha1": "c26fac4c190ffa909d0b81ca17b70e196818c7cc",
+      "sha256": "f9e4aa6f5cca4f7e4b014d842d80d442c74af54b37a5fb298caffea3ddd053f5"
+    },
+    "CMakeLists.txt": {
+      "bytes": 12866,
+      "git_blob_sha1": "0dff7c32c0051581cc9baff8b0bc70adc5280598",
+      "sha256": "6b510fab4ce64a4d65de69bf9d8467706c88362431546ea12d846054154c3c29"
+    },
+    "CMakePresets.json": {
+      "bytes": 1763,
+      "git_blob_sha1": "03f6302c00ae570853403d5f04763f042523e14c",
+      "sha256": "1055339d87a68d13eec22cf8578543bb1259bd94c99c272842a3c0cfe297b16e"
+    },
+    "README.md": {
+      "bytes": 9791,
+      "git_blob_sha1": "360afd3a95ade2d77ebeeec981abfef95524319a",
+      "sha256": "13a2d393df44ec72a4bf667ba44a8ab4670d517b40ca8a32137a08f30e9009ec"
+    },
+    "apps/reconstruct/input.cpp": {
+      "bytes": 13507,
+      "git_blob_sha1": "60334ecbf2784af45d1482002f925cdc7ab763a4",
+      "sha256": "22b2f809c55f01a4f2f507cb2d86a27f2445da3c8e5aec327aaf18d6fe8ca49b"
+    },
+    "apps/reconstruct/input.hpp": {
+      "bytes": 1058,
+      "git_blob_sha1": "d9cc798a15b62a00f249858179ccd79c51979681",
+      "sha256": "74388e390bc679795ae7c3a6bbe0a1d0788a82c81a8d404e2b901a9152ddfd93"
+    },
+    "apps/reconstruct/observations.cpp": {
+      "bytes": 5973,
+      "git_blob_sha1": "acba7da67fdeb1a8f4b5b9c81648127e676390ba",
+      "sha256": "cbe5618c860e649637a1a08f11042ec552fdf36e2b36a84508f836306cf54ff7"
+    },
+    "docs/minecraft-capture-compatibility.md": {
+      "bytes": 15768,
+      "git_blob_sha1": "d38d8bf274642124686a00944204f1310c738067",
+      "sha256": "fcd67eaeaa26d91d907eda8118dd0602dbc1fa7438e6e94a5a361aa0eaaee026"
+    },
+    "docs/minecraft-capture-interpretation.md": {
+      "bytes": 10341,
+      "git_blob_sha1": "aba1dfd9a61a51f4f4cab6e15ee91830f6510b9a",
+      "sha256": "7045fb148e4c11851f9ed963cf947a25c0134c51f737322de44082d98527bef5"
+    },
+    "examples/minecraft-capture/README.md": {
+      "bytes": 2432,
+      "git_blob_sha1": "107be30ab78fa9c569926eba820e6049a3d5324e",
+      "sha256": "7ed39808783347b1174571e427528ae67bd7093b0a7522b3c208eae676d21eb1"
+    },
+    "examples/minecraft-capture/first-real/README.md": {
+      "bytes": 1034,
+      "git_blob_sha1": "5a2ccf53bdb473f2a3ae7c4e374fad38b6352e4e",
+      "sha256": "03be46d1799bfb011344fa7acb998d4dab1a02b8a1b181c4121c9393c13b224d"
+    },
+    "examples/minecraft-capture/first-real/calibration.json": {
+      "bytes": 4432,
+      "git_blob_sha1": "582454b633f8dca81e9aa92a762faa7360990117",
+      "sha256": "c05f611213b2e41d2d79ead447c950ab926293a77d11670511d92d48c2f8c7a4"
+    },
+    "examples/minecraft-capture/first-real/camera.json": {
+      "bytes": 603,
+      "git_blob_sha1": "0bd98afc91ac029a22b9da339b5c7a97e0b3c5b1",
+      "sha256": "0fb767ce2816eb0de9092f69119d3578a838869a90c7c075d6628db90aab89c9"
+    },
+    "examples/minecraft-capture/first-real/capture-context.json": {
+      "bytes": 761,
+      "git_blob_sha1": "239dd38be8958b6f9f6cd1dbff0ee6a5110783e0",
+      "sha256": "18a0d7d21e752f03824fe51d97a79d4f006915ea14dc424fd893ae53fd4b246d"
+    },
+    "examples/minecraft-capture/first-real/original.png": {
+      "bytes": 26755,
+      "git_blob_sha1": "61b622473657e05c1bf65db01f83cfe015c154a2",
+      "sha256": "56289b633a833f4bd47c7d53621d3d20d0c29e370d7792c31dcaa310187a4b13"
+    },
+    "examples/minecraft-capture/kit/data-pack/data/mcr/function/camera_on.mcfunction": {
+      "bytes": 56,
+      "git_blob_sha1": "17b3a0c1dee8e785648cf65aee15bad1388c9021",
+      "sha256": "b35fcb33c89c0a3e85468b463ac21b94c6d6a833f80c20b5c84e31cccd68e960"
+    },
+    "examples/minecraft-capture/kit/data-pack/data/mcr/function/tick.mcfunction": {
+      "bytes": 68,
+      "git_blob_sha1": "e69195cea6dd385840ca9ee05744de8ceae010f1",
+      "sha256": "448b4f29a1802b3ee324ed1b428a5e64a5d403470fafd3b6aad1a380f2e395bc"
+    },
+    "examples/minecraft-capture/kit/manifest.json": {
+      "bytes": 3588,
+      "git_blob_sha1": "676122393ef3c647bc197440da48464115718229",
+      "sha256": "d093334b7550def243ea2d7adcd7d5abce304107e649d1068cce0dd2b65acfbe"
+    },
+    "examples/minecraft-capture/kit/mcr-capture-scene-1.21.1.zip": {
+      "bytes": 1868,
+      "git_blob_sha1": "0b13c4f450fc6ea82d25e35d6e96257f04b5c067",
+      "sha256": "229b06f23bf234468d2046f5af303b13c0fd840b531a97af3dffa261cb72fe27"
+    },
+    "results/minecraft-capture-interpretation/README.md": {
+      "bytes": 2130,
+      "git_blob_sha1": "e4d1ec40ba7a27b29533a573ed220fd3eeec7e69",
+      "sha256": "02ccf3e0888ede1f51391100b901c1090dce65a2a17adab44914eaa925a7b4f8"
+    },
+    "results/minecraft-capture-interpretation/build-configure.log": {
+      "bytes": 152,
+      "git_blob_sha1": "8eab6dcbcd4d3b4ada58ad52a1b825cb256de0fa",
+      "sha256": "0a2564627673fc731c3044c6ac1c852667d1cb09a1477548edef447f88d66723"
+    },
+    "results/minecraft-capture-interpretation/build-final.log": {
+      "bytes": 22,
+      "git_blob_sha1": "964c94da09cb08da83122b6981346c45baa80fca",
+      "sha256": "8c35b1682f73592d30612d7b0fabdb384fcfff35cb5a076cb48b85b1368aa794"
+    },
+    "results/minecraft-capture-interpretation/build-identity.json": {
+      "bytes": 1188,
+      "git_blob_sha1": "0308ba0c59d2939e2e229cdb558bbaaadeafc6a5",
+      "sha256": "3d9054889cecee884f8d4ff53dd63f57bfe367bfdaab1eea7c886893e31c4bfd"
+    },
+    "results/minecraft-capture-interpretation/build.log": {
+      "bytes": 1520,
+      "git_blob_sha1": "ad04a403e6fee89c37edda35867301af1a02195e",
+      "sha256": "dd42a1d28b8d3812bdf9c97270fa2dd95360c141c49df07f67ce232d1f086ae1"
+    },
+    "results/minecraft-capture-interpretation/capture-kit-validation.json": {
+      "bytes": 26931,
+      "git_blob_sha1": "c0a33788a8d3db3d0150441f891777b08dc1f233",
+      "sha256": "28aff92d6417f9a4b5919cc2f21bb3a662276c3522e3d6ede72dd2fd7e7af6af"
+    },
+    "results/minecraft-capture-interpretation/ctest-final.log": {
+      "bytes": 332,
+      "git_blob_sha1": "61227954786395242ae76b4eb8217a0dce929e12",
+      "sha256": "cd680314094b2e1812581d36883dcb626021a0680e06b868f0a88a327edb9040"
+    },
+    "results/minecraft-capture-interpretation/ctest-final.xml": {
+      "bytes": 635,
+      "git_blob_sha1": "3f5443bcccdeab1fcbdc0b78b4495fcd29ee43c4",
+      "sha256": "e3e612f3ae75244bb5f3d8f281b0dbbadf99ef7eaa91eb14bffef2360539c92b"
+    },
+    "results/minecraft-capture-interpretation/ctest.log": {
+      "bytes": 2127,
+      "git_blob_sha1": "f3622a8c92da6715eb29a1db9732141366b3dd98",
+      "sha256": "1aacc0bd9b2bafb7cc7d2139459f80f524b04277460367d6c676ec199eea0e5c"
+    },
+    "results/minecraft-capture-interpretation/ctest.xml": {
+      "bytes": 7421,
+      "git_blob_sha1": "8531c41932585363144eb5a9e70e4d382e0de8bc",
+      "sha256": "d3bf6d681aa6e6854d22cc8bff314991d7f757ac1fec500e14a9f8f3c148aa88"
+    },
+    "results/minecraft-capture-interpretation/exact-png-validation.json": {
+      "bytes": 17885,
+      "git_blob_sha1": "47765b10bf4c84f9f3ca5322b7d195fe222838cc",
+      "sha256": "37a3c629a5345d5d52af8ee5a699cd9d735f7bcacaa0ca2fe1bc01ad1a347eda"
+    },
+    "results/minecraft-capture-interpretation/real/admission-mask.png": {
+      "bytes": 169,
+      "git_blob_sha1": "1ea4d18f4f20fc7b61b340204d4e1c0a1f6f6000",
+      "sha256": "13c468e653a69c42557fa28a82476a7e181916a7e414221b76e2c77a967b0f4c"
+    },
+    "results/minecraft-capture-interpretation/real/calibration.json": {
+      "bytes": 4432,
+      "git_blob_sha1": "582454b633f8dca81e9aa92a762faa7360990117",
+      "sha256": "c05f611213b2e41d2d79ead447c950ab926293a77d11670511d92d48c2f8c7a4"
+    },
+    "results/minecraft-capture-interpretation/real/camera.json": {
+      "bytes": 603,
+      "git_blob_sha1": "0bd98afc91ac029a22b9da339b5c7a97e0b3c5b1",
+      "sha256": "0fb767ce2816eb0de9092f69119d3578a838869a90c7c075d6628db90aab89c9"
+    },
+    "results/minecraft-capture-interpretation/real/capture-context.json": {
+      "bytes": 761,
+      "git_blob_sha1": "239dd38be8958b6f9f6cd1dbff0ee6a5110783e0",
+      "sha256": "18a0d7d21e752f03824fe51d97a79d4f006915ea14dc424fd893ae53fd4b246d"
+    },
+    "results/minecraft-capture-interpretation/real/interpretation.json": {
+      "bytes": 7123,
+      "git_blob_sha1": "e0f651c35d1083d067ea56ad2251d5f9346a0678",
+      "sha256": "b4652d8ceeb8c30125a94325a33f4a5971179b1ebadba53d10abd2f09aee3a06"
+    },
+    "results/minecraft-capture-interpretation/real/manifest.json": {
+      "bytes": 1669,
+      "git_blob_sha1": "1e95a2d5e091a8d733ce6cdcbc1ee61203a50a0e",
+      "sha256": "db5613d77dcdf10c19ede054dc82802edec30c2077a06504c299bf4588a4d1ff"
+    },
+    "results/minecraft-capture-interpretation/real/observations.json": {
+      "bytes": 214884,
+      "git_blob_sha1": "0c6026168ebe82383d10a04d9b87630d53b41eac",
+      "sha256": "600f670d03a15d2a30c6eb0c0b22e08fa95c60f786f61532acfc098fce5ab479"
+    },
+    "results/minecraft-capture-interpretation/real/original.png": {
+      "bytes": 26755,
+      "git_blob_sha1": "61b622473657e05c1bf65db01f83cfe015c154a2",
+      "sha256": "56289b633a833f4bd47c7d53621d3d20d0c29e370d7792c31dcaa310187a4b13"
+    },
+    "results/minecraft-capture-interpretation/real/pixels.jsonl": {
+      "bytes": 783304,
+      "git_blob_sha1": "eaa92df4f963782c60005902955353473bcc9cee",
+      "sha256": "9428b437a3aca586d317ce5e81b7127d53af43f84c3903b4e122feb6f1520924"
+    },
+    "results/minecraft-capture-interpretation/real/raw-crop.png": {
+      "bytes": 535,
+      "git_blob_sha1": "7b06f5bc8a3f360611ee7feb451442ff8b875ebb",
+      "sha256": "c3b09b6c28e1ae3c2a360581ef468965705cfc44e96859c3d4d1adf6c04be3bb"
+    },
+    "results/minecraft-capture-interpretation/real/reconstruction.json": {
+      "bytes": 3762,
+      "git_blob_sha1": "aeadfa4f31e83a57109fd62ec759126c5e1f5d6e",
+      "sha256": "e66f3372deba328498c8e545bc6d5ba2e164474cc28ffc3316887c02020823f0"
+    },
+    "results/minecraft-capture-interpretation/real/result.json": {
+      "bytes": 11348,
+      "git_blob_sha1": "2b7b23cead4c56aef70d5391ee7fa4be0ed0d31a",
+      "sha256": "67e710c3877c5a5ab2e3513d9a6faf82cbe6f5c1bb76edec2cef7b882439f47d"
+    },
+    "results/minecraft-capture-interpretation/real/solver.stderr.txt": {
+      "bytes": 0,
+      "git_blob_sha1": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/minecraft-capture-interpretation/real/solver.stdout.txt": {
+      "bytes": 4,
+      "git_blob_sha1": "501c3aca5c101bcf366a1a4f0edadb564a7dd4d1",
+      "sha256": "79c249c41246912b018ddd2ca39cff4a39b62545990b2eea828cff67ab5aa043"
+    },
+    "results/minecraft-capture-interpretation/validation.json": {
+      "bytes": 19379,
+      "git_blob_sha1": "05d966b6239b9a1c323713de50cabe9199716cd5",
+      "sha256": "5b8c0370f13d0d4e4f1f408bbba5386208067b3f37bd7e141190a16c42eacc8d"
+    },
+    "results/minecraft-first-capture-review/color-frequencies.csv": {
+      "bytes": 1533,
+      "git_blob_sha1": "b949eeff64e8dac09fe72ec90d18dc766d892172",
+      "sha256": "25fa8a35e5ca4daf8cf89c28f80449c020357bb3604ef218e9c4f30445f0bd5f"
+    },
+    "results/minecraft-first-capture-review/committed-camera.json": {
+      "bytes": 595,
+      "git_blob_sha1": "6f178c7ec1ecb4a3a1e67a74c87a5fe634285d1c",
+      "sha256": "7af6b3dbe6cd608899f92c4f064204afe23cb4daf0e6b5cb798c7b5f920e70fd"
+    },
+    "results/minecraft-first-capture-review/committed-capture.json": {
+      "bytes": 482,
+      "git_blob_sha1": "5d7f005983839b7a526045fc590e3bb9392f649f",
+      "sha256": "81caf215fe651bd4864ae759253be13a2e4516ca8750a41e123b6bf80008724d"
+    },
+    "results/minecraft-first-capture-review/committed-truth.json": {
+      "bytes": 314,
+      "git_blob_sha1": "04d35a76136b5e2055eb6328744d2129b75473c4",
+      "sha256": "62c7fbc9437f24f4771aa14e36da4b51a5b9e565cf922de4545c73c3e3c59484"
+    },
+    "results/minecraft-first-capture-review/diagnostic/boundary-mask.png": {
+      "bytes": 165,
+      "git_blob_sha1": "0ec06277b85a3fcae9495a0a60b52a0d15195c0f",
+      "sha256": "e889a2492fcee1267a078571f11ba1bf1f8ed2f76e21faed9280366a3be3a22d"
+    },
+    "results/minecraft-first-capture-review/diagnostic/camera.json": {
+      "bytes": 595,
+      "git_blob_sha1": "6f178c7ec1ecb4a3a1e67a74c87a5fe634285d1c",
+      "sha256": "7af6b3dbe6cd608899f92c4f064204afe23cb4daf0e6b5cb798c7b5f920e70fd"
+    },
+    "results/minecraft-first-capture-review/diagnostic/comparison.png": {
+      "bytes": 766,
+      "git_blob_sha1": "c155740cbdd6b737aac700fc6523d5c72fe58de5",
+      "sha256": "300ee3d258b922c2c8b457b726d7238998404d83a2a51e89efcf901cff6bd2b1"
+    },
+    "results/minecraft-first-capture-review/diagnostic/expected-from-truth.png": {
+      "bytes": 188,
+      "git_blob_sha1": "74bf0d7e4edc64714377900a7a886e667e9e133c",
+      "sha256": "755c67cb1ec2864fff9d7e05f5f11431e95460b6b6cdaefa4d56fba3d7edc147"
+    },
+    "results/minecraft-first-capture-review/diagnostic/manifest.json": {
+      "bytes": 704,
+      "git_blob_sha1": "798c53c436616c49c58cd692ef786617713a5846",
+      "sha256": "52fabc6b701d276c27d44343d3e8063252643dc30434b9cac76da07d5cc41a8f"
+    },
+    "results/minecraft-first-capture-review/diagnostic/overlay.png": {
+      "bytes": 136,
+      "git_blob_sha1": "cbf2299841dc570e78ccd9a27b1ee927fe2913fb",
+      "sha256": "2d56c5cb73249c671fbc26ae916485ba2f5877d7c99f83ca96966d6844bdca6f"
+    },
+    "results/minecraft-first-capture-review/diagnostic/pixels.tsv": {
+      "bytes": 265046,
+      "git_blob_sha1": "0a84fa59454ee8a140c89615b8559c9f4569a1cb",
+      "sha256": "0ea0b5c64e43425c4e6394263017c07c8545005f1a9112f996edd0124f172bfc"
+    },
+    "results/minecraft-first-capture-review/diagnostic/raw-crop.png": {
+      "bytes": 535,
+      "git_blob_sha1": "7b06f5bc8a3f360611ee7feb451442ff8b875ebb",
+      "sha256": "c3b09b6c28e1ae3c2a360581ef468965705cfc44e96859c3d4d1adf6c04be3bb"
+    },
+    "results/minecraft-first-capture-review/diagnostic/report.json": {
+      "bytes": 6485,
+      "git_blob_sha1": "aae31c01f9cf6ecac4e24991ef7f548468e8a05c",
+      "sha256": "4824d41a255c75ee90f977f81e95edc51c1d080015bca1a62abe20382115aa3d"
+    },
+    "results/minecraft-first-capture-review/evidence-manifest.json": {
+      "bytes": 3052,
+      "git_blob_sha1": "0880ff7d79e9b4bd62d4261558fafafb05a68b2a",
+      "sha256": "59261fe4b342a838b4de2da3ff952e5ad86186b903d6ddfc8bcc99492129ee6c"
+    },
+    "results/minecraft-first-capture-review/execution.json": {
+      "bytes": 1529,
+      "git_blob_sha1": "70f5bbe580ada6c0ffe1a54d3520579b8986b703",
+      "sha256": "e6ec06bb4d10a400a4c2655a498c14d74a70d8ff9651553a61555f080fc3163c"
+    },
+    "results/minecraft-first-capture-review/first-real-capture-review.md": {
+      "bytes": 10451,
+      "git_blob_sha1": "7e0ec91073064bebfe8e4941a89cb93dd76c0873",
+      "sha256": "9281e51092ead2bdcb2560780ea56e17d608902c37114fde3c604bea18c8523a"
+    },
+    "results/minecraft-first-capture-review/interpretation-policy-before-inference.json": {
+      "bytes": 517,
+      "git_blob_sha1": "890a81b07034048a80b391a22ee356c1ae0dda38",
+      "sha256": "50690a97e074dbaf1ddb969201b3bd5c2dd41dde102d1932edc2d33f7bcdb951"
+    },
+    "results/minecraft-first-capture-review/minecraft-first-capture-boundaries.png": {
+      "bytes": 165,
+      "git_blob_sha1": "0ec06277b85a3fcae9495a0a60b52a0d15195c0f",
+      "sha256": "e889a2492fcee1267a078571f11ba1bf1f8ed2f76e21faed9280366a3be3a22d"
+    },
+    "results/minecraft-first-capture-review/minecraft-first-capture-comparison.png": {
+      "bytes": 766,
+      "git_blob_sha1": "c155740cbdd6b737aac700fc6523d5c72fe58de5",
+      "sha256": "300ee3d258b922c2c8b457b726d7238998404d83a2a51e89efcf901cff6bd2b1"
+    },
+    "results/minecraft-first-capture-review/minecraft-first-capture-evidence.zip": {
+      "bytes": 114198,
+      "git_blob_sha1": "bd267458618e6bdf8cf30b76db58ecd5aba3b018",
+      "sha256": "23ac8f6f66e94be5d4ec2ea207a3e4eb5b498c81156ef03c0aa15e36ee87790f"
+    },
+    "results/minecraft-first-capture-review/minecraft-first-capture-overlay.png": {
+      "bytes": 136,
+      "git_blob_sha1": "cbf2299841dc570e78ccd9a27b1ee927fe2913fb",
+      "sha256": "2d56c5cb73249c671fbc26ae916485ba2f5877d7c99f83ca96966d6844bdca6f"
+    },
+    "results/minecraft-first-capture-review/minecraft-first-capture-review.png": {
+      "bytes": 66477,
+      "git_blob_sha1": "0635bc955ab22130fdd46881f56cd600d6776f81",
+      "sha256": "690040a7973757db00ee822c145b010e6b3f71004b720a9cea2783db803fac96"
+    },
+    "results/minecraft-first-capture-review/original-minecraft-f2.png": {
+      "bytes": 26755,
+      "git_blob_sha1": "61b622473657e05c1bf65db01f83cfe015c154a2",
+      "sha256": "56289b633a833f4bd47c7d53621d3d20d0c29e370d7792c31dcaa310187a4b13"
+    },
+    "results/minecraft-first-capture-review/supplementary-analysis.json": {
+      "bytes": 6088,
+      "git_blob_sha1": "484d28b641009a76970b71d37b05aead871cf80e",
+      "sha256": "feeb1445579fa0bd343b00a090adcbc27eaf56959f9e90145947fbdb8f651a47"
+    },
+    "results/minecraft-first-capture-review/teleport-source-review.json": {
+      "bytes": 1325,
+      "git_blob_sha1": "98f9108f0d5ac9aa98afff70d44b29c085e8c01d",
+      "sha256": "376622ee7de4ca29e585e22c0af4fe9ee44a8bf0d0c86a1f68a7411c3bf9b337"
+    },
+    "tests/capture/test_capture.py": {
+      "bytes": 12474,
+      "git_blob_sha1": "527faab7f4ae617ce9ed67a9d81952cb6c11752d",
+      "sha256": "8d925774d43e1c13bab140ff5b2643a0f1f5657d3469cb76463e0f85986c2fe2"
+    },
+    "tests/capture/test_interpretation.py": {
+      "bytes": 14403,
+      "git_blob_sha1": "550e0811c86fc17d35c6ccd4aaf037be0600c36b",
+      "sha256": "14e2e2a30feea0e9913ea90554e29bfd74bad376a6bdc43dba330aa3dace4cb7"
+    },
+    "tools/build_minecraft_capture_kit.py": {
+      "bytes": 5770,
+      "git_blob_sha1": "d4c6011105cdb876ca3f2cdf7850dddbb9a4ab5e",
+      "sha256": "4f1d55f8656695d73d03abf2e533e0b44468aa88fd80d91ad5a5b17ee9cf126b"
+    },
+    "tools/reconstruct_capture.py": {
+      "bytes": 10541,
+      "git_blob_sha1": "4470af41cc61eb5878dffaa0d6e7eb2698db97e7",
+      "sha256": "378be184d57d3f7e7ec8f229d55c6101841058a015fdf7061c318b25f5b2aa0e"
+    }
+  }
+}

@@ -19,6 +19,8 @@ struct Pixels {
     unsigned width, height;
     std::vector<PixelLabel> labels; // PNG top-to-bottom, left-to-right
 };
+struct Observation { unsigned column, row; PixelLabel label; };
+[[nodiscard]] std::vector<Observation> read_observations(const std::filesystem::path&, const Input&);
 [[nodiscard]] Input read_metadata(const std::filesystem::path&);
 [[nodiscard]] Pixels read_png(const std::filesystem::path&, const Input&);
 [[nodiscard]] Ray pixel_ray(const Input&, unsigned column, unsigned png_row);

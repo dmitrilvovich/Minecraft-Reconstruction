@@ -53,7 +53,8 @@ def run(binary, evidence):
                     actual.append((*map(int,match.groups()[:3]),match[4],match[5]))
             expected=[(*b['game_position'],'stone' if palette=='mixed' and b['state']=='top_slab' else 'oak','top' if b['state']=='top_slab' else 'bottom') for b in blocks if b['state']!='air']
             check(palette+' commands match truth positions/materials',actual==expected)
-        check('correct 1.21 singular function paths and camera lock',json_read(kit/'data-pack/data/minecraft/tags/function/tick.json')=={'values':['mcr:tick']} and (functions/'tick.mcfunction').read_text()=='execute as @a[tag=mcr_capture] run teleport @s 1 79.38 14 180 0\n')
+        check('correct 1.21 singular function paths and decimal camera lock',json_read(kit/'data-pack/data/minecraft/tags/function/tick.json')=={'values':['mcr:tick']} and (functions/'tick.mcfunction').read_text()=='execute as @a[tag=mcr_capture] run teleport @s 1.0 79.38 14.0 180 0\n')
+        check('camera_on also avoids integer centering',(functions/'camera_on.mcfunction').read_text()=='tag @s add mcr_capture\nteleport @s 1.0 79.38 14.0 180 0\n')
         resource=kit/'resource-pack/assets/minecraft/models/block'
         for mat in ('oak','stone'):
             for suffix,lo,hi in (('',0,8),('_top',8,16)):

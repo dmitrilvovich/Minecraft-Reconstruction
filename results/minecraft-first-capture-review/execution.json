@@ -1,0 +1,30 @@
+{
+  "published_commit": "0098f672b4796066420c1ad638354f5783bfa941",
+  "local_tree_matches_published_tree": "8b26a999a36b29d58359d8867ae897b208a511db",
+  "source_sha256": {
+    "tools/capture_diagnostic.py": "41a6139260b41031343bc31dc845addf8c1fd6989bbbd47878bbbaabe71d083c",
+    "tools/capture_common.py": "1de4010f80e59bfcedc4a5ff689ed747636df8e11df661251d3288e8187768ce",
+    "examples/minecraft-capture/kit/capture.json": "81caf215fe651bd4864ae759253be13a2e4516ca8750a41e123b6bf80008724d",
+    "examples/minecraft-capture/kit/camera.json": "7af6b3dbe6cd608899f92c4f064204afe23cb4daf0e6b5cb798c7b5f920e70fd",
+    "examples/minecraft-capture/kit/truth.json": "62c7fbc9437f24f4771aa14e36da4b51a5b9e565cf922de4545c73c3e3c59484"
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "tools/capture_diagnostic.py",
+    "--image",
+    "/workspace/scratch/a0047ede67b7/upload/2026-10-28_21.26.42.png",
+    "--capture",
+    "examples/minecraft-capture/kit/capture.json",
+    "--camera",
+    "examples/minecraft-capture/kit/camera.json",
+    "--truth",
+    "examples/minecraft-capture/kit/truth.json",
+    "--output-dir",
+    "/workspace/scratch/a0047ede67b7/real-capture-2026-10-28/diagnostic"
+  ],
+  "exit_code": 1,
+  "stdout": "REQUIRES_INTERPRETATION\n",
+  "stderr": "",
+  "palette": "split_material",
+  "actual_capture_provenance": "User-supplied original unmodified F2 screenshot; user reports /function mcr:setup_mixed. PNG cannot independently attest game version/settings."
+}

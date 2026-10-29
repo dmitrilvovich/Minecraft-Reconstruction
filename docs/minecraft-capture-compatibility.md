@@ -1,6 +1,11 @@
 # Controlled Minecraft capture compatibility
 
-**Status: capture-ready preparation, not yet validated with a Minecraft screenshot.**
+**Current status: first real screenshot processed by the separate [exploratory partial-observation path](minecraft-capture-interpretation.md). Independent real-game validation remains pending.**
+
+The original preparation evidence below is retained as historical validation.
+The current kit corrects integer X/Z teleport centering with `1.0` and `14.0`.
+**Do not use its future camera for the original screenshot:** that image uses
+`examples/minecraft-capture/first-real/camera.json`, with model eye `(0.5,1,14.5)`.
 Target: **unmodified Minecraft Java Edition 1.21.1**, with the authored resource
 and data packs below. This checkpoint does not establish compatibility with
 Bedrock, another Java version, shader mods or arbitrary screenshots. Larger-volume
@@ -10,8 +15,8 @@ executable and frozen references are unchanged.
 The [kit](../examples/minecraft-capture/kit/) builds a tiny known scene. The
 [diagnostic](../tools/capture_diagnostic.py) compares an actual PNG's unchanged
 samples against declared rays and truth, with explicit discrepancy categories.
-All committed screenshot-shaped fixtures are **independently rasterized synthetic
-images**, not captures from Minecraft. The [validation record](../results/minecraft-capture/README.md)
+The images under `fixtures/` are **independently rasterized synthetic images**.
+The user-provided actual F2 image is separately preserved under `first-real/`. The [validation record](../results/minecraft-capture/README.md)
 describes exactly what was executed here.
 
 ## What carries over, and what needs calibration
@@ -80,7 +85,7 @@ by eye. No truth file is passed to reconstruction.
 
 The setup switches the player to spectator, clears status effects, freezes the
 day/weather cycles, disables new mob spawning and sets clear noon. It tags the
-player so the tick function repeats `/teleport @s 1 79.38 14 180 0`. Wait several
+player so the tick function repeats `/teleport @s 1.0 79.38 14.0 180 0`. Wait several
 seconds after setup; do not move, scroll spectator speed, change pose or touch
 the mouse during capture. `/function mcr:camera_off` removes the lock.
 
@@ -179,10 +184,11 @@ existing executable can be invoked separately:
 
 That process receives no truth file. Its witness and supports remain subject to
 the accepted ambiguity semantics. The fixture handoff has been executed here for
-both palettes and checked against exhaustive enumeration. An unknown-color real
-capture must stop at diagnosis; no arbitrary screenshot is massaged into agreement.
+both palettes and checked against exhaustive enumeration. The exact PNG mode still rejects unknown colors. The separate
+[interpretation path](minecraft-capture-interpretation.md) explicitly calibrates
+appearance and omits uncertain rays; it does not change this exact-color contract.
 
-## Validation and single missing real-game step
+## Historical preparation validation (before the first real capture)
 
 The preparation tests use a separate forward triangle rasterizer in Minecraft
 world coordinates, a depth buffer and floating projection. The diagnostic uses
@@ -195,9 +201,9 @@ reproducibility. No solver, renderer, reference or research dataset is modified.
 The environment had Java 17, no configured Minecraft installation or graphical
 session; the target requires Java 21. Official client files were inspected as
 read-only research, not executed or redistributed. No authenticated game capture
-was available. **No actual Minecraft-generated screenshot was tested.**
+was available. **No actual Minecraft-generated screenshot was tested in that original preparation checkpoint.**
 
-The missing evidence step is one original F2 capture from this exact setup,
+At that checkpoint, the missing evidence step was one original F2 capture from this setup,
 with recorded version/settings, evaluated by this diagnostic. If every sample
 already meets the interface, run the unchanged solver on its raw crop and verify
 the witness. If sky/lightmap/edges differ, that first capture identifies the next

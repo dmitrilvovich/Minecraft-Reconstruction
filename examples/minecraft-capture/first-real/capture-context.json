@@ -1,0 +1,30 @@
+{
+  "schema": "mcr-capture-context-v1",
+  "minecraft_version": "Java Edition 1.21.1",
+  "source_width": 640,
+  "source_height": 480,
+  "crop": [
+    288,
+    208,
+    64,
+    64
+  ],
+  "world_to_model": {
+    "x": "2-X",
+    "y": "Y-80",
+    "z": "Z"
+  },
+  "world_eye": [
+    "3/2",
+    81,
+    "29/2"
+  ],
+  "teleport_tokens": [
+    "1",
+    "79.38",
+    "14"
+  ],
+  "camera_sha256": "0fb767ce2816eb0de9092f69119d3578a838869a90c7c075d6628db90aab89c9",
+  "source_image_sha256": "56289b633a833f4bd47c7d53621d3d20d0c29e370d7792c31dcaa310187a4b13",
+  "provenance": "Original user F2 capture of setup_mixed from 0098f672b4796066420c1ad638354f5783bfa941. Integer X/Z centering confirmed by Java 1.21.1 command-parser inspection; nominal eye only, no camera fit."
+}

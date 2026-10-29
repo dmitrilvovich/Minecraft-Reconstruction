@@ -216,4 +216,30 @@ Pixels read_png(const std::filesystem::path& path, const Input& input) {
 Ray pixel_ray(const Input& input, unsigned column, unsigned png_row) {
     return input.camera.pixel(static_cast<int>(column), input.camera.height-1-static_cast<int>(png_row));
 }
+
+std::vector<Observation> read_observations(const std::filesystem::path& path, const Input& input) {
+    const auto data = parse_json(read_file(path, 1024*1024));
+    const auto& root = object(data, {"schema","samples"}, "observations");
+    if (string(root.at("schema")) != "mcr-admitted-observations-v1" || !root.at("samples").is<Array>())
+        invalid("unsupported observations schema");
+    const auto& samples = root.at("samples").get<Array>();
+    if (samples.size() > static_cast<std::size_t>(input.camera.width*input.camera.height)) invalid("too many observations");
+    std::set<std::pair<unsigned,unsigned>> seen;
+    std::vector<Observation> result;
+    for (const auto& sample : samples) {
+        const auto& o = object(sample, {"column","row","label"}, "sample");
+        const auto column = integer(o.at("column")), row = integer(o.at("row"));
+        if (column < 0 || row < 0 || column >= input.camera.width || row >= input.camera.height) invalid("observation out of image bounds");
+        const auto c = static_cast<unsigned>(column), r = static_cast<unsigned>(row);
+        if (!seen.emplace(c,r).second) invalid("duplicate observation coordinate");
+        const auto name = string(o.at("label"));
+        PixelLabel label;
+        if (name == "background") label = PixelLabel::background;
+        else if (name == "stone") label = PixelLabel::stone;
+        else if (name == "oak") label = PixelLabel::oak;
+        else invalid("only admitted background/stone/oak observations allowed; omit unknown rays");
+        result.push_back({c,r,label});
+    }
+    return result;
+}
 } // namespace mcr::app

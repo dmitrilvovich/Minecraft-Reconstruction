@@ -1,10 +1,14 @@
 # Controlled capture kit — Java Edition 1.21.1
 
-**No image here is a Minecraft-generated screenshot.** The kit is ready for the
-first real capture; real-game compatibility has not yet been established.
+`first-real/original.png` is the first user-provided Minecraft F2 screenshot.
+Its [partial-observation reconstruction](../../docs/minecraft-capture-interpretation.md)
+is exploratory and uses a separate historical camera. The corrected kit applies
+to future captures. Independent real-game compatibility remains unvalidated.
 
 See the [complete setup and diagnostic guide](../../docs/minecraft-capture-compatibility.md).
 
+- `first-real/`: original mixed-material PNG, command-derived camera, capture
+  context and same-image exploratory appearance calibration.
 - `kit/`: reproducible scene/data pack, flat slab resource pack, exact block map,
   two palette camera files, known truth, capture dimensions/crop and hash manifest.
 - `fixtures/ideal-synthetic.png`: independent forward triangle rasterization in

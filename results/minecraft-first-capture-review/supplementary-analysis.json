@@ -1,0 +1,276 @@
+{
+  "all_non_sky_full_frame_pixels_in_crop": true,
+  "analysis_only_empirical_color_groups": {
+    "meaning": "Image histogram groups only, not solver labels or a reusable classifier. No image is recolored and no inferred observations are passed to reconstruction. All pixels with blue=255 form the sky-like group; the only other colors are the listed two gray and two brown triplets.",
+    "oak_like": [
+      {
+        "count": 341,
+        "rgb": [
+          156,
+          109,
+          62
+        ]
+      },
+      {
+        "count": 171,
+        "rgb": [
+          158,
+          110,
+          63
+        ]
+      }
+    ],
+    "sky_like": {
+      "distinct_colors": 56,
+      "pixels": 3006
+    },
+    "stone_like": [
+      {
+        "count": 35,
+        "rgb": [
+          125,
+          125,
+          125
+        ]
+      },
+      {
+        "count": 543,
+        "rgb": [
+          126,
+          126,
+          126
+        ]
+      }
+    ]
+  },
+  "geometry_comparisons": {
+    "command_semantics_counterfactual": {
+      "boundary_warning_count": 802,
+      "colors_by_predicted_cell": {
+        "0": [
+          {
+            "count": 144,
+            "rgb": [
+              156,
+              109,
+              62
+            ]
+          }
+        ],
+        "1": [
+          {
+            "count": 200,
+            "rgb": [
+              126,
+              126,
+              126
+            ]
+          }
+        ],
+        "2": [
+          {
+            "count": 162,
+            "rgb": [
+              126,
+              126,
+              126
+            ]
+          },
+          {
+            "count": 16,
+            "rgb": [
+              125,
+              125,
+              125
+            ]
+          }
+        ],
+        "5": [
+          {
+            "count": 171,
+            "rgb": [
+              158,
+              110,
+              63
+            ]
+          },
+          {
+            "count": 27,
+            "rgb": [
+              156,
+              109,
+              62
+            ]
+          }
+        ],
+        "6": [
+          {
+            "count": 170,
+            "rgb": [
+              156,
+              109,
+              62
+            ]
+          }
+        ],
+        "7": [
+          {
+            "count": 181,
+            "rgb": [
+              126,
+              126,
+              126
+            ]
+          },
+          {
+            "count": 18,
+            "rgb": [
+              125,
+              125,
+              125
+            ]
+          }
+        ]
+      },
+      "empirical_group_confusion": {
+        "0->0": 3006,
+        "0->1": 1,
+        "1->1": 577,
+        "2->2": 512
+      },
+      "foreground_background_disagreements": 1,
+      "group_disagreements_outside_boundary_band": 0,
+      "mismatch_pixels": [
+        [
+          23,
+          23,
+          [
+            125,
+            125,
+            125
+          ],
+          0,
+          1
+        ]
+      ],
+      "model_eye": [
+        "1/2",
+        1,
+        "29/2"
+      ],
+      "oak_stone_disagreements": 0,
+      "predicted_counts": {
+        "0": 3007,
+        "1": 577,
+        "2": 512
+      },
+      "predicted_foreground_bbox": [
+        3,
+        13,
+        41,
+        50
+      ],
+      "total_group_disagreements": 1
+    },
+    "committed_metadata": {
+      "boundary_warning_count": 770,
+      "empirical_group_confusion": {
+        "0->0": 2631,
+        "0->1": 188,
+        "0->2": 171,
+        "1->0": 210,
+        "1->1": 371,
+        "2->0": 165,
+        "2->1": 19,
+        "2->2": 341
+      },
+      "foreground_background_disagreements": 734,
+      "group_disagreements_outside_boundary_band": 468,
+      "mismatch_pixels": "see confusion counts",
+      "model_eye": [
+        1,
+        1,
+        14
+      ],
+      "oak_stone_disagreements": 19,
+      "predicted_counts": {
+        "0": 2990,
+        "1": 581,
+        "2": 525
+      },
+      "predicted_foreground_bbox": [
+        12,
+        12,
+        51,
+        51
+      ],
+      "total_group_disagreements": 753
+    }
+  },
+  "image_recolored": false,
+  "new_code_implemented_or_published": false,
+  "observed_non_sky_bbox_crop_inclusive": [
+    3,
+    13,
+    41,
+    50
+  ],
+  "original_diagnostic": "REQUIRES_INTERPRETATION; 4096 unknown-color pixels; zero recognized labels",
+  "original_image_sha256": "56289b633a833f4bd47c7d53621d3d20d0c29e370d7792c31dcaa310187a4b13",
+  "original_png": {
+    "alpha": "all opaque; checked by committed decoder",
+    "camera_version_or_color_profile_metadata_present": false,
+    "chunks": [
+      "IHDR",
+      "IDAT",
+      "IEND"
+    ],
+    "color_type": 6,
+    "depth": 8,
+    "height": 480,
+    "interlace": false,
+    "width": 640
+  },
+  "palette": "split_material",
+  "reconstruction": {
+    "attempted": false,
+    "reason": "Exact RGB admission fails for every crop pixel. This is invalid observation encoding, not UNSAT.",
+    "solver_calls": 0,
+    "uniqueness_or_supported_domains": "not computed",
+    "witness": null
+  },
+  "repository_changed": false,
+  "schema": "mcr-real-capture-review-v1",
+  "single_residual": {
+    "actual_rgb": [
+      125,
+      125,
+      125
+    ],
+    "crop_pixel": [
+      23,
+      23
+    ],
+    "explanation": "Ideal ray touches x=1,y=3/2 stone edge with zero positive-length intersection. Raster edge coverage or tiny camera/projection floating differences can explain it; neither cause is isolated.",
+    "float_eye_sensitivity_demonstration": {
+      "above_ideal_by": "41943/8796093022208",
+      "caveat": "Analytical sensitivity check only. Full actual GPU matrices/eye position not recorded, no camera changed in the committed diagnostic.",
+      "computed_model_eye_y": "8796093064151/8796093022208",
+      "nominal_game_feet_double": 79.38,
+      "player_eye_height_float": 1.6200000047683716,
+      "same_one_ray_intersects_with_this_y": true
+    },
+    "full_frame_pixel": [
+      311,
+      231
+    ],
+    "ideal_prediction": "background",
+    "stone_model_cell": 2,
+    "tangent_parameter": "240/17",
+    "tangent_point": [
+      "1",
+      "3/2",
+      "13/34"
+    ]
+  }
+}

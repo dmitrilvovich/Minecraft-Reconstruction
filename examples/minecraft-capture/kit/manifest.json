@@ -24,8 +24,8 @@
       "sha256": "951cccefa7388f2d8b6bb197e96c46592c9b5feb33378b89e360bbc64caa3819"
     },
     "data-pack/data/mcr/function/camera_on.mcfunction": {
-      "bytes": 52,
-      "sha256": "b3b2a408a152ee9d23892a4cba5999f6bc155a5fc4871a55b3d28a36eec33736"
+      "bytes": 56,
+      "sha256": "b35fcb33c89c0a3e85468b463ac21b94c6d6a833f80c20b5c84e31cccd68e960"
     },
     "data-pack/data/mcr/function/setup_mixed.mcfunction": {
       "bytes": 693,
@@ -36,8 +36,8 @@
       "sha256": "63a6d8539e0d3c6fec597c165bd2246dcc08a377f66420b13507498672969ad1"
     },
     "data-pack/data/mcr/function/tick.mcfunction": {
-      "bytes": 64,
-      "sha256": "b463ab76aba16c9e3efb0fad4cfaf7c67030401bbf0a16efe9dddd5bb6a8bcff"
+      "bytes": 68,
+      "sha256": "448b4f29a1802b3ee324ed1b428a5e64a5d403470fafd3b6aad1a380f2e395bc"
     },
     "data-pack/data/minecraft/tags/function/tick.json": {
       "bytes": 37,
@@ -48,8 +48,8 @@
       "sha256": "ede3c155e181026fff67aa0671bf0cf7b6c3ad7476485d3f37006b0329542a8c"
     },
     "mcr-capture-scene-1.21.1.zip": {
-      "bytes": 1864,
-      "sha256": "25d90952b81a7283bdf657add4f217b8241d31432387f455b962bd0eb253a3c0"
+      "bytes": 1868,
+      "sha256": "229b06f23bf234468d2046f5af303b13c0fd840b531a97af3dffa261cb72fe27"
     },
     "mcr-flat-slabs-1.21.1.zip": {
       "bytes": 2182,

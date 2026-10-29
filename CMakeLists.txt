@@ -53,10 +53,15 @@ if(MCR_BUILD_RECONSTRUCT)
     add_executable(mcr_reconstruct apps/reconstruct/main.cpp apps/reconstruct/input.cpp apps/reconstruct/reconstruct.cpp)
     target_include_directories(mcr_reconstruct SYSTEM PRIVATE third_party/picojson)
     target_link_libraries(mcr_reconstruct PRIVATE mcr mcr_png)
+    add_executable(mcr_reconstruct_observations apps/reconstruct/observations.cpp apps/reconstruct/input.cpp apps/reconstruct/reconstruct.cpp)
+    target_include_directories(mcr_reconstruct_observations SYSTEM PRIVATE third_party/picojson)
+    target_link_libraries(mcr_reconstruct_observations PRIVATE mcr mcr_png)
     if(MSVC)
         target_compile_options(mcr_reconstruct PRIVATE /W4 /permissive-)
+        target_compile_options(mcr_reconstruct_observations PRIVATE /W4 /permissive-)
     else()
         target_compile_options(mcr_reconstruct PRIVATE -Wall -Wextra -Wpedantic -Wconversion -Wshadow)
+        target_compile_options(mcr_reconstruct_observations PRIVATE -Wall -Wextra -Wpedantic -Wconversion -Wshadow)
     endif()
 endif()
 
@@ -89,6 +94,11 @@ if(BUILD_TESTING)
             --binary "$<TARGET_FILE:mcr_reconstruct>"
             --evidence "${CMAKE_CURRENT_BINARY_DIR}/capture-validation.json")
         set_tests_properties(minecraft_capture_compatibility PROPERTIES LABELS "capture" TIMEOUT 180)
+        add_test(NAME minecraft_capture_interpretation COMMAND "${Python3_EXECUTABLE}"
+            "${CMAKE_CURRENT_SOURCE_DIR}/tests/capture/test_interpretation.py"
+            --binary "$<TARGET_FILE:mcr_reconstruct_observations>"
+            --evidence "${CMAKE_CURRENT_BINARY_DIR}/interpretation-validation.json")
+        set_tests_properties(minecraft_capture_interpretation PROPERTIES LABELS "capture" TIMEOUT 240)
     endif()
     function(mcr_test name source)
         add_executable(${name} ${source})

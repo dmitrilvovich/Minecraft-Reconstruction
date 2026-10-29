@@ -1,0 +1,90 @@
+{
+  "color-frequencies.csv": {
+    "bytes": 1533,
+    "sha256": "25fa8a35e5ca4daf8cf89c28f80449c020357bb3604ef218e9c4f30445f0bd5f"
+  },
+  "committed-camera.json": {
+    "bytes": 595,
+    "sha256": "7af6b3dbe6cd608899f92c4f064204afe23cb4daf0e6b5cb798c7b5f920e70fd"
+  },
+  "committed-capture.json": {
+    "bytes": 482,
+    "sha256": "81caf215fe651bd4864ae759253be13a2e4516ca8750a41e123b6bf80008724d"
+  },
+  "committed-truth.json": {
+    "bytes": 314,
+    "sha256": "62c7fbc9437f24f4771aa14e36da4b51a5b9e565cf922de4545c73c3e3c59484"
+  },
+  "diagnostic/boundary-mask.png": {
+    "bytes": 165,
+    "sha256": "e889a2492fcee1267a078571f11ba1bf1f8ed2f76e21faed9280366a3be3a22d"
+  },
+  "diagnostic/camera.json": {
+    "bytes": 595,
+    "sha256": "7af6b3dbe6cd608899f92c4f064204afe23cb4daf0e6b5cb798c7b5f920e70fd"
+  },
+  "diagnostic/comparison.png": {
+    "bytes": 766,
+    "sha256": "300ee3d258b922c2c8b457b726d7238998404d83a2a51e89efcf901cff6bd2b1"
+  },
+  "diagnostic/expected-from-truth.png": {
+    "bytes": 188,
+    "sha256": "755c67cb1ec2864fff9d7e05f5f11431e95460b6b6cdaefa4d56fba3d7edc147"
+  },
+  "diagnostic/manifest.json": {
+    "bytes": 704,
+    "sha256": "52fabc6b701d276c27d44343d3e8063252643dc30434b9cac76da07d5cc41a8f"
+  },
+  "diagnostic/overlay.png": {
+    "bytes": 136,
+    "sha256": "2d56c5cb73249c671fbc26ae916485ba2f5877d7c99f83ca96966d6844bdca6f"
+  },
+  "diagnostic/pixels.tsv": {
+    "bytes": 265046,
+    "sha256": "0ea0b5c64e43425c4e6394263017c07c8545005f1a9112f996edd0124f172bfc"
+  },
+  "diagnostic/raw-crop.png": {
+    "bytes": 535,
+    "sha256": "c3b09b6c28e1ae3c2a360581ef468965705cfc44e96859c3d4d1adf6c04be3bb"
+  },
+  "diagnostic/report.json": {
+    "bytes": 6485,
+    "sha256": "4824d41a255c75ee90f977f81e95edc51c1d080015bca1a62abe20382115aa3d"
+  },
+  "execution.json": {
+    "bytes": 1529,
+    "sha256": "e6ec06bb4d10a400a4c2655a498c14d74a70d8ff9651553a61555f080fc3163c"
+  },
+  "first-real-capture-review.md": {
+    "bytes": 10451,
+    "sha256": "9281e51092ead2bdcb2560780ea56e17d608902c37114fde3c604bea18c8523a"
+  },
+  "minecraft-first-capture-boundaries.png": {
+    "bytes": 165,
+    "sha256": "e889a2492fcee1267a078571f11ba1bf1f8ed2f76e21faed9280366a3be3a22d"
+  },
+  "minecraft-first-capture-comparison.png": {
+    "bytes": 766,
+    "sha256": "300ee3d258b922c2c8b457b726d7238998404d83a2a51e89efcf901cff6bd2b1"
+  },
+  "minecraft-first-capture-overlay.png": {
+    "bytes": 136,
+    "sha256": "2d56c5cb73249c671fbc26ae916485ba2f5877d7c99f83ca96966d6844bdca6f"
+  },
+  "minecraft-first-capture-review.png": {
+    "bytes": 66477,
+    "sha256": "690040a7973757db00ee822c145b010e6b3f71004b720a9cea2783db803fac96"
+  },
+  "original-minecraft-f2.png": {
+    "bytes": 26755,
+    "sha256": "56289b633a833f4bd47c7d53621d3d20d0c29e370d7792c31dcaa310187a4b13"
+  },
+  "supplementary-analysis.json": {
+    "bytes": 6088,
+    "sha256": "feeb1445579fa0bd343b00a090adcbc27eaf56959f9e90145947fbdb8f651a47"
+  },
+  "teleport-source-review.json": {
+    "bytes": 1325,
+    "sha256": "376622ee7de4ca29e585e22c0af4fe9ee44a8bf0d0c86a1f68a7411c3bf9b337"
+  }
+}

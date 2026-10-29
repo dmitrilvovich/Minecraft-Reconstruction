@@ -1,0 +1,30 @@
+{
+  "baseline_commit": "0098f672b4796066420c1ad638354f5783bfa941",
+  "baseline_tree": "8b26a999a36b29d58359d8867ae897b208a511db",
+  "binaries": {
+    "mcr_reconstruct": {
+      "bytes": 546184,
+      "sha256": "4acde79c695eb4b8c899b360f12209fa50d82e6428b433f4a2de0b296f14fcb0"
+    },
+    "mcr_reconstruct_observations": {
+      "bytes": 567968,
+      "sha256": "37c5a81a1da82dd56fbc870d6188ddd7daa0aa3f370a300735e8b927aeeffde5"
+    }
+  },
+  "cmake": "cmake version 4.1.3",
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0",
+  "compiler_sha256": "52f1ddb33fe78b9441e0f42e9cd22c571f1101938e046c8a26582494e041cc73",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "experiments_run": false,
+  "interpretation_policy_changed_after_inference": false,
+  "ninja": "1.13.0.git.kitware.jobserver-pipe-1",
+  "os": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "python": "3.12.14",
+  "real_image_identity_preserved": true,
+  "unchanged_protected_trees": {
+    "experiments": "c7556d77944ae97dafc324ce72727c0dfed88825",
+    "include": "58c2186c4b8196c381358b1d6a247af046ebe07e",
+    "reference": "21d6348d62ebd88c7a2d8edacf61da4eb85e7fea",
+    "src": "f9dc155da1e5c7bf37fb81ccd4089019398ba77e"
+  }
+}

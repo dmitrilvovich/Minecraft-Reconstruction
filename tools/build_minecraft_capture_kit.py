@@ -57,9 +57,9 @@ def build(out):
             commands.append('setblock '+' '.join(map(str,b['game_position']))+f' minecraft:{mat}_slab[type={half},waterlogged=false]')
         commands+=['function mcr:camera_on']
         (functions/f'setup_{palette}.mcfunction').write_text('\n'.join(commands)+'\n')
-    (functions/'camera_on.mcfunction').write_text('tag @s add mcr_capture\nteleport @s 1 79.38 14 180 0\n')
+    (functions/'camera_on.mcfunction').write_text('tag @s add mcr_capture\nteleport @s 1.0 79.38 14.0 180 0\n')
     (functions/'camera_off.mcfunction').write_text('tag @s remove mcr_capture\n')
-    (functions/'tick.mcfunction').write_text('execute as @a[tag=mcr_capture] run teleport @s 1 79.38 14 180 0\n')
+    (functions/'tick.mcfunction').write_text('execute as @a[tag=mcr_capture] run teleport @s 1.0 79.38 14.0 180 0\n')
     write_json(data/'data/minecraft/tags/function/tick.json',{'values':['mcr:tick']})
     (out/'options-reference.txt').write_text('# Reference for a dedicated Java 1.21.1 profile; do not overwrite an existing options.txt.\n# Set FOV in the UI to 90; saved normalized fov = (90-70)/40 = 0.5.\nfov:0.5\nfovEffectScale:0.0\nbobView:false\nao:false\nentityShadows:false\nmipmapLevels:0\nrenderClouds:false\ngamma:1.0\n# Launcher resolution 640 x 480; verify the actual saved PNG, not GUI scale.\n# First person, no shaders/mods, F1 hide HUD; F2 screenshot.\n')
     archive(resource,out/'mcr-flat-slabs-1.21.1.zip'); archive(data,out/'mcr-capture-scene-1.21.1.zip')

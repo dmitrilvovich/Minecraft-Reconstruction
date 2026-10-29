@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="1"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="bc4c7a78c0fd"
+	time="7"
+	timestamp="2026-10-29T14:24:18"
+	>
+	<testcase name="minecraft_capture_interpretation" classname="minecraft_capture_interpretation" time="7.08524" status="run">
+		<properties>
+			<property name="cmake_labels" value="capture"/>
+		</properties>
+		<system-out>{"result": "PASS", "checks": 60, "real_admission_counts": {"admitted": 2798, "background": 2366, "oak": 213, "omitted": 1298, "stone": 219, "total": 4096}, "feasible_real_worlds": 36}
+</system-out>
+	</testcase>
+</testsuite>

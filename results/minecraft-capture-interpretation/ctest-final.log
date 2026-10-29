@@ -1,0 +1,10 @@
+Test project /workspace/scratch/a0047ede67b7/a2-stable-host/build/png-demo
+    Start 3: minecraft_capture_interpretation
+1/1 Test #3: minecraft_capture_interpretation ...   Passed    7.09 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Label Time Summary:
+capture    =   7.09 sec*proc (1 test)
+
+Total Test time (real) =   7.09 sec
