@@ -92,4 +92,6 @@ The suspended larger-volume study retains its [preregistered protocol](docs/a2-s
 
 The [Java 26.3 vanilla face diagnostic](apps/vanilla_face/README.md) ranked spruce top slab first on a genuine held-out F2 capture. After calibration on a separate oak cube it matched all 3,200 face pixels exactly. Its downloadable example is synthetic.
 
-The [two-cell reconstruction](apps/two_cell/README.md) ranks all 169 front/rear state pairs from one image and reports every exact tie. Independent synthetic tests cover partial and total occlusion. [Instructions for the first real two-cell captures](apps/two_cell/README.md#capture-four-original-f2-pngs) are ready; this two-cell model has not yet been validated in-game.
+The [two-cell reconstruction](apps/two_cell/README.md) ranks all 169 front/rear state pairs. Two genuine Java 26.3 F2 captures passed its prespecified audit: the partially visible rear block had two indistinguishable shapes, and behind a full cube all 13 rear states tied.
+
+The [four-cell optimizer](apps/four_cell/README.md) now certifies the best image fit and every tied scene with structured branch-and-bound. Synthetic checks compare against all 28,561 assignments and audit every prune. The search reduces complete-scene evaluations; a consistent whole-command speedup was not established. The next test is the [real four-cell capture](apps/four_cell/CAPTURE.md).
