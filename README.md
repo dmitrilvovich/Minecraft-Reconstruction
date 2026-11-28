@@ -89,3 +89,5 @@ ctest --preset a2-sanitize --parallel 2
 - `results/` — recorded experiment/benchmark evidence
 
 The suspended larger-volume study retains its [preregistered protocol](docs/a2-scaling-larger-protocol.md), [machine-readable specification](experiments/protocols/a2-scaling-larger-v1.json), [collector/reference preflight](docs/a2-scaling-larger-preflight.md), [72,148 frozen input slots](results/a2-scaling-larger-v1/inputs/input-manifest.json) and [deployment evidence](docs/a2-scaling-larger-deployment-amendment-2.md). These artifacts are preserved for provenance. No further benchmark infrastructure work or collection is planned; larger-volume performance remains unestablished.
+
+The [Java 26.3 vanilla face diagnostic](apps/vanilla_face/README.md) predicts and ranks 13 isolated-block hypotheses from one fixed camera. The downloadable example is an independent raster fixture; validation against genuine 26.3 F2 frames is pending.
