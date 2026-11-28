@@ -1,0 +1,1840 @@
+{
+  "profile": {
+    "edition": "Java",
+    "release": "26.3",
+    "pack": "vanilla",
+    "image": [
+      640,
+      480
+    ],
+    "crop": [
+      272,
+      192,
+      96,
+      96
+    ],
+    "vertical_fov": 90,
+    "eye": [
+      0.5,
+      81.5,
+      4
+    ],
+    "yaw": 180,
+    "pitch": 0,
+    "profile": "two-cell-south-java26.3-v1",
+    "front": [
+      0,
+      81,
+      0
+    ],
+    "rear": [
+      0,
+      81,
+      -2
+    ],
+    "fixed_air": [
+      [
+        0,
+        81,
+        -1
+      ]
+    ]
+  },
+  "inputs": {
+    "target": "553fea177b78fb140f6778d07af7d1abdba3670f99d0f91fae7447bd211c8cbf",
+    "empty": "f7676e7d822be7bc6549bb3152b1271a1b71bbcc676778fee16da59e1f14830a",
+    "camera": "c37431dc50cee1bee8745641092b3b4aaf0b392eb56e8f65f205690193b1665a",
+    "fit": "e335c40a59d8cd633792c2875e7d0d98edff328b66aeafc47197b2acaa28243e",
+    "oak_at_fit": "a5c9d4386ee1a032fe1279fc02ac28ca764061adbff67b137a7fe57309c56498",
+    "weights_u8": "f9de1ef79c9d385cf14b1a1b1fd761391f3e985ce004b1a5942cb94a9275ba17",
+    "asset_lock": "06d59fab29bbaa7c9772b7c6cc8a43eb084dbeff1cec95533dd22950a9223450"
+  },
+  "gain": [
+    0.8103398126850342,
+    0.7585886467853115,
+    0.8397602072556419
+  ],
+  "objective": "sum of integer ray weights times twice the RGB Huber sum, delta=8; exact integer ties",
+  "variant_policy": "minimum over whole-cell vanilla variants; absolute-position selector not validated",
+  "scored_pixels": 9216,
+  "omitted_pixels": 0,
+  "weight_sum": 9216,
+  "status": "ranked",
+  "scene_count": 169,
+  "best_cost2": 8961,
+  "best_mean_huber": 0.1620551215277778,
+  "witness": {
+    "front": "spruce_slab[type=top,waterlogged=false]",
+    "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+    "cost2": 8961,
+    "huber": 0.1620551215277778,
+    "variant": [
+      0,
+      0
+    ]
+  },
+  "coverage": {
+    "background": {
+      "projected_pixels": 4864,
+      "scored_pixels": 4864,
+      "weight_sum": 4864,
+      "mae": 0.0
+    },
+    "front": {
+      "projected_pixels": 3200,
+      "scored_pixels": 3200,
+      "weight_sum": 3200,
+      "mae": 0.3996875
+    },
+    "rear": {
+      "projected_pixels": 1152,
+      "scored_pixels": 1152,
+      "weight_sum": 1152,
+      "mae": 0.45601851851851855
+    }
+  },
+  "optimum_count": 2,
+  "optimal_pairs": [
+    [
+      "spruce_slab[type=top,waterlogged=false]",
+      "stone_brick_slab[type=bottom,waterlogged=false]"
+    ],
+    [
+      "spruce_slab[type=top,waterlogged=false]",
+      "stone_bricks"
+    ]
+  ],
+  "optimal_states": {
+    "front": [
+      "spruce_slab[type=top,waterlogged=false]"
+    ],
+    "rear": [
+      "stone_brick_slab[type=bottom,waterlogged=false]",
+      "stone_bricks"
+    ]
+  },
+  "forced_minimum_cost2": {
+    "front": {
+      "air": 12749002,
+      "oak_planks": 14119547,
+      "oak_slab[type=bottom,waterlogged=false]": 21086713,
+      "oak_slab[type=top,waterlogged=false]": 4417624,
+      "spruce_planks": 13021433,
+      "spruce_slab[type=bottom,waterlogged=false]": 24397262,
+      "spruce_slab[type=top,waterlogged=false]": 8961,
+      "stone": 13063273,
+      "stone_slab[type=bottom,waterlogged=false]": 19623262,
+      "stone_slab[type=top,waterlogged=false]": 4848783,
+      "stone_bricks": 13379610,
+      "stone_brick_slab[type=bottom,waterlogged=false]": 20106394,
+      "stone_brick_slab[type=top,waterlogged=false]": 4658006
+    },
+    "rear": {
+      "air": 4504137,
+      "oak_planks": 1409071,
+      "oak_slab[type=bottom,waterlogged=false]": 1409071,
+      "oak_slab[type=top,waterlogged=false]": 4504137,
+      "spruce_planks": 1722884,
+      "spruce_slab[type=bottom,waterlogged=false]": 1722884,
+      "spruce_slab[type=top,waterlogged=false]": 4504137,
+      "stone": 590222,
+      "stone_slab[type=bottom,waterlogged=false]": 590222,
+      "stone_slab[type=top,waterlogged=false]": 4504137,
+      "stone_bricks": 8961,
+      "stone_brick_slab[type=bottom,waterlogged=false]": 8961,
+      "stone_brick_slab[type=top,waterlogged=false]": 4504137
+    }
+  },
+  "ranking": [
+    {
+      "front": "spruce_slab[type=top,waterlogged=false]",
+      "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "cost2": 8961,
+      "huber": 0.1620551215277778,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=top,waterlogged=false]",
+      "rear": "stone_bricks",
+      "cost2": 8961,
+      "huber": 0.1620551215277778,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=top,waterlogged=false]",
+      "rear": "stone",
+      "cost2": 590222,
+      "huber": 10.673864293981481,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=top,waterlogged=false]",
+      "rear": "stone_slab[type=bottom,waterlogged=false]",
+      "cost2": 590222,
+      "huber": 10.673864293981481,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=top,waterlogged=false]",
+      "rear": "oak_planks",
+      "cost2": 1409071,
+      "huber": 25.482331452546298,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=top,waterlogged=false]",
+      "rear": "oak_slab[type=bottom,waterlogged=false]",
+      "cost2": 1409071,
+      "huber": 25.482331452546298,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=top,waterlogged=false]",
+      "rear": "spruce_planks",
+      "cost2": 1722884,
+      "huber": 31.15747974537037,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=top,waterlogged=false]",
+      "rear": "spruce_slab[type=bottom,waterlogged=false]",
+      "cost2": 1722884,
+      "huber": 31.15747974537037,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=top,waterlogged=false]",
+      "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "cost2": 4417624,
+      "huber": 79.89048032407408,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=top,waterlogged=false]",
+      "rear": "stone_bricks",
+      "cost2": 4417624,
+      "huber": 79.89048032407408,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=top,waterlogged=false]",
+      "rear": "air",
+      "cost2": 4504137,
+      "huber": 81.45502387152777,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=top,waterlogged=false]",
+      "rear": "oak_slab[type=top,waterlogged=false]",
+      "cost2": 4504137,
+      "huber": 81.45502387152777,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=top,waterlogged=false]",
+      "rear": "spruce_slab[type=top,waterlogged=false]",
+      "cost2": 4504137,
+      "huber": 81.45502387152777,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=top,waterlogged=false]",
+      "rear": "stone_brick_slab[type=top,waterlogged=false]",
+      "cost2": 4504137,
+      "huber": 81.45502387152777,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=top,waterlogged=false]",
+      "rear": "stone_slab[type=top,waterlogged=false]",
+      "cost2": 4504137,
+      "huber": 81.45502387152777,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=top,waterlogged=false]",
+      "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "cost2": 4658006,
+      "huber": 84.23766637731481,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=top,waterlogged=false]",
+      "rear": "stone_bricks",
+      "cost2": 4658006,
+      "huber": 84.23766637731481,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=top,waterlogged=false]",
+      "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "cost2": 4848783,
+      "huber": 87.68777126736111,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=top,waterlogged=false]",
+      "rear": "stone_bricks",
+      "cost2": 4848783,
+      "huber": 87.68777126736111,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=top,waterlogged=false]",
+      "rear": "stone",
+      "cost2": 4998885,
+      "huber": 90.40228949652777,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=top,waterlogged=false]",
+      "rear": "stone_slab[type=bottom,waterlogged=false]",
+      "cost2": 4998885,
+      "huber": 90.40228949652777,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=top,waterlogged=false]",
+      "rear": "stone",
+      "cost2": 5239267,
+      "huber": 94.74947554976852,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=top,waterlogged=false]",
+      "rear": "stone_slab[type=bottom,waterlogged=false]",
+      "cost2": 5239267,
+      "huber": 94.74947554976852,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=top,waterlogged=false]",
+      "rear": "stone",
+      "cost2": 5430044,
+      "huber": 98.19958043981481,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=top,waterlogged=false]",
+      "rear": "stone_slab[type=bottom,waterlogged=false]",
+      "cost2": 5430044,
+      "huber": 98.19958043981481,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=top,waterlogged=false]",
+      "rear": "oak_planks",
+      "cost2": 5817734,
+      "huber": 105.2107566550926,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=top,waterlogged=false]",
+      "rear": "oak_slab[type=bottom,waterlogged=false]",
+      "cost2": 5817734,
+      "huber": 105.2107566550926,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=top,waterlogged=false]",
+      "rear": "oak_planks",
+      "cost2": 6058116,
+      "huber": 109.55794270833333,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=top,waterlogged=false]",
+      "rear": "oak_slab[type=bottom,waterlogged=false]",
+      "cost2": 6058116,
+      "huber": 109.55794270833333,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=top,waterlogged=false]",
+      "rear": "spruce_planks",
+      "cost2": 6131547,
+      "huber": 110.88590494791667,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=top,waterlogged=false]",
+      "rear": "spruce_slab[type=bottom,waterlogged=false]",
+      "cost2": 6131547,
+      "huber": 110.88590494791667,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=top,waterlogged=false]",
+      "rear": "oak_planks",
+      "cost2": 6248893,
+      "huber": 113.00804759837963,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=top,waterlogged=false]",
+      "rear": "oak_slab[type=bottom,waterlogged=false]",
+      "cost2": 6248893,
+      "huber": 113.00804759837963,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=top,waterlogged=false]",
+      "rear": "spruce_planks",
+      "cost2": 6371929,
+      "huber": 115.2330910011574,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=top,waterlogged=false]",
+      "rear": "spruce_slab[type=bottom,waterlogged=false]",
+      "cost2": 6371929,
+      "huber": 115.2330910011574,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=top,waterlogged=false]",
+      "rear": "spruce_planks",
+      "cost2": 6562706,
+      "huber": 118.68319589120371,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=top,waterlogged=false]",
+      "rear": "spruce_slab[type=bottom,waterlogged=false]",
+      "cost2": 6562706,
+      "huber": 118.68319589120371,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=top,waterlogged=false]",
+      "rear": "air",
+      "cost2": 8912800,
+      "huber": 161.18344907407408,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=top,waterlogged=false]",
+      "rear": "oak_slab[type=top,waterlogged=false]",
+      "cost2": 8912800,
+      "huber": 161.18344907407408,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=top,waterlogged=false]",
+      "rear": "spruce_slab[type=top,waterlogged=false]",
+      "cost2": 8912800,
+      "huber": 161.18344907407408,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=top,waterlogged=false]",
+      "rear": "stone_brick_slab[type=top,waterlogged=false]",
+      "cost2": 8912800,
+      "huber": 161.18344907407408,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=top,waterlogged=false]",
+      "rear": "stone_slab[type=top,waterlogged=false]",
+      "cost2": 8912800,
+      "huber": 161.18344907407408,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=top,waterlogged=false]",
+      "rear": "air",
+      "cost2": 9153182,
+      "huber": 165.5306351273148,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=top,waterlogged=false]",
+      "rear": "oak_slab[type=top,waterlogged=false]",
+      "cost2": 9153182,
+      "huber": 165.5306351273148,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=top,waterlogged=false]",
+      "rear": "spruce_slab[type=top,waterlogged=false]",
+      "cost2": 9153182,
+      "huber": 165.5306351273148,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=top,waterlogged=false]",
+      "rear": "stone_brick_slab[type=top,waterlogged=false]",
+      "cost2": 9153182,
+      "huber": 165.5306351273148,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=top,waterlogged=false]",
+      "rear": "stone_slab[type=top,waterlogged=false]",
+      "cost2": 9153182,
+      "huber": 165.5306351273148,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=top,waterlogged=false]",
+      "rear": "air",
+      "cost2": 9343959,
+      "huber": 168.98074001736111,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=top,waterlogged=false]",
+      "rear": "oak_slab[type=top,waterlogged=false]",
+      "cost2": 9343959,
+      "huber": 168.98074001736111,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=top,waterlogged=false]",
+      "rear": "spruce_slab[type=top,waterlogged=false]",
+      "cost2": 9343959,
+      "huber": 168.98074001736111,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=top,waterlogged=false]",
+      "rear": "stone_brick_slab[type=top,waterlogged=false]",
+      "cost2": 9343959,
+      "huber": 168.98074001736111,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=top,waterlogged=false]",
+      "rear": "stone_slab[type=top,waterlogged=false]",
+      "cost2": 9343959,
+      "huber": 168.98074001736111,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "air",
+      "rear": "stone_bricks",
+      "cost2": 12749002,
+      "huber": 230.5592086226852,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_planks",
+      "rear": "air",
+      "cost2": 13021433,
+      "huber": 235.48598451967592,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_planks",
+      "rear": "oak_planks",
+      "cost2": 13021433,
+      "huber": 235.48598451967592,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_planks",
+      "rear": "oak_slab[type=bottom,waterlogged=false]",
+      "cost2": 13021433,
+      "huber": 235.48598451967592,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_planks",
+      "rear": "oak_slab[type=top,waterlogged=false]",
+      "cost2": 13021433,
+      "huber": 235.48598451967592,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_planks",
+      "rear": "spruce_planks",
+      "cost2": 13021433,
+      "huber": 235.48598451967592,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_planks",
+      "rear": "spruce_slab[type=bottom,waterlogged=false]",
+      "cost2": 13021433,
+      "huber": 235.48598451967592,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_planks",
+      "rear": "spruce_slab[type=top,waterlogged=false]",
+      "cost2": 13021433,
+      "huber": 235.48598451967592,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_planks",
+      "rear": "stone",
+      "cost2": 13021433,
+      "huber": 235.48598451967592,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_planks",
+      "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "cost2": 13021433,
+      "huber": 235.48598451967592,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_planks",
+      "rear": "stone_brick_slab[type=top,waterlogged=false]",
+      "cost2": 13021433,
+      "huber": 235.48598451967592,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_planks",
+      "rear": "stone_bricks",
+      "cost2": 13021433,
+      "huber": 235.48598451967592,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_planks",
+      "rear": "stone_slab[type=bottom,waterlogged=false]",
+      "cost2": 13021433,
+      "huber": 235.48598451967592,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_planks",
+      "rear": "stone_slab[type=top,waterlogged=false]",
+      "cost2": 13021433,
+      "huber": 235.48598451967592,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone",
+      "rear": "air",
+      "cost2": 13063273,
+      "huber": 236.2426396122685,
+      "variant": [
+        1,
+        0
+      ]
+    },
+    {
+      "front": "stone",
+      "rear": "oak_planks",
+      "cost2": 13063273,
+      "huber": 236.2426396122685,
+      "variant": [
+        1,
+        0
+      ]
+    },
+    {
+      "front": "stone",
+      "rear": "oak_slab[type=bottom,waterlogged=false]",
+      "cost2": 13063273,
+      "huber": 236.2426396122685,
+      "variant": [
+        1,
+        0
+      ]
+    },
+    {
+      "front": "stone",
+      "rear": "oak_slab[type=top,waterlogged=false]",
+      "cost2": 13063273,
+      "huber": 236.2426396122685,
+      "variant": [
+        1,
+        0
+      ]
+    },
+    {
+      "front": "stone",
+      "rear": "spruce_planks",
+      "cost2": 13063273,
+      "huber": 236.2426396122685,
+      "variant": [
+        1,
+        0
+      ]
+    },
+    {
+      "front": "stone",
+      "rear": "spruce_slab[type=bottom,waterlogged=false]",
+      "cost2": 13063273,
+      "huber": 236.2426396122685,
+      "variant": [
+        1,
+        0
+      ]
+    },
+    {
+      "front": "stone",
+      "rear": "spruce_slab[type=top,waterlogged=false]",
+      "cost2": 13063273,
+      "huber": 236.2426396122685,
+      "variant": [
+        1,
+        0
+      ]
+    },
+    {
+      "front": "stone",
+      "rear": "stone",
+      "cost2": 13063273,
+      "huber": 236.2426396122685,
+      "variant": [
+        1,
+        0
+      ]
+    },
+    {
+      "front": "stone",
+      "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "cost2": 13063273,
+      "huber": 236.2426396122685,
+      "variant": [
+        1,
+        0
+      ]
+    },
+    {
+      "front": "stone",
+      "rear": "stone_brick_slab[type=top,waterlogged=false]",
+      "cost2": 13063273,
+      "huber": 236.2426396122685,
+      "variant": [
+        1,
+        0
+      ]
+    },
+    {
+      "front": "stone",
+      "rear": "stone_bricks",
+      "cost2": 13063273,
+      "huber": 236.2426396122685,
+      "variant": [
+        1,
+        0
+      ]
+    },
+    {
+      "front": "stone",
+      "rear": "stone_slab[type=bottom,waterlogged=false]",
+      "cost2": 13063273,
+      "huber": 236.2426396122685,
+      "variant": [
+        1,
+        0
+      ]
+    },
+    {
+      "front": "stone",
+      "rear": "stone_slab[type=top,waterlogged=false]",
+      "cost2": 13063273,
+      "huber": 236.2426396122685,
+      "variant": [
+        1,
+        0
+      ]
+    },
+    {
+      "front": "air",
+      "rear": "spruce_planks",
+      "cost2": 13098713,
+      "huber": 236.88355396412038,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_bricks",
+      "rear": "air",
+      "cost2": 13379610,
+      "huber": 241.96343315972223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_bricks",
+      "rear": "oak_planks",
+      "cost2": 13379610,
+      "huber": 241.96343315972223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_bricks",
+      "rear": "oak_slab[type=bottom,waterlogged=false]",
+      "cost2": 13379610,
+      "huber": 241.96343315972223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_bricks",
+      "rear": "oak_slab[type=top,waterlogged=false]",
+      "cost2": 13379610,
+      "huber": 241.96343315972223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_bricks",
+      "rear": "spruce_planks",
+      "cost2": 13379610,
+      "huber": 241.96343315972223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_bricks",
+      "rear": "spruce_slab[type=bottom,waterlogged=false]",
+      "cost2": 13379610,
+      "huber": 241.96343315972223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_bricks",
+      "rear": "spruce_slab[type=top,waterlogged=false]",
+      "cost2": 13379610,
+      "huber": 241.96343315972223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_bricks",
+      "rear": "stone",
+      "cost2": 13379610,
+      "huber": 241.96343315972223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_bricks",
+      "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "cost2": 13379610,
+      "huber": 241.96343315972223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_bricks",
+      "rear": "stone_brick_slab[type=top,waterlogged=false]",
+      "cost2": 13379610,
+      "huber": 241.96343315972223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_bricks",
+      "rear": "stone_bricks",
+      "cost2": 13379610,
+      "huber": 241.96343315972223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_bricks",
+      "rear": "stone_slab[type=bottom,waterlogged=false]",
+      "cost2": 13379610,
+      "huber": 241.96343315972223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_bricks",
+      "rear": "stone_slab[type=top,waterlogged=false]",
+      "cost2": 13379610,
+      "huber": 241.96343315972223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "air",
+      "rear": "stone",
+      "cost2": 13392686,
+      "huber": 242.19990596064815,
+      "variant": [
+        0,
+        1
+      ]
+    },
+    {
+      "front": "oak_planks",
+      "rear": "air",
+      "cost2": 14119547,
+      "huber": 255.3448169849537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_planks",
+      "rear": "oak_planks",
+      "cost2": 14119547,
+      "huber": 255.3448169849537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_planks",
+      "rear": "oak_slab[type=bottom,waterlogged=false]",
+      "cost2": 14119547,
+      "huber": 255.3448169849537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_planks",
+      "rear": "oak_slab[type=top,waterlogged=false]",
+      "cost2": 14119547,
+      "huber": 255.3448169849537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_planks",
+      "rear": "spruce_planks",
+      "cost2": 14119547,
+      "huber": 255.3448169849537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_planks",
+      "rear": "spruce_slab[type=bottom,waterlogged=false]",
+      "cost2": 14119547,
+      "huber": 255.3448169849537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_planks",
+      "rear": "spruce_slab[type=top,waterlogged=false]",
+      "cost2": 14119547,
+      "huber": 255.3448169849537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_planks",
+      "rear": "stone",
+      "cost2": 14119547,
+      "huber": 255.3448169849537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_planks",
+      "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "cost2": 14119547,
+      "huber": 255.3448169849537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_planks",
+      "rear": "stone_brick_slab[type=top,waterlogged=false]",
+      "cost2": 14119547,
+      "huber": 255.3448169849537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_planks",
+      "rear": "stone_bricks",
+      "cost2": 14119547,
+      "huber": 255.3448169849537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_planks",
+      "rear": "stone_slab[type=bottom,waterlogged=false]",
+      "cost2": 14119547,
+      "huber": 255.3448169849537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_planks",
+      "rear": "stone_slab[type=top,waterlogged=false]",
+      "cost2": 14119547,
+      "huber": 255.3448169849537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "air",
+      "rear": "oak_planks",
+      "cost2": 14125493,
+      "huber": 255.45234736689815,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "air",
+      "rear": "spruce_slab[type=top,waterlogged=false]",
+      "cost2": 15879966,
+      "huber": 287.18109809027777,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "air",
+      "rear": "oak_slab[type=top,waterlogged=false]",
+      "cost2": 17220559,
+      "huber": 311.4250397858796,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "air",
+      "rear": "stone_brick_slab[type=top,waterlogged=false]",
+      "cost2": 17244178,
+      "huber": 311.85217737268516,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "air",
+      "rear": "stone_slab[type=top,waterlogged=false]",
+      "cost2": 17313436,
+      "huber": 313.1046730324074,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "air",
+      "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "cost2": 17327672,
+      "huber": 313.3621238425926,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "air",
+      "rear": "stone_slab[type=bottom,waterlogged=false]",
+      "cost2": 17908933,
+      "huber": 323.8739330150463,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "air",
+      "rear": "oak_slab[type=bottom,waterlogged=false]",
+      "cost2": 18727782,
+      "huber": 338.6824001736111,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "air",
+      "rear": "spruce_slab[type=bottom,waterlogged=false]",
+      "cost2": 19041595,
+      "huber": 344.35754846643516,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=bottom,waterlogged=false]",
+      "rear": "spruce_planks",
+      "cost2": 19623262,
+      "huber": 354.8766999421296,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=bottom,waterlogged=false]",
+      "rear": "spruce_slab[type=top,waterlogged=false]",
+      "cost2": 19623262,
+      "huber": 354.8766999421296,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "rear": "spruce_planks",
+      "cost2": 20106394,
+      "huber": 363.61389612268516,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "rear": "spruce_slab[type=top,waterlogged=false]",
+      "cost2": 20106394,
+      "huber": 363.61389612268516,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=bottom,waterlogged=false]",
+      "rear": "oak_planks",
+      "cost2": 20963855,
+      "huber": 379.12064163773147,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=bottom,waterlogged=false]",
+      "rear": "oak_slab[type=top,waterlogged=false]",
+      "cost2": 20963855,
+      "huber": 379.12064163773147,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_brick_slab[type=top,waterlogged=false]",
+      "cost2": 20987474,
+      "huber": 379.547779224537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_bricks",
+      "cost2": 20987474,
+      "huber": 379.547779224537,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=bottom,waterlogged=false]",
+      "rear": "stone",
+      "cost2": 21048599,
+      "huber": 380.65319372106484,
+      "variant": [
+        0,
+        1
+      ]
+    },
+    {
+      "front": "stone_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_slab[type=top,waterlogged=false]",
+      "cost2": 21056732,
+      "huber": 380.80027488425924,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=bottom,waterlogged=false]",
+      "rear": "spruce_planks",
+      "cost2": 21086713,
+      "huber": 381.3424660011574,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=bottom,waterlogged=false]",
+      "rear": "spruce_slab[type=top,waterlogged=false]",
+      "cost2": 21086713,
+      "huber": 381.3424660011574,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "rear": "oak_planks",
+      "cost2": 21446987,
+      "huber": 387.857837818287,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "rear": "oak_slab[type=top,waterlogged=false]",
+      "cost2": 21446987,
+      "huber": 387.857837818287,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_brick_slab[type=top,waterlogged=false]",
+      "cost2": 21470606,
+      "huber": 388.2849754050926,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_bricks",
+      "cost2": 21470606,
+      "huber": 388.2849754050926,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "rear": "stone",
+      "cost2": 21531731,
+      "huber": 389.3903899016204,
+      "variant": [
+        0,
+        1
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_slab[type=top,waterlogged=false]",
+      "cost2": 21539864,
+      "huber": 389.53747106481484,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "air",
+      "rear": "air",
+      "cost2": 21822848,
+      "huber": 394.6550925925926,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=bottom,waterlogged=false]",
+      "rear": "oak_planks",
+      "cost2": 22427306,
+      "huber": 405.58640769675924,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=bottom,waterlogged=false]",
+      "rear": "oak_slab[type=top,waterlogged=false]",
+      "cost2": 22427306,
+      "huber": 405.58640769675924,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_brick_slab[type=top,waterlogged=false]",
+      "cost2": 22450925,
+      "huber": 406.01354528356484,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_bricks",
+      "cost2": 22450925,
+      "huber": 406.01354528356484,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=bottom,waterlogged=false]",
+      "rear": "stone",
+      "cost2": 22512050,
+      "huber": 407.1189597800926,
+      "variant": [
+        0,
+        1
+      ]
+    },
+    {
+      "front": "oak_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_slab[type=top,waterlogged=false]",
+      "cost2": 22520183,
+      "huber": 407.266040943287,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=bottom,waterlogged=false]",
+      "rear": "spruce_planks",
+      "cost2": 24397262,
+      "huber": 441.2120587384259,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=bottom,waterlogged=false]",
+      "rear": "spruce_slab[type=top,waterlogged=false]",
+      "cost2": 24397262,
+      "huber": 441.2120587384259,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=bottom,waterlogged=false]",
+      "rear": "air",
+      "cost2": 25566144,
+      "huber": 462.35069444444446,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=bottom,waterlogged=false]",
+      "rear": "oak_slab[type=bottom,waterlogged=false]",
+      "cost2": 25566144,
+      "huber": 462.35069444444446,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=bottom,waterlogged=false]",
+      "rear": "spruce_slab[type=bottom,waterlogged=false]",
+      "cost2": 25566144,
+      "huber": 462.35069444444446,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "cost2": 25566144,
+      "huber": 462.35069444444446,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_slab[type=bottom,waterlogged=false]",
+      "cost2": 25566144,
+      "huber": 462.35069444444446,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=bottom,waterlogged=false]",
+      "rear": "oak_planks",
+      "cost2": 25737855,
+      "huber": 465.45600043402777,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=bottom,waterlogged=false]",
+      "rear": "oak_slab[type=top,waterlogged=false]",
+      "cost2": 25737855,
+      "huber": 465.45600043402777,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_brick_slab[type=top,waterlogged=false]",
+      "cost2": 25761474,
+      "huber": 465.8831380208333,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_bricks",
+      "cost2": 25761474,
+      "huber": 465.8831380208333,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=bottom,waterlogged=false]",
+      "rear": "stone",
+      "cost2": 25822599,
+      "huber": 466.9885525173611,
+      "variant": [
+        0,
+        1
+      ]
+    },
+    {
+      "front": "spruce_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_slab[type=top,waterlogged=false]",
+      "cost2": 25830732,
+      "huber": 467.13563368055554,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "rear": "air",
+      "cost2": 26049276,
+      "huber": 471.087890625,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "rear": "oak_slab[type=bottom,waterlogged=false]",
+      "cost2": 26049276,
+      "huber": 471.087890625,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "rear": "spruce_slab[type=bottom,waterlogged=false]",
+      "cost2": 26049276,
+      "huber": 471.087890625,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "cost2": 26049276,
+      "huber": 471.087890625,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_slab[type=bottom,waterlogged=false]",
+      "cost2": 26049276,
+      "huber": 471.087890625,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=bottom,waterlogged=false]",
+      "rear": "air",
+      "cost2": 27029595,
+      "huber": 488.81646050347223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=bottom,waterlogged=false]",
+      "rear": "oak_slab[type=bottom,waterlogged=false]",
+      "cost2": 27029595,
+      "huber": 488.81646050347223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=bottom,waterlogged=false]",
+      "rear": "spruce_slab[type=bottom,waterlogged=false]",
+      "cost2": 27029595,
+      "huber": 488.81646050347223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "cost2": 27029595,
+      "huber": 488.81646050347223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "oak_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_slab[type=bottom,waterlogged=false]",
+      "cost2": 27029595,
+      "huber": 488.81646050347223,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=bottom,waterlogged=false]",
+      "rear": "air",
+      "cost2": 30340144,
+      "huber": 548.6860532407408,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=bottom,waterlogged=false]",
+      "rear": "oak_slab[type=bottom,waterlogged=false]",
+      "cost2": 30340144,
+      "huber": 548.6860532407408,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=bottom,waterlogged=false]",
+      "rear": "spruce_slab[type=bottom,waterlogged=false]",
+      "cost2": 30340144,
+      "huber": 548.6860532407408,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_brick_slab[type=bottom,waterlogged=false]",
+      "cost2": 30340144,
+      "huber": 548.6860532407408,
+      "variant": [
+        0,
+        0
+      ]
+    },
+    {
+      "front": "spruce_slab[type=bottom,waterlogged=false]",
+      "rear": "stone_slab[type=bottom,waterlogged=false]",
+      "cost2": 30340144,
+      "huber": 548.6860532407408,
+      "variant": [
+        0,
+        0
+      ]
+    }
+  ]
+}

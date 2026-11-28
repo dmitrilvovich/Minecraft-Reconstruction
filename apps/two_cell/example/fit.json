@@ -1,0 +1,57 @@
+{
+  "schema": "two-cell-calibration-v1",
+  "profile": {
+    "edition": "Java",
+    "release": "26.3",
+    "pack": "vanilla",
+    "image": [
+      640,
+      480
+    ],
+    "crop": [
+      272,
+      192,
+      96,
+      96
+    ],
+    "vertical_fov": 90,
+    "eye": [
+      0.5,
+      81.5,
+      4
+    ],
+    "yaw": 180,
+    "pitch": 0,
+    "profile": "two-cell-south-java26.3-v1",
+    "front": [
+      0,
+      81,
+      0
+    ],
+    "rear": [
+      0,
+      81,
+      -2
+    ],
+    "fixed_air": [
+      [
+        0,
+        81,
+        -1
+      ]
+    ]
+  },
+  "camera_sha256": "c37431dc50cee1bee8745641092b3b4aaf0b392eb56e8f65f205690193b1665a",
+  "asset_lock_sha256": "06d59fab29bbaa7c9772b7c6cc8a43eb084dbeff1cec95533dd22950a9223450",
+  "empty_sha256": "f7676e7d822be7bc6549bb3152b1271a1b71bbcc676778fee16da59e1f14830a",
+  "oak_sha256": "a5c9d4386ee1a032fe1279fc02ac28ca764061adbff67b137a7fe57309c56498",
+  "weights_rgb_independent_sha256": "f9de1ef79c9d385cf14b1a1b1fd761391f3e985ce004b1a5942cb94a9275ba17",
+  "fit_pixels": 5776,
+  "gain": [
+    0.8103398126850342,
+    0.7585886467853115,
+    0.8397602072556419
+  ],
+  "fit_mse": 0.0652123730378578,
+  "fit_huber": 0.0326061865189289
+}

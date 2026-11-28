@@ -1,0 +1,7 @@
+{
+  "profile": "two-cell-south-java26.3-v1",
+  "edition": "Java", "release": "26.3", "pack": "vanilla",
+  "image": [640, 480], "crop": [272, 192, 96, 96], "vertical_fov": 90,
+  "eye": [0.5, 81.5, 4.0], "yaw": 180, "pitch": 0,
+  "front": [0, 81, 0], "rear": [0, 81, -2], "fixed_air": [[0, 81, -1]]
+}
