@@ -1,0 +1,33 @@
+{
+  "version": "south-owner-pixel-footprint-v1",
+  "baseline_commit": "017dd3edb2e47abb72ff048454f7a65dfca11ed9",
+  "profile": "Java 26.3; fronto-parallel opaque south faces; one output pixel; level-0 RGB8; shared oak gains; center first hit; no new fit",
+  "sha256": {
+    "apps/footprint/CAPTURE.md": "08bb08c6e3778d19096fedcacc0f839e323137eb4e5fab71c16ff16a66fa9721",
+    "apps/footprint/check.py": "b7aa74ae8226516cc21a0f619d4db0313493bf738c1358220cda7c6a8f7e4e97",
+    "apps/footprint/evaluate.py": "629b7e4163fb125b046469d2084806f98e1a0bd05531c8dfcee02f2f2b3f11d0",
+    "apps/footprint/experiment.py": "a46d37ce248cd8978ba2cd0fc735270bcb6e1608372b8e7fa8d8f01dcb3cc272",
+    "apps/footprint/oracle.py": "1c8029b8813e054184f52a67a0e2daae456096f727e3cbbfab5601825ae32508",
+    "apps/footprint/sampler.py": "02e3f01e84f46d54b097f89777d1d57197417c9c299eb02bbbedc093cee88f0d",
+    "apps/four_cell/audit.py": "634c9d0f2f6e8c8cef3027140798fa5e9db7b2fccb927e7a8baaad0b774ff58e",
+    "apps/four_cell/build.sh": "d6db5648ebae82bccbcad63c1345a6db9edabd955cab612a998714793385a931",
+    "apps/four_cell/capture.json": "f104ae026e6c28b23447c5b981f42b52ad2035836321c76be2f6a21260a6d87c",
+    "apps/four_cell/four.py": "cab595ad998eaeb931eafdd05bd5cc5797d047c50fbbef63624613050f984deb",
+    "apps/four_cell/project.cpp": "e3170c7bc921c188b6c22c27b276ce4cbcafef247079283dff4f1384a20d1049",
+    "apps/four_cell/reference4.py": "f6824660e244a8f2b224d2ad853f70d8415d058b1671042c445f5a90f9541947",
+    "apps/four_cell/search.cpp": "fcc11fb73712fa9a86c29583fb11d3f2e0959dd63ff7f97c14953d3bc2101f64",
+    "apps/two_cell/joint.py": "359c3a11ea943a6525dffd335193e6b699466b033cc31fef33a0d9a4fa9d4c80",
+    "apps/two_cell/reference.py": "0711371fbc002bf11132c390a9f7db1e812de1dde5ac3b5471d5332fde1309e5",
+    "apps/vanilla_face/asset-lock.json": "06d59fab29bbaa7c9772b7c6cc8a43eb084dbeff1cec95533dd22950a9223450",
+    "apps/vanilla_face/match.py": "ef97d7ce7374517104fa2d3cb920b2ccf51b45cee2b07c43ccc1ec0203ea51ff",
+    "include/mcr/camera/pinhole.hpp": "cff274e85bdce4afdbe24e38f829f7c5721f65218854ad1b5ca7c22724869300",
+    "include/mcr/geometry/aabb.hpp": "64de74a69bdbb4c3656ac9d9f771610313ab87df4abf1467627e476264c4faa6",
+    "include/mcr/geometry/ray.hpp": "717cc85f58c7298c657a91aef3326584a1c656ad8dd2321b0db29606b12caa24",
+    "include/mcr/math/rational.hpp": "810ab08eac4502201a03d5885e7db6923d616873e5974344583f9c2cb0ad0299",
+    "include/mcr/math/vec3.hpp": "6ed73f6e66b6c6e2ec1488c8a492b517960c0d5acc49bc9f1a03953eaa5c9b0e",
+    "src/camera/pinhole.cpp": "58a059a22850e0ad8c6247987fe6d11b7e96a4cd7acc3a88bc6e55bcc994df14",
+    "src/geometry/aabb.cpp": "3f4d4f2da7ed34827da55f7de6bb09e0b82143aad74fba6b888e7bc19b7aafd7",
+    "src/math/rational.cpp": "ff35737b6085cb3e3f2e355dff9f08d4eafc57b0371b7aa3e4fa441718f251bf",
+    "tools/capture_common.py": "1de4010f80e59bfcedc4a5ff689ed747636df8e11df661251d3288e8187768ce"
+  }
+}

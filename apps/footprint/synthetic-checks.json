@@ -1,0 +1,125 @@
+{
+  "synthetic_only": true,
+  "compared_pose_state_variant_layers": {
+    "nearest": 96,
+    "footprint": 96
+  },
+  "hand_integral_rgb": [
+    16,
+    24,
+    9
+  ],
+  "full_native_scores_matched": 114244,
+  "sealed_stage_tampering_rejected": true,
+  "assessments": {
+    "nearest": {
+      "near": "PASS",
+      "depth9": "PARTIAL",
+      "far_bricks": "PARTIAL",
+      "layered": "PARTIAL",
+      "hidden": "PASS"
+    },
+    "footprint": {
+      "near": "PASS",
+      "depth9": "PASS",
+      "far_bricks": "PARTIAL",
+      "layered": "PASS",
+      "hidden": "PASS"
+    }
+  },
+  "decisions": {
+    "near": {
+      "nearest": 1,
+      "footprint": 1
+    },
+    "depth9": {
+      "nearest": 1,
+      "footprint": 1
+    },
+    "far_bricks": {
+      "nearest": 1,
+      "footprint": 1
+    },
+    "layered": {
+      "nearest": 8,
+      "footprint": 8
+    },
+    "hidden": {
+      "nearest": 2197,
+      "footprint": 2197
+    }
+  },
+  "full_region_mae": {
+    "nearest": {
+      "near": {
+        "face": 0.0,
+        "background": 0.0
+      },
+      "depth9": {
+        "face": 2.101084812623274,
+        "background": 0.0
+      },
+      "far_bricks": {
+        "face": 2.6676954732510287,
+        "background": 0.0
+      },
+      "layered": {
+        "background": 0.0,
+        "A": 0.0,
+        "B": 1.077277970011534,
+        "C": 5.831649831649831,
+        "D": 3.356902356902357
+      },
+      "hidden": {
+        "background": 0.0,
+        "A": 0.0,
+        "B": null,
+        "C": null,
+        "D": null
+      }
+    },
+    "footprint": {
+      "near": {
+        "face": 0.0,
+        "background": 0.0
+      },
+      "depth9": {
+        "face": 0.0,
+        "background": 0.0
+      },
+      "far_bricks": {
+        "face": 2.0,
+        "background": 0.0
+      },
+      "layered": {
+        "background": 0.0,
+        "A": 0.0,
+        "B": 0.0,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "hidden": {
+        "background": 0.0,
+        "A": 0.0,
+        "B": null,
+        "C": null,
+        "D": null
+      }
+    }
+  },
+  "bounds_checked": {
+    "nearest": {
+      "layered": 105,
+      "hidden": 14
+    },
+    "footprint": {
+      "layered": 105,
+      "hidden": 14
+    }
+  },
+  "injected_far_signed_rgb": [
+    1,
+    2,
+    3
+  ]
+}
