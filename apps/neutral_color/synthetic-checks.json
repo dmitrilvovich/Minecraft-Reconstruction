@@ -1,0 +1,77 @@
+{
+  "synthetic_only": true,
+  "selected_texture_masks": {
+    "gray3": {
+      "full": 6400,
+      "primary": 6084,
+      "strict": 2304,
+      "plateau": 3916
+    },
+    "white3": {
+      "full": 6400,
+      "primary": 6084,
+      "strict": 2304,
+      "plateau": 3264
+    },
+    "white13": {
+      "full": 324,
+      "primary": 16,
+      "strict": 4,
+      "plateau": 25
+    },
+    "gray9": {
+      "full": 676,
+      "primary": 196,
+      "strict": 16,
+      "plateau": 169
+    },
+    "gray13": {
+      "full": 324,
+      "primary": 16,
+      "strict": 4,
+      "plateau": 58
+    },
+    "white9": {
+      "full": 676,
+      "primary": 196,
+      "strict": 16,
+      "plateau": 74
+    }
+  },
+  "planted_cross_tone": {
+    "null": [
+      "additive",
+      "multiplicative",
+      "plate_blend",
+      "unchanged"
+    ],
+    "offset": [
+      "additive"
+    ],
+    "gain": [
+      "multiplicative"
+    ],
+    "plate_blend": [
+      "plate_blend"
+    ],
+    "other_color": []
+  },
+  "known_offset_recovered_at_both_depths": true,
+  "independent_forward_painter_faces": 6,
+  "matched_texel_composition_control": true,
+  "oak_fit_pixels": 5776,
+  "baseline_tampering_rejected": true,
+  "failed_controls": [
+    "opening/closing background differs inside the scored crop",
+    "gray near control changed in the crop"
+  ],
+  "free_color_checked": [
+    "zero",
+    "plate",
+    "other target",
+    "zero at 9",
+    "expansion",
+    "decreasing"
+  ],
+  "new_genuine_neutral_captures_evaluated": 0
+}
