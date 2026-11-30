@@ -1,0 +1,10 @@
+{
+  "oblique": {"viewport":[640,480],"vertical_fov":90,"eye":[3.5,79.5,5.5],"yaw":149,"pitch":-18,"working_rectangle":[192,112,256,256],"cells":[[0,81,0],[-1,82,-1],[0,82,0]],"labels":["A","B","C"]},
+  "reverse": {"viewport":[640,480],"vertical_fov":90,"eye":[-3.5,84.5,-4.5],"yaw":-38,"pitch":25,"working_rectangle":[192,112,256,256],"cells":[[0,81,0],[-1,82,-1],[0,82,0]],"labels":["A","B","C"]},
+  "calibration": {
+    "south":[[0.5,81.5,4],180,0],"north":[[0.5,81.5,-3],0,0],
+    "east":[[4,81.5,0.5],90,0],"west":[[-3,81.5,0.5],-90,0],
+    "up":[[0.5,85,0.5],180,90],"down":[[0.5,78,0.5],180,-90]
+  },
+  "part2":{"directions":["south","east","down"],"targets":["bricks","overhang"]}
+}

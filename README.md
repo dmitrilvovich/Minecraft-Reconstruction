@@ -101,3 +101,5 @@ The [experimental pixel-footprint sampler](apps/footprint/README.md) averages th
 The [neutral-color distance diagnostic](apps/neutral_color/README.md) measures signed RGB errors on gray and white concrete at 3, 9 and 13 blocks. Its [eleven-frame capture card](apps/neutral_color/CAPTURE.md) and analysis rules are frozen before the new real capture; the comparison does not change reconstruction.
 
 The [ten-cell doorway demonstration](apps/doorway/README.md) reconstructs an oak-and-stone-brick frame from a synthetic image, infers air in the opening, and preserves all hidden alternatives. Its [independent verification and timings](apps/doorway/RESULTS.md) cover the full 13-state domain at every cell. Part 1 is synthetic only; the [future Minecraft capture protocol](apps/doorway/CAPTURE.md) is frozen.
+
+The [experimental additional-face renderer](apps/faces/README.md) extends that fixed south-face control to separately calibrated cube and slab faces. [Independent synthetic results](apps/faces/RESULTS.md) separate mask coverage from pixel accuracy and search time. The [oblique Minecraft protocol](apps/faces/CAPTURE.md) is frozen for a later real-image validation.

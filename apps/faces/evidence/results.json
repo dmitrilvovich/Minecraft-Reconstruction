@@ -1,0 +1,1718 @@
+{
+  "scope": "synthetic only",
+  "freeze": "379be5770e2beb00b4d7bbd2f7ae0229036d267a868224c8452925f8ac8b2d08",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "machine": "x86_64",
+  "tag_probes": 144,
+  "filter_probes": {
+    "raw_RGB_max_error": 8.279243957076687e-11,
+    "pixels": 14349,
+    "partial_pixel_footprints": 1632
+  },
+  "layers": {
+    "oblique/nearest": {
+      "layers": 48,
+      "compared_foreground_RGB_pixels": 76650,
+      "mask_differences": 0,
+      "RGB_differences": 0,
+      "max_axial_depth_error": 8.881784197001252e-15
+    },
+    "oblique/footprint": {
+      "layers": 48,
+      "compared_foreground_RGB_pixels": 76650,
+      "mask_differences": 0,
+      "RGB_differences": 0,
+      "max_axial_depth_error": 8.881784197001252e-15
+    },
+    "reverse/nearest": {
+      "layers": 48,
+      "compared_foreground_RGB_pixels": 88724,
+      "mask_differences": 0,
+      "RGB_differences": 0,
+      "max_axial_depth_error": 5.329070518200751e-15
+    },
+    "reverse/footprint": {
+      "layers": 48,
+      "compared_foreground_RGB_pixels": 88724,
+      "mask_differences": 0,
+      "RGB_differences": 0,
+      "max_axial_depth_error": 5.329070518200751e-15
+    },
+    "doorway/nearest": {
+      "layers": 160,
+      "compared_foreground_RGB_pixels": 776570,
+      "mask_differences": 0,
+      "RGB_differences": 0,
+      "max_axial_depth_error": 1.021405182655144e-14
+    },
+    "doorway/footprint": {
+      "layers": 160,
+      "compared_foreground_RGB_pixels": 776570,
+      "mask_differences": 0,
+      "RGB_differences": 0,
+      "max_axial_depth_error": 1.021405182655144e-14
+    }
+  },
+  "checks": {
+    "oblique/coverage": {
+      "south_only": 304070,
+      "extended": 307200,
+      "max_candidate_cells_per_ray": 3,
+      "multi_owner_rays": 1538,
+      "state_dependent_entry_rays": 1513
+    },
+    "reverse/coverage": {
+      "south_only": 302891,
+      "extended": 307200,
+      "max_candidate_cells_per_ray": 3,
+      "multi_owner_rays": 2708,
+      "state_dependent_entry_rays": 1563
+    },
+    "restricted-doorway": {
+      "worlds": 64,
+      "explicit_costs": 64,
+      "audited_bounds": 13,
+      "strict_prunes": 4,
+      "closed_worlds": 4,
+      "best": 0,
+      "optima": 2,
+      "gap": 2485480,
+      "optimal_scenes": [
+        [
+          10,
+          10,
+          10,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "corner_at_horizon": 68,
+    "legacy_layers_bitwise": 320,
+    "historical_doorway_replay": {
+      "open/nearest": {
+        "cost2": 32280,
+        "optimal_count": 2,
+        "identical_trace": true
+      },
+      "blocked/nearest": {
+        "cost2": 0,
+        "optimal_count": 13,
+        "identical_trace": true
+      },
+      "scramble/nearest": {
+        "cost2": 535191,
+        "optimal_count": 2,
+        "identical_trace": true
+      },
+      "open/footprint": {
+        "cost2": 0,
+        "optimal_count": 2,
+        "identical_trace": true
+      },
+      "blocked/footprint": {
+        "cost2": 0,
+        "optimal_count": 13,
+        "identical_trace": true
+      },
+      "scramble/footprint": {
+        "cost2": 505376,
+        "optimal_count": 2,
+        "identical_trace": true
+      }
+    },
+    "native_singleton_costs": 15
+  },
+  "timings": [
+    {
+      "paired_command_seconds": 7.072353898000074,
+      "methods": {
+        "bricks/nearest": {
+          "atlas_seconds": 0.24563848100024188,
+          "native": {
+            "factor_preparation": 0.003587615,
+            "first_witness": 1.984e-06,
+            "first_optimum": 0.000161201,
+            "certified": 0.000181992
+          },
+          "solve_with_diagnostics": 0.326039299000513
+        },
+        "bricks/footprint": {
+          "atlas_seconds": 0.2883267399993201,
+          "native": {
+            "factor_preparation": 0.003525142,
+            "first_witness": 1.582e-06,
+            "first_optimum": 8.4276e-05,
+            "certified": 0.000139838
+          },
+          "solve_with_diagnostics": 0.3595278019993202
+        },
+        "overhang/nearest": {
+          "atlas_seconds": 0.30988632700064045,
+          "native": {
+            "factor_preparation": 0.005325358,
+            "first_witness": 1.708e-06,
+            "first_optimum": 0.000234692,
+            "certified": 0.000248096
+          },
+          "solve_with_diagnostics": 0.3906269959998099
+        },
+        "overhang/footprint": {
+          "atlas_seconds": 0.3605232939999041,
+          "native": {
+            "factor_preparation": 0.003392105,
+            "first_witness": 2.182e-06,
+            "first_optimum": 9.2372e-05,
+            "certified": 0.000104907
+          },
+          "solve_with_diagnostics": 0.446006860000125
+        }
+      }
+    },
+    {
+      "paired_command_seconds": 6.324191294000229,
+      "methods": {
+        "bricks/nearest": {
+          "atlas_seconds": 0.24938190300053975,
+          "native": {
+            "factor_preparation": 0.010171577,
+            "first_witness": 2.167e-06,
+            "first_optimum": 0.000105169,
+            "certified": 0.000125567
+          },
+          "solve_with_diagnostics": 0.3726129220003713
+        },
+        "bricks/footprint": {
+          "atlas_seconds": 0.2577847759994256,
+          "native": {
+            "factor_preparation": 0.003199294,
+            "first_witness": 1.593e-06,
+            "first_optimum": 7.3503e-05,
+            "certified": 9.4182e-05
+          },
+          "solve_with_diagnostics": 0.32895877600003587
+        },
+        "overhang/nearest": {
+          "atlas_seconds": 0.23441961200023798,
+          "native": {
+            "factor_preparation": 0.004945896,
+            "first_witness": 1.656e-06,
+            "first_optimum": 0.000108832,
+            "certified": 0.000122407
+          },
+          "solve_with_diagnostics": 0.3215605390005294
+        },
+        "overhang/footprint": {
+          "atlas_seconds": 0.2534302320000279,
+          "native": {
+            "factor_preparation": 0.003566644,
+            "first_witness": 1.533e-06,
+            "first_optimum": 9.1448e-05,
+            "certified": 0.000104023
+          },
+          "solve_with_diagnostics": 0.32527699199999915
+        }
+      }
+    },
+    {
+      "paired_command_seconds": 6.905148066999573,
+      "methods": {
+        "bricks/nearest": {
+          "atlas_seconds": 0.2261172610005815,
+          "native": {
+            "factor_preparation": 0.004177834,
+            "first_witness": 3.8966e-05,
+            "first_optimum": 0.00013769,
+            "certified": 0.000158279
+          },
+          "solve_with_diagnostics": 0.30943314700016344
+        },
+        "bricks/footprint": {
+          "atlas_seconds": 0.26576736500010156,
+          "native": {
+            "factor_preparation": 0.003310358,
+            "first_witness": 1.647e-06,
+            "first_optimum": 7.0416e-05,
+            "certified": 8.8804e-05
+          },
+          "solve_with_diagnostics": 0.33577776699985407
+        },
+        "overhang/nearest": {
+          "atlas_seconds": 0.24653013900024234,
+          "native": {
+            "factor_preparation": 0.004325593,
+            "first_witness": 1.877e-06,
+            "first_optimum": 0.00010004,
+            "certified": 0.000113562
+          },
+          "solve_with_diagnostics": 0.32815741800004616
+        },
+        "overhang/footprint": {
+          "atlas_seconds": 0.30333125600009225,
+          "native": {
+            "factor_preparation": 0.003777092,
+            "first_witness": 1.626e-06,
+            "first_optimum": 9.0877e-05,
+            "certified": 0.000103334
+          },
+          "solve_with_diagnostics": 0.3849287090006328
+        }
+      }
+    }
+  ],
+  "runs": {
+    "oblique-overhang-nearest": {
+      "worlds": 2197,
+      "explicit_costs": 2197,
+      "audited_bounds": 40,
+      "strict_prunes": 24,
+      "closed_worlds": 13,
+      "best": 167222,
+      "optima": 1,
+      "gap": 405030,
+      "optimal_scenes": [
+        [
+          2,
+          7,
+          6
+        ]
+      ],
+      "counters": {
+        "nodes": 40,
+        "exact_scenes": 14,
+        "pruned_branches": 24,
+        "pruned_worlds": 2184,
+        "terminal_worlds": 13,
+        "terminal_boxes": 13,
+        "uniform_boxes": 0,
+        "bounds": 27,
+        "groups": 21
+      },
+      "seconds": {
+        "factor_preparation": 0.004453943,
+        "first_witness": 2.02e-06,
+        "first_optimum": 0.000238232,
+        "certified": 0.00025221
+      },
+      "atlas_seconds": 0.23996533700028522,
+      "added_first_hits": {
+        "background": {
+          "pixels": 416,
+          "mae": 0.0,
+          "max": 0
+        },
+        "south": {
+          "pixels": 677,
+          "mae": 2.0137863121614967,
+          "max": 37
+        },
+        "east": {
+          "pixels": 943,
+          "mae": 2.16684340756451,
+          "max": 23
+        },
+        "down": {
+          "pixels": 1094,
+          "mae": 2.8363802559414992,
+          "max": 23
+        }
+      },
+      "scored_mae": 0.13749186197916666,
+      "scored_max": 37
+    },
+    "oblique-incoherent-nearest": {
+      "worlds": 2197,
+      "explicit_costs": 2197,
+      "audited_bounds": 40,
+      "strict_prunes": 24,
+      "closed_worlds": 13,
+      "best": 262686,
+      "optima": 1,
+      "gap": 307297,
+      "optimal_scenes": [
+        [
+          2,
+          7,
+          6
+        ]
+      ],
+      "counters": {
+        "nodes": 40,
+        "exact_scenes": 14,
+        "pruned_branches": 24,
+        "pruned_worlds": 2184,
+        "terminal_worlds": 13,
+        "terminal_boxes": 13,
+        "uniform_boxes": 0,
+        "bounds": 27,
+        "groups": 21
+      },
+      "seconds": {
+        "factor_preparation": 0.005244723,
+        "first_witness": 1.886e-06,
+        "first_optimum": 0.000107703,
+        "certified": 0.000122574
+      },
+      "atlas_seconds": 0.23996533700028522,
+      "added_first_hits": {
+        "background": {
+          "pixels": 416,
+          "mae": 0.0,
+          "max": 0
+        },
+        "south": {
+          "pixels": 677,
+          "mae": 3.0438207779419004,
+          "max": 37
+        },
+        "east": {
+          "pixels": 943,
+          "mae": 2.8427006009190525,
+          "max": 23
+        },
+        "down": {
+          "pixels": 1094,
+          "mae": 2.9186471663619744,
+          "max": 23
+        }
+      },
+      "scored_mae": 0.17968241373697916,
+      "scored_max": 37
+    },
+    "oblique-overhang-footprint": {
+      "worlds": 2197,
+      "explicit_costs": 2197,
+      "audited_bounds": 40,
+      "strict_prunes": 24,
+      "closed_worlds": 13,
+      "best": 0,
+      "optima": 1,
+      "gap": 389479,
+      "optimal_scenes": [
+        [
+          2,
+          7,
+          6
+        ]
+      ],
+      "counters": {
+        "nodes": 40,
+        "exact_scenes": 14,
+        "pruned_branches": 24,
+        "pruned_worlds": 2184,
+        "terminal_worlds": 13,
+        "terminal_boxes": 13,
+        "uniform_boxes": 0,
+        "bounds": 27,
+        "groups": 21
+      },
+      "seconds": {
+        "factor_preparation": 0.003749246,
+        "first_witness": 1.92e-06,
+        "first_optimum": 0.000120782,
+        "certified": 0.000134261
+      },
+      "atlas_seconds": 0.26529480699991836,
+      "added_first_hits": {
+        "background": {
+          "pixels": 416,
+          "mae": 0.0,
+          "max": 0
+        },
+        "south": {
+          "pixels": 677,
+          "mae": 0.0,
+          "max": 0
+        },
+        "east": {
+          "pixels": 943,
+          "mae": 0.0,
+          "max": 0
+        },
+        "down": {
+          "pixels": 1094,
+          "mae": 0.0,
+          "max": 0
+        }
+      },
+      "scored_mae": 0.0,
+      "scored_max": 0
+    },
+    "oblique-incoherent-footprint": {
+      "worlds": 2197,
+      "explicit_costs": 2197,
+      "audited_bounds": 40,
+      "strict_prunes": 24,
+      "closed_worlds": 13,
+      "best": 92513,
+      "optima": 1,
+      "gap": 292502,
+      "optimal_scenes": [
+        [
+          2,
+          7,
+          6
+        ]
+      ],
+      "counters": {
+        "nodes": 40,
+        "exact_scenes": 14,
+        "pruned_branches": 24,
+        "pruned_worlds": 2184,
+        "terminal_worlds": 13,
+        "terminal_boxes": 13,
+        "uniform_boxes": 0,
+        "bounds": 27,
+        "groups": 21
+      },
+      "seconds": {
+        "factor_preparation": 0.003356351,
+        "first_witness": 1.455e-06,
+        "first_optimum": 9.7527e-05,
+        "certified": 0.00011183
+      },
+      "atlas_seconds": 0.26529480699991836,
+      "added_first_hits": {
+        "background": {
+          "pixels": 416,
+          "mae": 0.0,
+          "max": 0
+        },
+        "south": {
+          "pixels": 677,
+          "mae": 1.2191038897095028,
+          "max": 23
+        },
+        "east": {
+          "pixels": 943,
+          "mae": 0.8738069989395546,
+          "max": 19
+        },
+        "down": {
+          "pixels": 1094,
+          "mae": 0.10847044485070079,
+          "max": 13
+        }
+      },
+      "scored_mae": 0.050501505533854164,
+      "scored_max": 23
+    },
+    "reverse-rotated-stone-nearest": {
+      "worlds": 2197,
+      "explicit_costs": 2197,
+      "audited_bounds": 53,
+      "strict_prunes": 23,
+      "closed_worlds": 26,
+      "best": 170194,
+      "optima": 4,
+      "gap": 268804,
+      "optimal_scenes": [
+        [
+          1,
+          7,
+          4
+        ],
+        [
+          1,
+          7,
+          6
+        ],
+        [
+          2,
+          7,
+          4
+        ],
+        [
+          2,
+          7,
+          6
+        ]
+      ],
+      "counters": {
+        "nodes": 53,
+        "exact_scenes": 27,
+        "pruned_branches": 23,
+        "pruned_worlds": 2171,
+        "terminal_worlds": 26,
+        "terminal_boxes": 26,
+        "uniform_boxes": 0,
+        "bounds": 27,
+        "groups": 18
+      },
+      "seconds": {
+        "factor_preparation": 0.003948836,
+        "first_witness": 2.0951e-05,
+        "first_optimum": 0.000121608,
+        "certified": 0.000173208
+      },
+      "atlas_seconds": 0.2610493290003433,
+      "added_first_hits": {
+        "north": {
+          "pixels": 2070,
+          "mae": 1.6888888888888889,
+          "max": 33
+        },
+        "west": {
+          "pixels": 1279,
+          "mae": 1.26713578316393,
+          "max": 30
+        },
+        "up": {
+          "pixels": 960,
+          "mae": 4.055555555555555,
+          "max": 30
+        }
+      },
+      "scored_mae": 0.137481689453125,
+      "scored_max": 33
+    },
+    "reverse-rotated-stone-footprint": {
+      "worlds": 2197,
+      "explicit_costs": 2197,
+      "audited_bounds": 53,
+      "strict_prunes": 23,
+      "closed_worlds": 26,
+      "best": 0,
+      "optima": 4,
+      "gap": 292742,
+      "optimal_scenes": [
+        [
+          1,
+          7,
+          4
+        ],
+        [
+          1,
+          7,
+          6
+        ],
+        [
+          2,
+          7,
+          4
+        ],
+        [
+          2,
+          7,
+          6
+        ]
+      ],
+      "counters": {
+        "nodes": 53,
+        "exact_scenes": 27,
+        "pruned_branches": 23,
+        "pruned_worlds": 2171,
+        "terminal_worlds": 26,
+        "terminal_boxes": 26,
+        "uniform_boxes": 0,
+        "bounds": 27,
+        "groups": 18
+      },
+      "seconds": {
+        "factor_preparation": 0.004861686,
+        "first_witness": 1.706e-06,
+        "first_optimum": 0.00011256,
+        "certified": 0.000763486
+      },
+      "atlas_seconds": 0.25881251800001337,
+      "added_first_hits": {
+        "north": {
+          "pixels": 2070,
+          "mae": 0.0,
+          "max": 0
+        },
+        "west": {
+          "pixels": 1279,
+          "mae": 0.0,
+          "max": 0
+        },
+        "up": {
+          "pixels": 960,
+          "mae": 0.0,
+          "max": 0
+        }
+      },
+      "scored_mae": 0.0,
+      "scored_max": 0
+    },
+    "doorway-open-nearest": {
+      "worlds": 137858491849,
+      "explicit_costs": 0,
+      "audited_bounds": 131,
+      "strict_prunes": 108,
+      "closed_worlds": 13,
+      "best": 249467,
+      "optima": 2,
+      "gap": null,
+      "optimal_scenes": [
+        [
+          10,
+          10,
+          10,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2
+        ]
+      ],
+      "counters": {
+        "nodes": 131,
+        "exact_scenes": 14,
+        "pruned_branches": 108,
+        "pruned_worlds": 137858491836,
+        "terminal_worlds": 13,
+        "terminal_boxes": 13,
+        "uniform_boxes": 0,
+        "bounds": 118,
+        "groups": 62
+      },
+      "seconds": {
+        "factor_preparation": 0.017501428,
+        "first_witness": 4.4443e-05,
+        "first_optimum": 0.001403542,
+        "certified": 0.001521885
+      },
+      "atlas_seconds": 0.8687349740002901,
+      "added_first_hits": {
+        "background": {
+          "pixels": 1800,
+          "mae": 0.0,
+          "max": 0
+        },
+        "south": {
+          "pixels": 10270,
+          "mae": 0.0,
+          "max": 0
+        },
+        "east": {
+          "pixels": 1380,
+          "mae": 3.033816425120773,
+          "max": 27
+        },
+        "west": {
+          "pixels": 1380,
+          "mae": 2.8640096618357487,
+          "max": 29
+        },
+        "down": {
+          "pixels": 798,
+          "mae": 3.654135338345865,
+          "max": 30
+        }
+      },
+      "scored_mae": 0.1851704632319217,
+      "scored_max": 33
+    },
+    "doorway-blocked-nearest": {
+      "worlds": 137858491849,
+      "explicit_costs": 0,
+      "audited_bounds": 118,
+      "strict_prunes": 108,
+      "closed_worlds": 13,
+      "best": 94146,
+      "optima": 13,
+      "gap": null,
+      "optimal_scenes": [
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          3
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          4
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          5
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          6
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          7
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          8
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          9
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          10
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          11
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          12
+        ]
+      ],
+      "counters": {
+        "nodes": 118,
+        "exact_scenes": 2,
+        "pruned_branches": 108,
+        "pruned_worlds": 137858491836,
+        "terminal_worlds": 13,
+        "terminal_boxes": 1,
+        "uniform_boxes": 1,
+        "bounds": 118,
+        "groups": 62
+      },
+      "seconds": {
+        "factor_preparation": 0.01651659,
+        "first_witness": 7.243e-06,
+        "first_optimum": 0.001101459,
+        "certified": 0.001171766
+      },
+      "atlas_seconds": 0.8687349740002901,
+      "added_first_hits": {
+        "background": {
+          "pixels": 1200,
+          "mae": 0.0,
+          "max": 0
+        },
+        "south": {
+          "pixels": 13138,
+          "mae": 0.0,
+          "max": 0
+        },
+        "east": {
+          "pixels": 645,
+          "mae": 3.5860465116279068,
+          "max": 27
+        },
+        "west": {
+          "pixels": 645,
+          "mae": 3.440826873385013,
+          "max": 29
+        }
+      },
+      "scored_mae": 0.06929113795036437,
+      "scored_max": 29
+    },
+    "doorway-open-footprint": {
+      "worlds": 137858491849,
+      "explicit_costs": 0,
+      "audited_bounds": 131,
+      "strict_prunes": 108,
+      "closed_worlds": 13,
+      "best": 0,
+      "optima": 2,
+      "gap": null,
+      "optimal_scenes": [
+        [
+          10,
+          10,
+          10,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          2
+        ]
+      ],
+      "counters": {
+        "nodes": 131,
+        "exact_scenes": 14,
+        "pruned_branches": 108,
+        "pruned_worlds": 137858491836,
+        "terminal_worlds": 13,
+        "terminal_boxes": 13,
+        "uniform_boxes": 0,
+        "bounds": 118,
+        "groups": 62
+      },
+      "seconds": {
+        "factor_preparation": 0.099050744,
+        "first_witness": 6.847e-06,
+        "first_optimum": 0.001108774,
+        "certified": 0.001190331
+      },
+      "atlas_seconds": 1.171341983000275,
+      "added_first_hits": {
+        "background": {
+          "pixels": 1800,
+          "mae": 0.0,
+          "max": 0
+        },
+        "south": {
+          "pixels": 10270,
+          "mae": 0.0,
+          "max": 0
+        },
+        "east": {
+          "pixels": 1380,
+          "mae": 0.0,
+          "max": 0
+        },
+        "west": {
+          "pixels": 1380,
+          "mae": 0.0,
+          "max": 0
+        },
+        "down": {
+          "pixels": 798,
+          "mae": 0.0,
+          "max": 0
+        }
+      },
+      "scored_mae": 0.0,
+      "scored_max": 0
+    },
+    "doorway-blocked-footprint": {
+      "worlds": 137858491849,
+      "explicit_costs": 0,
+      "audited_bounds": 118,
+      "strict_prunes": 108,
+      "closed_worlds": 13,
+      "best": 0,
+      "optima": 13,
+      "gap": null,
+      "optimal_scenes": [
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          3
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          4
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          5
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          6
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          7
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          8
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          9
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          10
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          11
+        ],
+        [
+          10,
+          10,
+          10,
+          1,
+          7,
+          1,
+          1,
+          0,
+          1,
+          12
+        ]
+      ],
+      "counters": {
+        "nodes": 118,
+        "exact_scenes": 2,
+        "pruned_branches": 108,
+        "pruned_worlds": 137858491836,
+        "terminal_worlds": 13,
+        "terminal_boxes": 1,
+        "uniform_boxes": 1,
+        "bounds": 118,
+        "groups": 62
+      },
+      "seconds": {
+        "factor_preparation": 0.082356798,
+        "first_witness": 7.594e-06,
+        "first_optimum": 0.001152015,
+        "certified": 0.001225966
+      },
+      "atlas_seconds": 1.171341983000275,
+      "added_first_hits": {
+        "background": {
+          "pixels": 1200,
+          "mae": 0.0,
+          "max": 0
+        },
+        "south": {
+          "pixels": 13138,
+          "mae": 0.0,
+          "max": 0
+        },
+        "east": {
+          "pixels": 645,
+          "mae": 0.0,
+          "max": 0
+        },
+        "west": {
+          "pixels": 645,
+          "mae": 0.0,
+          "max": 0
+        }
+      },
+      "scored_mae": 0.0,
+      "scored_max": 0
+    }
+  },
+  "seals": [
+    "26dca9b7074fb32a709dbf173fd16f1777f04aaab80cf53287db684b2c65df82",
+    "6ed36c98fbe9d63456b8e92d3880ed5e8a6c6154504581856493c1d8b774a1b1",
+    "3f23cb75626019e7b1666f5bda049efbe3d9fe0623d6c3bd836b844c03a628b0"
+  ],
+  "oblique_acceptance": {
+    "bricks/nearest": {
+      "worlds": 2197,
+      "explicit_costs": 2197,
+      "audited_bounds": 40,
+      "strict_prunes": 24,
+      "closed_worlds": 13,
+      "best": 79888,
+      "optima": 1,
+      "gap": 444320,
+      "optimal_scenes": [
+        [
+          10,
+          0,
+          0
+        ]
+      ],
+      "by_support": {
+        "old-south": {
+          "background": {
+            "pixels": 303659,
+            "mae": 0.0
+          },
+          "south": {
+            "pixels": 411,
+            "mae": 1.1281427412814273
+          }
+        },
+        "added": {
+          "background": {
+            "pixels": 1064,
+            "mae": 0.0
+          },
+          "south": {
+            "pixels": 965,
+            "mae": 1.8379965457685665
+          },
+          "east": {
+            "pixels": 700,
+            "mae": 2.0142857142857142
+          },
+          "down": {
+            "pixels": 401,
+            "mae": 2.536990856192851
+          }
+        }
+      },
+      "verdict": "PARTIAL",
+      "truth_optimal": true,
+      "regions": {
+        "A/south": {
+          "pixels": 1376,
+          "mae": 1.625968992248062,
+          "signed_observed_minus_predicted": [
+            -0.1119186046511628,
+            0.08212209302325581,
+            -0.18531976744186046
+          ]
+        },
+        "A/east": {
+          "pixels": 700,
+          "mae": 2.0142857142857142,
+          "signed_observed_minus_predicted": [
+            -0.3142857142857143,
+            0.008571428571428572,
+            -0.08857142857142856
+          ]
+        },
+        "A/down": {
+          "pixels": 401,
+          "mae": 2.536990856192851,
+          "signed_observed_minus_predicted": [
+            0.2119700748129676,
+            0.11471321695760599,
+            -0.40648379052369077
+          ]
+        },
+        "background": {
+          "pixels": 304723,
+          "mae": 0.0
+        }
+      },
+      "silhouette_disagreements": 0,
+      "scored_pixels": 307200,
+      "audit_seconds": 0.6651057509998282
+    },
+    "overhang/nearest": {
+      "worlds": 2197,
+      "explicit_costs": 2197,
+      "audited_bounds": 40,
+      "strict_prunes": 24,
+      "closed_worlds": 13,
+      "best": 168003,
+      "optima": 1,
+      "gap": 406140,
+      "optimal_scenes": [
+        [
+          2,
+          7,
+          6
+        ]
+      ],
+      "by_support": {
+        "old-south": {
+          "background": {
+            "pixels": 302792,
+            "mae": 0.0
+          },
+          "south": {
+            "pixels": 1278,
+            "mae": 1.99113197704747
+          }
+        },
+        "added": {
+          "background": {
+            "pixels": 416,
+            "mae": 0.0
+          },
+          "south": {
+            "pixels": 677,
+            "mae": 2.0743476120137863
+          },
+          "east": {
+            "pixels": 943,
+            "mae": 2.184164015553199
+          },
+          "down": {
+            "pixels": 1094,
+            "mae": 2.871419865935405
+          }
+        }
+      },
+      "verdict": "PARTIAL",
+      "truth_optimal": true,
+      "regions": {
+        "A/south": {
+          "pixels": 720,
+          "mae": 2.401851851851852,
+          "signed_observed_minus_predicted": [
+            -0.26944444444444443,
+            0.12638888888888888,
+            -0.1597222222222222
+          ]
+        },
+        "A/east": {
+          "pixels": 360,
+          "mae": 2.435185185185185,
+          "signed_observed_minus_predicted": [
+            -0.10833333333333334,
+            0.005555555555555556,
+            -0.13055555555555556
+          ]
+        },
+        "A/down": {
+          "pixels": 401,
+          "mae": 4.658354114713217,
+          "signed_observed_minus_predicted": [
+            0.27680798004987534,
+            0.02493765586034913,
+            -0.2518703241895262
+          ]
+        },
+        "B/south": {
+          "pixels": 674,
+          "mae": 1.9812067260138477,
+          "signed_observed_minus_predicted": [
+            -0.037091988130563795,
+            0.5474777448071216,
+            0.050445103857566766
+          ]
+        },
+        "B/east": {
+          "pixels": 292,
+          "mae": 2.220319634703196,
+          "signed_observed_minus_predicted": [
+            0.04794520547945205,
+            0.08561643835616438,
+            -0.13013698630136986
+          ]
+        },
+        "B/down": {
+          "pixels": 50,
+          "mae": 1.62,
+          "signed_observed_minus_predicted": [
+            0.0,
+            0.14,
+            -0.84
+          ]
+        },
+        "C/south": {
+          "pixels": 561,
+          "mae": 1.576351752822341,
+          "signed_observed_minus_predicted": [
+            -0.1925133689839572,
+            -0.10873440285204991,
+            -0.1925133689839572
+          ]
+        },
+        "C/east": {
+          "pixels": 291,
+          "mae": 1.8373424971363115,
+          "signed_observed_minus_predicted": [
+            -0.24742268041237114,
+            -0.140893470790378,
+            -0.058419243986254296
+          ]
+        },
+        "C/down": {
+          "pixels": 643,
+          "mae": 1.8543286677034734,
+          "signed_observed_minus_predicted": [
+            0.26283048211508553,
+            -0.049766718506998445,
+            -0.3701399688958009
+          ]
+        },
+        "background": {
+          "pixels": 303208,
+          "mae": 0.0
+        }
+      },
+      "silhouette_disagreements": 0,
+      "scored_pixels": 307200,
+      "audit_seconds": 0.7828222910002296
+    },
+    "bricks/footprint": {
+      "worlds": 2197,
+      "explicit_costs": 2197,
+      "audited_bounds": 40,
+      "strict_prunes": 24,
+      "closed_worlds": 13,
+      "best": 979,
+      "optima": 1,
+      "gap": 443552,
+      "optimal_scenes": [
+        [
+          10,
+          0,
+          0
+        ]
+      ],
+      "by_support": {
+        "old-south": {
+          "background": {
+            "pixels": 303659,
+            "mae": 0.0
+          },
+          "south": {
+            "pixels": 411,
+            "mae": 0.0575831305758313
+          }
+        },
+        "added": {
+          "background": {
+            "pixels": 1064,
+            "mae": 0.0
+          },
+          "south": {
+            "pixels": 965,
+            "mae": 0.08808290155440414
+          },
+          "east": {
+            "pixels": 700,
+            "mae": 0.18285714285714286
+          },
+          "down": {
+            "pixels": 401,
+            "mae": 0.22360764754779716
+          }
+        }
+      },
+      "verdict": "PASS",
+      "truth_optimal": true,
+      "regions": {
+        "A/south": {
+          "pixels": 1376,
+          "mae": 0.07897286821705427,
+          "signed_observed_minus_predicted": [
+            -0.024709302325581394,
+            0.19622093023255813,
+            0.015988372093023256
+          ]
+        },
+        "A/east": {
+          "pixels": 700,
+          "mae": 0.18285714285714286,
+          "signed_observed_minus_predicted": [
+            -0.26142857142857145,
+            0.004285714285714286,
+            -0.28285714285714286
+          ]
+        },
+        "A/down": {
+          "pixels": 401,
+          "mae": 0.22360764754779716,
+          "signed_observed_minus_predicted": [
+            0.1371571072319202,
+            -0.07481296758104738,
+            -0.45885286783042395
+          ]
+        },
+        "background": {
+          "pixels": 304723,
+          "mae": 0.0
+        }
+      },
+      "silhouette_disagreements": 0,
+      "scored_pixels": 307200,
+      "audit_seconds": 0.68473624499984
+    },
+    "overhang/footprint": {
+      "worlds": 2197,
+      "explicit_costs": 2197,
+      "audited_bounds": 40,
+      "strict_prunes": 24,
+      "closed_worlds": 13,
+      "best": 1296,
+      "optima": 1,
+      "gap": 390500,
+      "optimal_scenes": [
+        [
+          2,
+          7,
+          6
+        ]
+      ],
+      "by_support": {
+        "old-south": {
+          "background": {
+            "pixels": 302792,
+            "mae": 0.0
+          },
+          "south": {
+            "pixels": 1278,
+            "mae": 0.07746478873239436
+          }
+        },
+        "added": {
+          "background": {
+            "pixels": 416,
+            "mae": 0.0
+          },
+          "south": {
+            "pixels": 677,
+            "mae": 0.11275233874938453
+          },
+          "east": {
+            "pixels": 943,
+            "mae": 0.1071049840933192
+          },
+          "down": {
+            "pixels": 1094,
+            "mae": 0.14229128580134065
+          }
+        }
+      },
+      "verdict": "PASS",
+      "truth_optimal": true,
+      "regions": {
+        "A/south": {
+          "pixels": 720,
+          "mae": 0.0699074074074074,
+          "signed_observed_minus_predicted": [
+            -0.029166666666666667,
+            0.1736111111111111,
+            0.006944444444444444
+          ]
+        },
+        "A/east": {
+          "pixels": 360,
+          "mae": 0.10185185185185185,
+          "signed_observed_minus_predicted": [
+            -0.14444444444444443,
+            0.008333333333333333,
+            -0.1527777777777778
+          ]
+        },
+        "A/down": {
+          "pixels": 401,
+          "mae": 0.16043225270157938,
+          "signed_observed_minus_predicted": [
+            0.19451371571072318,
+            -0.08229426433915212,
+            -0.20448877805486285
+          ]
+        },
+        "B/south": {
+          "pixels": 674,
+          "mae": 0.15479723046488625,
+          "signed_observed_minus_predicted": [
+            -0.026706231454005934,
+            0.4169139465875371,
+            0.020771513353115726
+          ]
+        },
+        "B/east": {
+          "pixels": 292,
+          "mae": 0.1324200913242009,
+          "signed_observed_minus_predicted": [
+            -0.10616438356164383,
+            0.010273972602739725,
+            -0.2808219178082192
+          ]
+        },
+        "B/down": {
+          "pixels": 50,
+          "mae": 0.26,
+          "signed_observed_minus_predicted": [
+            0.16,
+            -0.02,
+            -0.6
+          ]
+        },
+        "C/south": {
+          "pixels": 561,
+          "mae": 0.0368389780154486,
+          "signed_observed_minus_predicted": [
+            -0.026737967914438502,
+            0.0784313725490196,
+            0.0053475935828877
+          ]
+        },
+        "C/east": {
+          "pixels": 291,
+          "mae": 0.0882016036655212,
+          "signed_observed_minus_predicted": [
+            -0.15120274914089346,
+            0.0,
+            -0.1134020618556701
+          ]
+        },
+        "C/down": {
+          "pixels": 643,
+          "mae": 0.12182477967858994,
+          "signed_observed_minus_predicted": [
+            0.14930015552099535,
+            -0.03576982892690513,
+            -0.18040435458786935
+          ]
+        },
+        "background": {
+          "pixels": 303208,
+          "mae": 0.0
+        }
+      },
+      "silhouette_disagreements": 0,
+      "scored_pixels": 307200,
+      "audit_seconds": 0.631864381000014
+    }
+  },
+  "doorway_coverage": {
+    "old": 291446,
+    "extended": 307074,
+    "added": 15628,
+    "retained": 291446,
+    "withheld": 126,
+    "reason_combinations": {
+      "1": 126
+    },
+    "added_possible_non_south_directions": {
+      "east": 1490,
+      "west": 1490,
+      "up": 5690,
+      "east+up": 290,
+      "west+up": 290,
+      "down": 5798,
+      "east+down": 290,
+      "west+down": 290
+    }
+  }
+}

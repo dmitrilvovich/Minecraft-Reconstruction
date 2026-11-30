@@ -1,0 +1,231 @@
+{
+  "baseline_commit": "69dda3753237a7819270190b0945ddc690a321c5",
+  "scope": "Unchanged historical synthetic programs; no genuine capture inputs",
+  "legacy_single": [
+    "input spruce_slab[type=top,waterlogged=false] 0.3472222222222222",
+    "mirrored stone 0.7703993055555556",
+    "bottom stone_brick_slab[type=bottom,waterlogged=false] 0.36033347800925924",
+    "empty air 0.0",
+    "PASS"
+  ],
+  "legacy_two": [
+    "split: 169 exact scores, 2 optima, best doubled cost 8961",
+    "hidden: 169 exact scores, 13 optima, best doubled cost 0",
+    "rear-only: 169 exact scores, 1 optima, best doubled cost 1512",
+    "reverse: 169 exact scores, 2 optima, best doubled cost 575",
+    "empty: 169 exact scores, 1 optima, best doubled cost 0",
+    "incoherent: 169 exact scores, 13 optima, best doubled cost 4362250",
+    "mixed-variant: 169 exact scores, 13 optima, best doubled cost 916150",
+    "upper-weight: 169 exact scores, 26 optima, best doubled cost 12777",
+    "zero-weight: 169 exact scores, 169 optima, best doubled cost 0",
+    "large-weight: 169 exact scores, 2 optima, best doubled cost 2285055",
+    "PASS: 1690 independent complete-scene score comparisons"
+  ],
+  "legacy_four": [
+    "empty verified 53 bounds, 36 prunes; 1 ties; 13 exact evaluations",
+    "clear verified 53 bounds, 36 prunes; 1 ties; 14 exact evaluations",
+    "layered verified 105 bounds, 45 prunes; 8 ties; 53 exact evaluations",
+    "hidden verified 14 bounds, 12 prunes; 2197 ties; 2 exact evaluations",
+    "conflict verified 105 bounds, 45 prunes; 8 ties; 53 exact evaluations",
+    "trap verified 53 bounds, 36 prunes; 1 ties; 14 exact evaluations",
+    "mixed-variant verified 14 bounds, 12 prunes; 2197 ties; 2 exact evaluations",
+    "lower-only verified 469 bounds, 173 prunes; 40 ties; 261 exact evaluations",
+    "zero verified 1 bounds, 0 prunes; 28561 ties; 1 exact evaluations",
+    "high-range verified 14 bounds, 12 prunes; 2197 ties; 2 exact evaluations"
+  ],
+  "four_cell_full_scene_count": 285610,
+  "legacy_footprint": {
+    "synthetic_only": true,
+    "compared_pose_state_variant_layers": {
+      "nearest": 96,
+      "footprint": 96
+    },
+    "hand_integral_rgb": [
+      16,
+      24,
+      9
+    ],
+    "full_native_scores_matched": 114244,
+    "sealed_stage_tampering_rejected": true,
+    "assessments": {
+      "nearest": {
+        "near": "PASS",
+        "depth9": "PARTIAL",
+        "far_bricks": "PARTIAL",
+        "layered": "PARTIAL",
+        "hidden": "PASS"
+      },
+      "footprint": {
+        "near": "PASS",
+        "depth9": "PASS",
+        "far_bricks": "PARTIAL",
+        "layered": "PASS",
+        "hidden": "PASS"
+      }
+    },
+    "decisions": {
+      "near": {
+        "nearest": 1,
+        "footprint": 1
+      },
+      "depth9": {
+        "nearest": 1,
+        "footprint": 1
+      },
+      "far_bricks": {
+        "nearest": 1,
+        "footprint": 1
+      },
+      "layered": {
+        "nearest": 8,
+        "footprint": 8
+      },
+      "hidden": {
+        "nearest": 2197,
+        "footprint": 2197
+      }
+    },
+    "full_region_mae": {
+      "nearest": {
+        "near": {
+          "face": 0.0,
+          "background": 0.0
+        },
+        "depth9": {
+          "face": 2.101084812623274,
+          "background": 0.0
+        },
+        "far_bricks": {
+          "face": 2.6676954732510287,
+          "background": 0.0
+        },
+        "layered": {
+          "background": 0.0,
+          "A": 0.0,
+          "B": 1.077277970011534,
+          "C": 5.831649831649831,
+          "D": 3.356902356902357
+        },
+        "hidden": {
+          "background": 0.0,
+          "A": 0.0,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      },
+      "footprint": {
+        "near": {
+          "face": 0.0,
+          "background": 0.0
+        },
+        "depth9": {
+          "face": 0.0,
+          "background": 0.0
+        },
+        "far_bricks": {
+          "face": 2.0,
+          "background": 0.0
+        },
+        "layered": {
+          "background": 0.0,
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0,
+          "D": 0.0
+        },
+        "hidden": {
+          "background": 0.0,
+          "A": 0.0,
+          "B": null,
+          "C": null,
+          "D": null
+        }
+      }
+    },
+    "bounds_checked": {
+      "nearest": {
+        "layered": 105,
+        "hidden": 14
+      },
+      "footprint": {
+        "layered": 105,
+        "hidden": 14
+      }
+    },
+    "injected_far_signed_rgb": [
+      1,
+      2,
+      3
+    ]
+  },
+  "legacy_doorway": {
+    "nearest/open": {
+      "cost2": 32280,
+      "optimal_count": 2,
+      "verdict": "PARTIAL",
+      "scored_pixels": 291446,
+      "gap_cost2": 445722
+    },
+    "nearest/blocked": {
+      "cost2": 0,
+      "optimal_count": 13,
+      "verdict": "PASS",
+      "scored_pixels": 291446,
+      "gap_cost2": 1441975
+    },
+    "nearest/scramble": {
+      "cost2": 535191,
+      "optimal_count": 2,
+      "verdict": "stress (inconsistent pixels; certify objective only)",
+      "scored_pixels": 291446,
+      "gap_cost2": 350117
+    },
+    "footprint/open": {
+      "cost2": 0,
+      "optimal_count": 2,
+      "verdict": "PASS",
+      "scored_pixels": 291446,
+      "gap_cost2": 473187
+    },
+    "footprint/blocked": {
+      "cost2": 0,
+      "optimal_count": 13,
+      "verdict": "PASS",
+      "scored_pixels": 291446,
+      "gap_cost2": 1441975
+    },
+    "footprint/scramble": {
+      "cost2": 505376,
+      "optimal_count": 2,
+      "verdict": "stress (inconsistent pixels; certify objective only)",
+      "scored_pixels": 291446,
+      "gap_cost2": 376317
+    }
+  },
+  "legacy_doorway_regression_checks": {
+    "geometry_texture_variant_layers": 320,
+    "frozen_center_layers": 32,
+    "independent_direct_worlds": 128,
+    "direct_best": 505376,
+    "direct_optimal_count": 1,
+    "restricted_bounds_checked": 15,
+    "restricted_prunes_checked": 6,
+    "inconsistent_block_root_bound": 0,
+    "inconsistent_block_exact_costs": [
+      2406608,
+      2402288
+    ],
+    "visible_stone_coherent_cost2": 500464,
+    "illegal_per_pixel_variant_cost2": 0,
+    "corrupted_bound_and_equality_prune_rejected": true,
+    "ignored_rgb_invariance": true,
+    "bad_seal_rejected": true,
+    "connected_five_variable_reference": {
+      "complete_assignments": 243,
+      "cost2": 47493,
+      "optima": 1,
+      "audited_nodes": 79
+    }
+  }
+}
