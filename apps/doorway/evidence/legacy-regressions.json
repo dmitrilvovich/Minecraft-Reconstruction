@@ -1,0 +1,22 @@
+{
+  "scope": "unchanged code; synthetic-only commands",
+  "four_cell_full_scene_scores": 285610,
+  "four_cell_cases": [
+    "empty",
+    "clear",
+    "layered",
+    "hidden",
+    "conflict",
+    "trap",
+    "mixed-variant",
+    "lower-only",
+    "zero",
+    "high-range"
+  ],
+  "footprint_full_native_scores": 114244,
+  "footprint_layers": {
+    "nearest": 96,
+    "footprint": 96
+  },
+  "footprint_matches_committed_synthetic_result": true
+}

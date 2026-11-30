@@ -99,3 +99,5 @@ The [four-cell optimizer](apps/four_cell/README.md) now certifies the best image
 The [experimental pixel-footprint sampler](apps/footprint/README.md) averages the texture covered by one screen pixel on its owning face. Nearest remains the default. The candidate and [seven-frame validation protocol](apps/footprint/CAPTURE.md) are frozen for a fresh Java 26.3 comparison; synthetic results are recorded separately from real-image acceptance.
 
 The [neutral-color distance diagnostic](apps/neutral_color/README.md) measures signed RGB errors on gray and white concrete at 3, 9 and 13 blocks. Its [eleven-frame capture card](apps/neutral_color/CAPTURE.md) and analysis rules are frozen before the new real capture; the comparison does not change reconstruction.
+
+The [ten-cell doorway demonstration](apps/doorway/README.md) reconstructs an oak-and-stone-brick frame from a synthetic image, infers air in the opening, and preserves all hidden alternatives. Its [independent verification and timings](apps/doorway/RESULTS.md) cover the full 13-state domain at every cell. Part 1 is synthetic only; the [future Minecraft capture protocol](apps/doorway/CAPTURE.md) is frozen.

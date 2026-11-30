@@ -1,0 +1,1117 @@
+{
+  "seal": "e20b44489751dcef7163c8ab59829cae217ac6ebd95a333af9c42c5d58ba224f",
+  "empty_drift_pixels": 0,
+  "oak_mae_rgb": [
+    0.0,
+    0.1956371191135734,
+    0.0
+  ],
+  "oak_silhouette_errors": 0,
+  "declared_setup_deviation": null,
+  "methods": {
+    "nearest": {
+      "open": {
+        "cost2": 32280,
+        "winners": 2,
+        "gap_to_nonoptimum_cost2": 445722,
+        "worlds_certified": 137858491849,
+        "bounds_audited": 131,
+        "prunes_audited": 108,
+        "local_assignments_enumerated": 2288,
+        "component_optimal_relations": [
+          {
+            "cell_indices": [
+              0
+            ],
+            "optimal_tuples": [
+              [
+                10
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              1,
+              4,
+              9
+            ],
+            "optimal_tuples": [
+              [
+                10,
+                0,
+                1
+              ],
+              [
+                10,
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              2
+            ],
+            "optimal_tuples": [
+              [
+                10
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              3
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              5
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              6
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              7
+            ],
+            "optimal_tuples": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              8
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "truth_optimal": true,
+        "expected_set": true,
+        "verdict": "PARTIAL",
+        "scored_silhouette_disagreement": 0,
+        "truth_regions": {
+          "background": {
+            "scored": 256576,
+            "guarded": 1800,
+            "mae": 0.0
+          },
+          "A": {
+            "scored": 5100,
+            "guarded": 1310,
+            "mae": 0.0
+          },
+          "B": {
+            "scored": 3890,
+            "guarded": 3210,
+            "mae": 0.0
+          },
+          "C": {
+            "scored": 5100,
+            "guarded": 1300,
+            "mae": 0.0
+          },
+          "D": {
+            "scored": 5090,
+            "guarded": 2010,
+            "mae": 0.0
+          },
+          "E": {
+            "scored": 0,
+            "guarded": 0,
+            "mae": null
+          },
+          "F": {
+            "scored": 5090,
+            "guarded": 2010,
+            "mae": 0.0
+          },
+          "G": {
+            "scored": 5100,
+            "guarded": 2000,
+            "mae": 0.0
+          },
+          "H": {
+            "scored": 0,
+            "guarded": 0,
+            "mae": null
+          },
+          "I": {
+            "scored": 5100,
+            "guarded": 2000,
+            "mae": 0.0
+          },
+          "J": {
+            "scored": 400,
+            "guarded": 114,
+            "mae": 2.6425
+          }
+        },
+        "scored_pixels": 291446,
+        "guarded_pixels": 15754,
+        "reference_table_seconds": 0.1491923419998784,
+        "audit_seconds": 0.30951688800041666
+      },
+      "blocked": {
+        "cost2": 0,
+        "winners": 13,
+        "gap_to_nonoptimum_cost2": 1441975,
+        "worlds_certified": 137858491849,
+        "bounds_audited": 118,
+        "prunes_audited": 108,
+        "local_assignments_enumerated": 2288,
+        "component_optimal_relations": [
+          {
+            "cell_indices": [
+              0
+            ],
+            "optimal_tuples": [
+              [
+                10
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              1,
+              4,
+              9
+            ],
+            "optimal_tuples": [
+              [
+                10,
+                7,
+                0
+              ],
+              [
+                10,
+                7,
+                1
+              ],
+              [
+                10,
+                7,
+                2
+              ],
+              [
+                10,
+                7,
+                3
+              ],
+              [
+                10,
+                7,
+                4
+              ],
+              [
+                10,
+                7,
+                5
+              ],
+              [
+                10,
+                7,
+                6
+              ],
+              [
+                10,
+                7,
+                7
+              ],
+              [
+                10,
+                7,
+                8
+              ],
+              [
+                10,
+                7,
+                9
+              ],
+              [
+                10,
+                7,
+                10
+              ],
+              [
+                10,
+                7,
+                11
+              ],
+              [
+                10,
+                7,
+                12
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              2
+            ],
+            "optimal_tuples": [
+              [
+                10
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              3
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              5
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              6
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              7
+            ],
+            "optimal_tuples": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              8
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "truth_optimal": true,
+        "expected_set": true,
+        "verdict": "PASS",
+        "scored_silhouette_disagreement": 0,
+        "truth_regions": {
+          "background": {
+            "scored": 253490,
+            "guarded": 1200,
+            "mae": 0.0
+          },
+          "A": {
+            "scored": 5100,
+            "guarded": 1300,
+            "mae": 0.0
+          },
+          "B": {
+            "scored": 3890,
+            "guarded": 2510,
+            "mae": 0.0
+          },
+          "C": {
+            "scored": 5100,
+            "guarded": 1300,
+            "mae": 0.0
+          },
+          "D": {
+            "scored": 5090,
+            "guarded": 1310,
+            "mae": 0.0
+          },
+          "E": {
+            "scored": 3486,
+            "guarded": 2914,
+            "mae": 0.0
+          },
+          "F": {
+            "scored": 5090,
+            "guarded": 1310,
+            "mae": 0.0
+          },
+          "G": {
+            "scored": 5100,
+            "guarded": 1955,
+            "mae": 0.0
+          },
+          "H": {
+            "scored": 0,
+            "guarded": 0,
+            "mae": null
+          },
+          "I": {
+            "scored": 5100,
+            "guarded": 1955,
+            "mae": 0.0
+          },
+          "J": {
+            "scored": 0,
+            "guarded": 0,
+            "mae": null
+          }
+        },
+        "scored_pixels": 291446,
+        "guarded_pixels": 15754,
+        "reference_table_seconds": 0.13044492500011984,
+        "audit_seconds": 0.2726619989998653
+      },
+      "scramble": {
+        "cost2": 535191,
+        "winners": 2,
+        "gap_to_nonoptimum_cost2": 350117,
+        "worlds_certified": 137858491849,
+        "bounds_audited": 131,
+        "prunes_audited": 108,
+        "local_assignments_enumerated": 2288,
+        "component_optimal_relations": [
+          {
+            "cell_indices": [
+              0
+            ],
+            "optimal_tuples": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              1,
+              4,
+              9
+            ],
+            "optimal_tuples": [
+              [
+                12,
+                7,
+                10
+              ],
+              [
+                12,
+                7,
+                12
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              2
+            ],
+            "optimal_tuples": [
+              [
+                4
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              3
+            ],
+            "optimal_tuples": [
+              [
+                2
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              5
+            ],
+            "optimal_tuples": [
+              [
+                9
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              6
+            ],
+            "optimal_tuples": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              7
+            ],
+            "optimal_tuples": [
+              [
+                6
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              8
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "truth_optimal": true,
+        "expected_set": false,
+        "verdict": "stress (inconsistent pixels; certify objective only)",
+        "scored_silhouette_disagreement": 1,
+        "truth_regions": {
+          "background": {
+            "scored": 267980,
+            "guarded": 3810,
+            "mae": 0.0003967957807796602
+          },
+          "A": {
+            "scored": 0,
+            "guarded": 0,
+            "mae": null
+          },
+          "B": {
+            "scored": 2690,
+            "guarded": 1910,
+            "mae": 0.0
+          },
+          "C": {
+            "scored": 5100,
+            "guarded": 1600,
+            "mae": 0.0
+          },
+          "D": {
+            "scored": 2545,
+            "guarded": 655,
+            "mae": 0.0
+          },
+          "E": {
+            "scored": 3486,
+            "guarded": 2914,
+            "mae": 4.2737617135207495
+          },
+          "F": {
+            "scored": 2545,
+            "guarded": 655,
+            "mae": 0.0
+          },
+          "G": {
+            "scored": 0,
+            "guarded": 0,
+            "mae": null
+          },
+          "H": {
+            "scored": 1200,
+            "guarded": 2000,
+            "mae": 0.0
+          },
+          "I": {
+            "scored": 5100,
+            "guarded": 2210,
+            "mae": 0.0
+          },
+          "J": {
+            "scored": 800,
+            "guarded": 0,
+            "mae": 1.63125
+          }
+        },
+        "scored_pixels": 291446,
+        "guarded_pixels": 15754,
+        "reference_table_seconds": 0.13458475800007363,
+        "audit_seconds": 0.26106337500004884
+      }
+    },
+    "footprint": {
+      "open": {
+        "cost2": 0,
+        "winners": 2,
+        "gap_to_nonoptimum_cost2": 473187,
+        "worlds_certified": 137858491849,
+        "bounds_audited": 131,
+        "prunes_audited": 108,
+        "local_assignments_enumerated": 2288,
+        "component_optimal_relations": [
+          {
+            "cell_indices": [
+              0
+            ],
+            "optimal_tuples": [
+              [
+                10
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              1,
+              4,
+              9
+            ],
+            "optimal_tuples": [
+              [
+                10,
+                0,
+                1
+              ],
+              [
+                10,
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              2
+            ],
+            "optimal_tuples": [
+              [
+                10
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              3
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              5
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              6
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              7
+            ],
+            "optimal_tuples": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              8
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "truth_optimal": true,
+        "expected_set": true,
+        "verdict": "PASS",
+        "scored_silhouette_disagreement": 0,
+        "truth_regions": {
+          "background": {
+            "scored": 256576,
+            "guarded": 1800,
+            "mae": 0.0
+          },
+          "A": {
+            "scored": 5100,
+            "guarded": 1310,
+            "mae": 0.0
+          },
+          "B": {
+            "scored": 3890,
+            "guarded": 3210,
+            "mae": 0.0
+          },
+          "C": {
+            "scored": 5100,
+            "guarded": 1300,
+            "mae": 0.0
+          },
+          "D": {
+            "scored": 5090,
+            "guarded": 2010,
+            "mae": 0.0
+          },
+          "E": {
+            "scored": 0,
+            "guarded": 0,
+            "mae": null
+          },
+          "F": {
+            "scored": 5090,
+            "guarded": 2010,
+            "mae": 0.0
+          },
+          "G": {
+            "scored": 5100,
+            "guarded": 2000,
+            "mae": 0.0
+          },
+          "H": {
+            "scored": 0,
+            "guarded": 0,
+            "mae": null
+          },
+          "I": {
+            "scored": 5100,
+            "guarded": 2000,
+            "mae": 0.0
+          },
+          "J": {
+            "scored": 400,
+            "guarded": 114,
+            "mae": 0.0
+          }
+        },
+        "scored_pixels": 291446,
+        "guarded_pixels": 15754,
+        "reference_table_seconds": 0.11109600999998293,
+        "audit_seconds": 0.24226466099980826
+      },
+      "blocked": {
+        "cost2": 0,
+        "winners": 13,
+        "gap_to_nonoptimum_cost2": 1441975,
+        "worlds_certified": 137858491849,
+        "bounds_audited": 118,
+        "prunes_audited": 108,
+        "local_assignments_enumerated": 2288,
+        "component_optimal_relations": [
+          {
+            "cell_indices": [
+              0
+            ],
+            "optimal_tuples": [
+              [
+                10
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              1,
+              4,
+              9
+            ],
+            "optimal_tuples": [
+              [
+                10,
+                7,
+                0
+              ],
+              [
+                10,
+                7,
+                1
+              ],
+              [
+                10,
+                7,
+                2
+              ],
+              [
+                10,
+                7,
+                3
+              ],
+              [
+                10,
+                7,
+                4
+              ],
+              [
+                10,
+                7,
+                5
+              ],
+              [
+                10,
+                7,
+                6
+              ],
+              [
+                10,
+                7,
+                7
+              ],
+              [
+                10,
+                7,
+                8
+              ],
+              [
+                10,
+                7,
+                9
+              ],
+              [
+                10,
+                7,
+                10
+              ],
+              [
+                10,
+                7,
+                11
+              ],
+              [
+                10,
+                7,
+                12
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              2
+            ],
+            "optimal_tuples": [
+              [
+                10
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              3
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              5
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              6
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              7
+            ],
+            "optimal_tuples": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              8
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "truth_optimal": true,
+        "expected_set": true,
+        "verdict": "PASS",
+        "scored_silhouette_disagreement": 0,
+        "truth_regions": {
+          "background": {
+            "scored": 253490,
+            "guarded": 1200,
+            "mae": 0.0
+          },
+          "A": {
+            "scored": 5100,
+            "guarded": 1300,
+            "mae": 0.0
+          },
+          "B": {
+            "scored": 3890,
+            "guarded": 2510,
+            "mae": 0.0
+          },
+          "C": {
+            "scored": 5100,
+            "guarded": 1300,
+            "mae": 0.0
+          },
+          "D": {
+            "scored": 5090,
+            "guarded": 1310,
+            "mae": 0.0
+          },
+          "E": {
+            "scored": 3486,
+            "guarded": 2914,
+            "mae": 0.0
+          },
+          "F": {
+            "scored": 5090,
+            "guarded": 1310,
+            "mae": 0.0
+          },
+          "G": {
+            "scored": 5100,
+            "guarded": 1955,
+            "mae": 0.0
+          },
+          "H": {
+            "scored": 0,
+            "guarded": 0,
+            "mae": null
+          },
+          "I": {
+            "scored": 5100,
+            "guarded": 1955,
+            "mae": 0.0
+          },
+          "J": {
+            "scored": 0,
+            "guarded": 0,
+            "mae": null
+          }
+        },
+        "scored_pixels": 291446,
+        "guarded_pixels": 15754,
+        "reference_table_seconds": 0.1066696600000796,
+        "audit_seconds": 0.23788168400005816
+      },
+      "scramble": {
+        "cost2": 505376,
+        "winners": 2,
+        "gap_to_nonoptimum_cost2": 376317,
+        "worlds_certified": 137858491849,
+        "bounds_audited": 131,
+        "prunes_audited": 108,
+        "local_assignments_enumerated": 2288,
+        "component_optimal_relations": [
+          {
+            "cell_indices": [
+              0
+            ],
+            "optimal_tuples": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              1,
+              4,
+              9
+            ],
+            "optimal_tuples": [
+              [
+                12,
+                7,
+                10
+              ],
+              [
+                12,
+                7,
+                12
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              2
+            ],
+            "optimal_tuples": [
+              [
+                4
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              3
+            ],
+            "optimal_tuples": [
+              [
+                2
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              5
+            ],
+            "optimal_tuples": [
+              [
+                9
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              6
+            ],
+            "optimal_tuples": [
+              [
+                0
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              7
+            ],
+            "optimal_tuples": [
+              [
+                6
+              ]
+            ]
+          },
+          {
+            "cell_indices": [
+              8
+            ],
+            "optimal_tuples": [
+              [
+                1
+              ]
+            ]
+          }
+        ],
+        "truth_optimal": true,
+        "expected_set": false,
+        "verdict": "stress (inconsistent pixels; certify objective only)",
+        "scored_silhouette_disagreement": 1,
+        "truth_regions": {
+          "background": {
+            "scored": 267980,
+            "guarded": 3810,
+            "mae": 0.0003967957807796602
+          },
+          "A": {
+            "scored": 0,
+            "guarded": 0,
+            "mae": null
+          },
+          "B": {
+            "scored": 2690,
+            "guarded": 1910,
+            "mae": 0.0
+          },
+          "C": {
+            "scored": 5100,
+            "guarded": 1600,
+            "mae": 0.0
+          },
+          "D": {
+            "scored": 2545,
+            "guarded": 655,
+            "mae": 0.0
+          },
+          "E": {
+            "scored": 3486,
+            "guarded": 2914,
+            "mae": 4.2737617135207495
+          },
+          "F": {
+            "scored": 2545,
+            "guarded": 655,
+            "mae": 0.0
+          },
+          "G": {
+            "scored": 0,
+            "guarded": 0,
+            "mae": null
+          },
+          "H": {
+            "scored": 1200,
+            "guarded": 2000,
+            "mae": 0.0
+          },
+          "I": {
+            "scored": 5100,
+            "guarded": 2210,
+            "mae": 0.0
+          },
+          "J": {
+            "scored": 800,
+            "guarded": 0,
+            "mae": 0.0
+          }
+        },
+        "scored_pixels": 291446,
+        "guarded_pixels": 15754,
+        "reference_table_seconds": 0.10447534700006145,
+        "audit_seconds": 0.23302113799991275
+      }
+    }
+  }
+}

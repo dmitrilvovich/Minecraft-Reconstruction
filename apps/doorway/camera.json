@@ -1,0 +1,88 @@
+{
+  "schema": "doorway-south-v1",
+  "release": "26.3",
+  "viewport": [
+    640,
+    480
+  ],
+  "vertical_fov": 90,
+  "eye": [
+    0.5,
+    81.5,
+    4
+  ],
+  "yaw": 180,
+  "pitch": 0,
+  "working_rectangle": [
+    192,
+    112,
+    256,
+    256
+  ],
+  "outside_rectangle": "score against measured background",
+  "cells": [
+    [
+      -1,
+      82,
+      0
+    ],
+    [
+      0,
+      82,
+      0
+    ],
+    [
+      1,
+      82,
+      0
+    ],
+    [
+      -1,
+      81,
+      0
+    ],
+    [
+      0,
+      81,
+      0
+    ],
+    [
+      1,
+      81,
+      0
+    ],
+    [
+      -1,
+      80,
+      0
+    ],
+    [
+      0,
+      80,
+      0
+    ],
+    [
+      1,
+      80,
+      0
+    ],
+    [
+      0,
+      82,
+      -3
+    ]
+  ],
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J"
+  ],
+  "other_cells": "empty between the camera and the measured exterior"
+}
