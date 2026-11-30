@@ -1,0 +1,29 @@
+{
+  "worlds": 51185893014090757,
+  "explicit_costs": 0,
+  "audited_bounds": 196,
+  "strict_prunes": 168,
+  "closed_worlds": 13,
+  "best": 0,
+  "optima": 1,
+  "gap": null,
+  "optimal_scenes": [
+    [
+      4,
+      1,
+      0,
+      1,
+      4,
+      4,
+      1,
+      0,
+      1,
+      4,
+      4,
+      1,
+      10,
+      1,
+      4
+    ]
+  ]
+}

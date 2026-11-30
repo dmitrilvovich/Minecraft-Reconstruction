@@ -1,0 +1,137 @@
+{
+  "candidate_cells": 15,
+  "cells": [
+    [
+      -2,
+      81,
+      2
+    ],
+    [
+      -1,
+      81,
+      2
+    ],
+    [
+      0,
+      81,
+      2
+    ],
+    [
+      1,
+      81,
+      2
+    ],
+    [
+      2,
+      81,
+      2
+    ],
+    [
+      -2,
+      82,
+      2
+    ],
+    [
+      -1,
+      82,
+      2
+    ],
+    [
+      0,
+      82,
+      2
+    ],
+    [
+      1,
+      82,
+      2
+    ],
+    [
+      2,
+      82,
+      2
+    ],
+    [
+      -2,
+      83,
+      2
+    ],
+    [
+      -1,
+      83,
+      2
+    ],
+    [
+      0,
+      83,
+      2
+    ],
+    [
+      1,
+      83,
+      2
+    ],
+    [
+      2,
+      83,
+      2
+    ]
+  ],
+  "truth": [
+    4,
+    1,
+    0,
+    1,
+    4,
+    4,
+    1,
+    0,
+    1,
+    4,
+    4,
+    1,
+    10,
+    1,
+    4
+  ],
+  "optimal_set": [
+    [
+      4,
+      1,
+      0,
+      1,
+      4,
+      4,
+      1,
+      0,
+      1,
+      4,
+      4,
+      1,
+      10,
+      1,
+      4
+    ]
+  ],
+  "scene_count": "51185893014090757",
+  "scored_pixels": 304409,
+  "evidence_faces": [
+    "south",
+    "east",
+    "down"
+  ],
+  "certification": "independent bounds and partition replay, all closed worlds scored; not an exhaustive ranking",
+  "best": 0,
+  "nodes": 196,
+  "prunes": 168,
+  "exact_evaluations": 14,
+  "closed_worlds": 13,
+  "seconds_native": {
+    "factor_preparation": 0.070565802,
+    "first_witness": 3.42e-05,
+    "first_optimum": 0.000215684,
+    "certified": 0.000369297
+  },
+  "wall_generation_and_solve_seconds": 1.899501053999984,
+  "wall_including_independent_certificate_seconds": 5.258424241
+}

@@ -1,0 +1,98 @@
+{
+  "full_geometry": "5 \u00d7 5 footprint, floor + three wall courses + two roof levels; 5 \u00d7 5 \u00d7 6 candidate box, every cell domain contains all 13 states",
+  "uses_real_images": false,
+  "camera": {
+    "viewport": [
+      640,
+      480
+    ],
+    "vertical_fov": 90,
+    "eye": [
+      8.5,
+      86.5,
+      12.5
+    ],
+    "yaw": 146,
+    "pitch": 15,
+    "working_rectangle": [
+      192,
+      112,
+      256,
+      256
+    ],
+    "cells": [],
+    "labels": []
+  },
+  "synthetic_gains_only": {
+    "south": [
+      0.81,
+      0.76,
+      0.84
+    ],
+    "north": [
+      0.77,
+      0.83,
+      0.79
+    ],
+    "east": [
+      0.58,
+      0.64,
+      0.69
+    ],
+    "west": [
+      0.66,
+      0.61,
+      0.57
+    ],
+    "up": [
+      0.96,
+      0.92,
+      0.99
+    ],
+    "down": [
+      0.47,
+      0.52,
+      0.49
+    ]
+  },
+  "candidate_cells": 150,
+  "nonair_in_fixture": 98,
+  "interior_air_volume_cells": 27,
+  "occupied_visible_six_direction_synthetic": 56,
+  "occupied_without_center_hit_on_six_direction_mask": 42,
+  "synthetic_all_face_eligible_pixels": 307200,
+  "three_direction_eligible_pixels": 297884,
+  "three_direction_eligible_candidate_intersection_pixels": 3039,
+  "three_direction_supported_ray_owner_histogram": {
+    "1": 1777,
+    "2": 455,
+    "3": 293,
+    "4": 125,
+    "5": 141,
+    "6": 71,
+    "7": 62,
+    "8": 100,
+    "9": 15
+  },
+  "three_direction_rays_more_than_four_possible_owners": 389,
+  "max_possible_owners_on_three_direction_mask": 9,
+  "max_possible_owners_on_six_direction_synthetic_mask": 11,
+  "possible_worlds": "123453340530815451470995619872246159541747502936439120273982209794502470089921473302254057771904849444203707893266144028784240903003373883225650848840283895455448640249",
+  "unsigned_64bit_volume_overflow": true,
+  "current_native_limits": {
+    "cells": 16,
+    "possible_owners_per_scored_ray": 4
+  },
+  "two_distinct_complete_worlds": {
+    "cell_changed": [
+      -2,
+      80,
+      -2
+    ],
+    "from": "stone_bricks",
+    "to": "air",
+    "RGB_pixels_different_on_full_synthetic_frame": 0
+  },
+  "full_house_search": "not run: native cell, ray-owner and count limits exceeded",
+  "full_preflight_seconds": 5.172611711000002
+}
