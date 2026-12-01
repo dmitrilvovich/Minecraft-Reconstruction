@@ -1,0 +1,64 @@
+{
+  "attempt": "01",
+  "experiment": "genuine Java 26.3 small house / frozen 150-cell board",
+  "protocol_commit": "3f0ed41f67658eb048592fc11780bdf581316881",
+  "intake_classification": "INVALID SETUP",
+  "reason": "original F2 PNG bytes unavailable; all ten submitted attachments have a lossy WebP payload",
+  "freeze_manifest_sha256": "e30dd81fccc5ad7736984fa43066f7815013b00b54ff766d91041ebe9258e3ed",
+  "byte_preserving_filename_staging": true,
+  "n_received": 10,
+  "n_png": 0,
+  "strict_decoder_rejections": 10,
+  "frozen_prepare": {
+    "exit_code": 1,
+    "command_wall_seconds": 0.5407648499999596,
+    "stderr_last_line": "ValueError: invalid PNG or file exceeds 16 MiB",
+    "stdout_bytes": 0,
+    "first_protocol_filename": "empty_south.png",
+    "output_files": [
+      "originals/empty_south.png"
+    ]
+  },
+  "program_emitted_setup_json": false,
+  "receipt_pairs_byte_identical": {
+    "empty_house / empty_end": true,
+    "house / house_repeat": true
+  },
+  "controls": {
+    "south": "NOT CALIBRATED",
+    "east": "NOT CALIBRATED",
+    "down": "NOT CALIBRATED",
+    "north": "UNSUPPORTED",
+    "west": "UNSUPPORTED",
+    "up": "UNSUPPORTED",
+    "original_png_drift_test": "NOT RUN"
+  },
+  "prediction_seal_sha256": null,
+  "truth_audit": "NOT RUN",
+  "samplers": {
+    "footprint": {
+      "run_status": "NOT RUN",
+      "score_verdict": null,
+      "generating_scene_membership": null,
+      "optimal_scene_count": null,
+      "cell_supports": null,
+      "entrance_and_window_supports": null,
+      "appearance_errors": null,
+      "frontier": null,
+      "proof": null,
+      "search_seconds": null
+    },
+    "nearest": {
+      "run_status": "NOT RUN",
+      "score_verdict": null,
+      "generating_scene_membership": null,
+      "optimal_scene_count": null,
+      "cell_supports": null,
+      "entrance_and_window_supports": null,
+      "appearance_errors": null,
+      "frontier": null,
+      "proof": null,
+      "search_seconds": null
+    }
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "protocol_commit": "3f0ed41f67658eb048592fc11780bdf581316881",
+  "freeze_manifest_sha256": "e30dd81fccc5ad7736984fa43066f7815013b00b54ff766d91041ebe9258e3ed",
+  "files": [
+    {
+      "role": "empty_south",
+      "received": "empty_south.webp",
+      "expected": "empty_south.png",
+      "byte_count": 12334,
+      "sha256": "bb0730b19186c43a65f513b91979cc531cc1177b7819cf4343dfaa7dff2b10ec",
+      "size": [
+        640,
+        480
+      ],
+      "container": "RIFF/WEBP",
+      "chunks": [
+        "VP8X",
+        "ICCP",
+        "VP8 "
+      ],
+      "codec": "VP8 (lossy)",
+      "frozen_reader_error": "invalid PNG or file exceeds 16 MiB"
+    },
+    {
+      "role": "oak_south",
+      "received": "oak_south.webp",
+      "expected": "oak_south.png",
+      "byte_count": 13616,
+      "sha256": "ea305e719c8c9ea2d438edda90a1b01045bae59df0853bc466eede2a0ccdce9e",
+      "size": [
+        640,
+        480
+      ],
+      "container": "RIFF/WEBP",
+      "chunks": [
+        "VP8X",
+        "ICCP",
+        "VP8 "
+      ],
+      "codec": "VP8 (lossy)",
+      "frozen_reader_error": "invalid PNG or file exceeds 16 MiB"
+    },
+    {
+      "role": "empty_east",
+      "received": "empty_east.webp",
+      "expected": "empty_east.png",
+      "byte_count": 12108,
+      "sha256": "11d9fbdae1c730c64161faffa24051bac9c2ae2e1066e890c4b2867b17807486",
+      "size": [
+        640,
+        480
+      ],
+      "container": "RIFF/WEBP",
+      "chunks": [
+        "VP8X",
+        "ICCP",
+        "VP8 "
+      ],
+      "codec": "VP8 (lossy)",
+      "frozen_reader_error": "invalid PNG or file exceeds 16 MiB"
+    },
+    {
+      "role": "oak_east",
+      "received": "oak_east.webp",
+      "expected": "oak_east.png",
+      "byte_count": 12932,
+      "sha256": "cf522ae2cbcd24f39e8962c931a463c1cf74a47a86e507f0caa77226aad57dc5",
+      "size": [
+        640,
+        480
+      ],
+      "container": "RIFF/WEBP",
+      "chunks": [
+        "VP8X",
+        "ICCP",
+        "VP8 "
+      ],
+      "codec": "VP8 (lossy)",
+      "frozen_reader_error": "invalid PNG or file exceeds 16 MiB"
+    },
+    {
+      "role": "empty_down",
+      "received": "empty_down.webp",
+      "expected": "empty_down.png",
+      "byte_count": 2222,
+      "sha256": "7b41dc323944067ec3105f9526e52ea592652b650d19856c539810c2d0a52553",
+      "size": [
+        640,
+        480
+      ],
+      "container": "RIFF/WEBP",
+      "chunks": [
+        "VP8X",
+        "ICCP",
+        "VP8 "
+      ],
+      "codec": "VP8 (lossy)",
+      "frozen_reader_error": "invalid PNG or file exceeds 16 MiB"
+    },
+    {
+      "role": "oak_down",
+      "received": "oak_down.webp",
+      "expected": "oak_down.png",
+      "byte_count": 2592,
+      "sha256": "2159fbf3cc6ac8bfd7ddb3d5b5c4b53fe05b1247c2cb1800c411266471dc0016",
+      "size": [
+        640,
+        480
+      ],
+      "container": "RIFF/WEBP",
+      "chunks": [
+        "VP8X",
+        "ICCP",
+        "VP8 "
+      ],
+      "codec": "VP8 (lossy)",
+      "frozen_reader_error": "invalid PNG or file exceeds 16 MiB"
+    },
+    {
+      "role": "empty_house",
+      "received": "empty_house.webp",
+      "expected": "empty_house.png",
+      "byte_count": 20654,
+      "sha256": "7fe89f6a769e29cbc0711ab20c00896ebaf04ae5911f9a670624bae2bd135098",
+      "size": [
+        640,
+        480
+      ],
+      "container": "RIFF/WEBP",
+      "chunks": [
+        "VP8X",
+        "ICCP",
+        "VP8 "
+      ],
+      "codec": "VP8 (lossy)",
+      "frozen_reader_error": "invalid PNG or file exceeds 16 MiB"
+    },
+    {
+      "role": "house",
+      "received": "house.webp",
+      "expected": "house.png",
+      "byte_count": 26970,
+      "sha256": "ed2a505677b2a5f00a1507640be42562466564a4af9f01ff27d0459689f3b857",
+      "size": [
+        640,
+        480
+      ],
+      "container": "RIFF/WEBP",
+      "chunks": [
+        "VP8X",
+        "ICCP",
+        "VP8 "
+      ],
+      "codec": "VP8 (lossy)",
+      "frozen_reader_error": "invalid PNG or file exceeds 16 MiB"
+    },
+    {
+      "role": "house_repeat",
+      "received": "house_repeat.webp",
+      "expected": "house_repeat.png",
+      "byte_count": 26970,
+      "sha256": "ed2a505677b2a5f00a1507640be42562466564a4af9f01ff27d0459689f3b857",
+      "size": [
+        640,
+        480
+      ],
+      "container": "RIFF/WEBP",
+      "chunks": [
+        "VP8X",
+        "ICCP",
+        "VP8 "
+      ],
+      "codec": "VP8 (lossy)",
+      "frozen_reader_error": "invalid PNG or file exceeds 16 MiB"
+    },
+    {
+      "role": "empty_end",
+      "received": "empty_end.webp",
+      "expected": "empty_end.png",
+      "byte_count": 20654,
+      "sha256": "7fe89f6a769e29cbc0711ab20c00896ebaf04ae5911f9a670624bae2bd135098",
+      "size": [
+        640,
+        480
+      ],
+      "container": "RIFF/WEBP",
+      "chunks": [
+        "VP8X",
+        "ICCP",
+        "VP8 "
+      ],
+      "codec": "VP8 (lossy)",
+      "frozen_reader_error": "invalid PNG or file exceeds 16 MiB"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "apps/house_scale/capture.py", line 79, in <module>
+    if v.mode=='prepare':prepare(v.assets,v.raw,v.out,v.setup_deviation)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "apps/house_scale/capture.py", line 24, in prepare
+    p=src/(name+'.png');shutil.copyfile(raw/p.name,p);image(p)
+                                                      ^^^^^^^^
+  File "apps/doorway/project.py", line 23, in frame
+    w,h,data=four.FACE.png_read(path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "tools/capture_common.py", line 94, in png_read
+    require(len(data) <= 16*1024*1024 and data[:8] == b'\x89PNG\r\n\x1a\n', 'invalid PNG or file exceeds 16 MiB')
+  File "tools/capture_common.py", line 17, in require
+    raise ValueError(message)
+ValueError: invalid PNG or file exceeds 16 MiB
