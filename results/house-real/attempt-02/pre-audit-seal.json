@@ -1,0 +1,61 @@
+{
+  "attempt": "02",
+  "frozen_protocol_commit": "3f0ed41f67658eb048592fc11780bdf581316881",
+  "archive_sha256": "7a9b36ed029c4909158f277ee46c16277ab1ad1abffab4c9520bc0de8f3461b2",
+  "recorded_utc": "2026-12-01T16:38:42.105865+00:00",
+  "phase": "after both frozen searches and blind diagnostics; before truth audit",
+  "trees": {
+    "blind": {
+      "manifest": "blind-seal.json",
+      "sha256": "d284fc2963a1dacfe5aead2f8fd34963e8c285402ee27819223483624f16168d",
+      "members": {
+        "build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "build.time": "8dbcf8c561b8452c22f16d0783bafa9f878df7e849205c76ef55e07756869f5d",
+        "footprint/mask.png": "a30902fee2db83d68f4a66fe1dfff279215f0396ecb3e4f1cf7452873b47dfd6",
+        "footprint/owners.png": "6da523e4ed1f16e553ce0e62ef336801a964ca4a531a1a6358d2adf6c91643b7",
+        "footprint/result.json": "03337a960cace9d6c8b2df5bbbc25d9cc5dd8c21ea2ffd00dca29cf2a4b637d8",
+        "footprint/trace.json": "1a09735d761ae4494f070f937881b7bbec5dac30e2e518b40fe17c333afe2df8",
+        "footprint/witness.png": "e904cb67edee2730dbcc0ea4dc4cf563968d018e7e2f214c91e468b0771eef1d",
+        "footprint.log": "6de407b34603fda48ed393274848ca21632f4c4e39b73ee661c9b183fe6360b2",
+        "footprint.time": "2bf945002143b8e2fff30c064c93ec4f11e28a67609eb93415f050a3ed9eab12",
+        "input/board.json": "b2ccb2f0fdafceaa33aa3449d38e4dce50d51f4ded456b0e3dcee69796a5e64a",
+        "input/empty.png": "df77332070636b1bb9ebeee3bc36f1751dbc09cff7ad40de3d3110c441b0fc7f",
+        "input/gains.json": "4c74332846c5f323d8543674655e343903d8bd3547fb05ed033a9932e23a9b49",
+        "input/target.png": "8edfac1f8888fdf1925b32eec3a45f8c3ce0dc7d4814e663a9d6fe1d10fb974b",
+        "intake.json": "c2fe316f8ba14024c28a37a189a0bdf9d2106dc51f68ec1e30e41e64ad7582e1",
+        "nearest/mask.png": "a30902fee2db83d68f4a66fe1dfff279215f0396ecb3e4f1cf7452873b47dfd6",
+        "nearest/owners.png": "6da523e4ed1f16e553ce0e62ef336801a964ca4a531a1a6358d2adf6c91643b7",
+        "nearest/result.json": "08345fdce932efde10e91572df63e1466e940057ab805cbc95812f459bddfe63",
+        "nearest/trace.json": "35cdfabe6bd55a4b1fe4ab412568caa7669ea55e83d3691f31b25ea6cff04393",
+        "nearest/witness.png": "e009f194980bfccb3a3386e3a0361cc328d900a7553d6e8399b1f3378d84eba1",
+        "nearest.log": "11b5b01229410e874f6a59f14d7594ade2ca9086d563f01bf6ba884a63130d45",
+        "nearest.time": "08d49f1f79508c8809395fffcd4324dfe1089ccca76945cf91fc229c06709c1e",
+        "originals/empty_down.png": "4030c5c48591b22fbd600711e7a742ffdd99dfedf9cf9276bd3de3ca654095fd",
+        "originals/empty_east.png": "d1dc7b4a45a57de05116b8f52802a3963021f9e62cb9d31ad8daca9b29479fd7",
+        "originals/empty_end.png": "df77332070636b1bb9ebeee3bc36f1751dbc09cff7ad40de3d3110c441b0fc7f",
+        "originals/empty_house.png": "df77332070636b1bb9ebeee3bc36f1751dbc09cff7ad40de3d3110c441b0fc7f",
+        "originals/empty_south.png": "bb383c11bcbebe3f33c03d00d943b25601e5577096f3eb67265b7348954eb8da",
+        "originals/house.png": "8edfac1f8888fdf1925b32eec3a45f8c3ce0dc7d4814e663a9d6fe1d10fb974b",
+        "originals/house_repeat.png": "8edfac1f8888fdf1925b32eec3a45f8c3ce0dc7d4814e663a9d6fe1d10fb974b",
+        "originals/oak_down.png": "af1adc97f4a5c71b09160df3ab2b1ffdaf77edffe5516840bf2257a7308b7577",
+        "originals/oak_east.png": "44a9935148922bb000ab46eaaf9182b8d774e36af1c2b079d1850409ceb86829",
+        "originals/oak_south.png": "9d0c2c5a01392975b4edc7620950c1b4775f0acde2cb648c58d6aec553b8ff37",
+        "prepare.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "prepare.time": "e3d212c2e61a57051c9fbba362825ab4afabe794dda235b9ba0343a2d657a465",
+        "setup.json": "bc41de156df76cdb3fdfb1442d0bd60d84454ec1c7d56e066ee62e89d1519683"
+      }
+    },
+    "blind-diagnostics": {
+      "manifest": "diagnostics-seal.json",
+      "sha256": "4dff00f0c34c2bb78c915fe405151e7f7b09ad1334e40c0856f4bcb3e98fb3bd",
+      "members": {
+        "controls.json": "9001a7457c03f03cb8daeb21798695904b3915fa1e1bfc7f4026202bd47db7e5",
+        "footprint-max-abs-RGB.png": "82273119772f3ed622fa25a359875fbc2fec0de6ba46361426c621154c37f1cb",
+        "footprint-witness.json": "2f175e39ad4d5577891b1fbabf1307d617e1879f12b6640d40db3315ce7b2826",
+        "nearest-max-abs-RGB.png": "6de2d8f0e36640203fbc3b47b65e01bd79c9f7899f4f91ce527b8a0736b29ce4",
+        "nearest-witness.json": "82f246576dc6f0b3d528f820ec18369f013f2432ac500938ad0180189b4ce2e0",
+        "provenance.json": "afbe25194113ebf3d4eff3049bfd6392dac36d18976f70a4a0839fb4864e9bca"
+      }
+    }
+  }
+}
