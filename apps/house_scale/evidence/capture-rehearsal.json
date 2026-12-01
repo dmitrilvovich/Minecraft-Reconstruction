@@ -1,0 +1,9 @@
+{
+  "inputs": "generated synthetic controls and house only; no genuine capture tested",
+  "verdicts": {
+    "footprint": "PASS",
+    "nearest": "FAIL"
+  },
+  "one_pixel_drift": "INVALID SETUP",
+  "seal": "ad2e04764a448939826801869a4441d8760d204a932625317737388a8b2ac4d4"
+}

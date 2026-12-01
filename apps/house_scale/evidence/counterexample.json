@@ -1,0 +1,17 @@
+{
+  "different_from_target_all_pixels": [
+    0,
+    5242,
+    490
+  ],
+  "different_from_target_scored_pixels": [
+    0,
+    0,
+    0
+  ],
+  "order": [
+    "generating",
+    "representative",
+    "generating with both entrance cells replaced by stone bricks"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "house-scale / first genuine 5x5x6 protocol",
+  "historical_base": "5af075908283cd5abc6daccef64d7de5f2d445bc",
+  "faces_freeze": "908686f29fef42550a7e24993e6a458f3c8e2b4992af6ab416bfd05504911003",
+  "files": {
+    "problem.py": "bdc71d5779354501e4d5d34790a978fa686c6476aa914d5f23df6274c5dc7f72",
+    "kernel.cpp": "261f96e4e8509e930ab5f531a0970be4eeeb8476784e0ac59bfcdd71557e759e",
+    "build.sh": "519070480e26d40ce990f95e01eb23a084235e7f7ef48901b9923a8976ee969b",
+    "solve.py": "2c6dbd952d15b4c8e81d6801f5264c7e7936500975ec8d6aa592381a151f7a78",
+    "independent.py": "f5465ec25c8b11344e732591cedecee44f93bfbcd7f8d76a7425e21c9c7f894f",
+    "capture.py": "93507cfa6ab2ae6c0a1af875dd87cfe5cf648bbe12b6c8bb96ae22f47565a7a1",
+    "seal.py": "a3ca6f6eec2ec5887f3d39fe42cc819f10afb4f54e0158f73b03e5f1cafa1d40",
+    "capture/CAPTURE.md": "c662c63ea97e291791019e177d936e689279e954b31945f2c583aa9372eb625e",
+    "capture/board.json": "b2ccb2f0fdafceaa33aa3449d38e4dce50d51f4ded456b0e3dcee69796a5e64a",
+    "capture/place-house.mcfunction": "d0e0633ff3f473aa9f7b3758718c9b731d3d6d47663ff3821f2df61d3c394aaa"
+  }
+}

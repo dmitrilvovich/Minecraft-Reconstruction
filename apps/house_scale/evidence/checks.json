@@ -1,0 +1,32 @@
+{
+  "algebra": {
+    "empty_evidence_150_free_cells": true,
+    "random_explicit_worlds": 5832,
+    "random_complete_scores_matched": 5832,
+    "random_strict_node_prunes": 21,
+    "random_splits": 20,
+    "conditional_bounds_checked": 960,
+    "correlated_tie_optima": 63,
+    "correlated_tie_boxes": 6,
+    "inconsistent_stone_coherent_cost": 100,
+    "zero_budget_status": "UNRESOLVED"
+  },
+  "physical": {
+    "explicit_worlds": 371293,
+    "all_native_scores_match_independent_table": true,
+    "nonzero_exterior_cost": 16,
+    "max_owners": 5,
+    "nonzero_coherent_optimum": 266152,
+    "optimal_scenes": 4394,
+    "optimal_boxes": 1,
+    "nodes": 1,
+    "prunes": 0,
+    "conditional_bounds_checked": 665,
+    "additional_exact_scores_checked": 120,
+    "root_bounds": [
+      266152,
+      266152
+    ]
+  },
+  "seconds": 3.9355634809999174
+}
