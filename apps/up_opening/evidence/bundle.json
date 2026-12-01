@@ -1,0 +1,8 @@
+{
+  "scope": "synthetic only",
+  "members_including_checksums": 109,
+  "bytes": 1204946,
+  "sha256": "b317214d7fbc918a75700ab4f5c6c1a8770d26dafb89af2b1438142872e1bf24",
+  "blind_manifest_sha256": "dac2fe63a4fc5e30e3c51e91d59f4dc17a47f5b1dd03db21da8644447fdcffc0",
+  "source_freeze": "437124c767c02d846f4073a5f60f361dc4cf067e02ab67e77cd751b437656643"
+}

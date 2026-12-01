@@ -1,0 +1,38 @@
+{
+  "protocol": "java26.3-up-opening-v1",
+  "historical_parent": "37ec14fbfcc65c5f73e3f7bb4ec7c7594ca936ab",
+  "house_manifest": "e30dd81fccc5ad7736984fa43066f7815013b00b54ff766d91041ebe9258e3ed",
+  "post_seal_only": [
+    "audit.py",
+    "placements.json",
+    "CAPTURE.md",
+    "open.mcfunction",
+    "close.mcfunction",
+    "synthetic_gate.py",
+    "validate.py",
+    "illustrate.py",
+    "rehearse.py"
+  ],
+  "files": {
+    "../../tools/capture_common.py": "1de4010f80e59bfcedc4a5ff689ed747636df8e11df661251d3288e8187768ce",
+    "../two_cell/reference.py": "0711371fbc002bf11132c390a9f7db1e812de1dde5ac3b5471d5332fde1309e5",
+    "../vanilla_face/asset-lock.json": "06d59fab29bbaa7c9772b7c6cc8a43eb084dbeff1cec95533dd22950a9223450",
+    "../vanilla_face/match.py": "ef97d7ce7374517104fa2d3cb920b2ccf51b45cee2b07c43ccc1ec0203ea51ff",
+    "CAPTURE.md": "0ee1a9baa32901c09e33410fac99450ea656985245f98a8a1e8da48544e40b62",
+    "audit.py": "3209f0c39e7d9fc6e6a269503eb81118bca60fdde28ea71595594b7d6e7b9012",
+    "blind.py": "7d034d09140f51b8c8a03c8debcc61094461d3f533c6a451abe1f5606cc87a6e",
+    "board.json": "7c48e4371ec9f8ea5c26a05b64625c499886afaea032fa57ded1023f6dfd24ac",
+    "close.mcfunction": "582e49e1020c98a22a6e8b1c5010a363f4f33cce19b856b28a5f012a555850e1",
+    "common.py": "6c2540ec250ca7a72ab181d750b3baeb846f6d6a779bede40eb0e6e38cedbc0b",
+    "illustrate.py": "e8c916bd848c1a8c0ae48d71e5d752fa05d43fcab9e9d5fcef4d7f407bbd1024",
+    "make_masks.py": "c215d5b534a228de621f141e33f2ec064ccf4e818264b460ac2aa3e845c55249",
+    "masks/four.png": "96accbb2c9def382b2ac007b997f32a1b481f666bb68c3e6b51aa44dce0edd02",
+    "masks/three.png": "fdf2150c5e033b407fde2aa2ab16d8b667af45ecc632e9e2f2ab0dc9fd2c47fb",
+    "open.mcfunction": "4045ef23e007cf6c0eeaf94718561ea662da8cc5cd2939046b257a23efa9f725",
+    "placements.json": "af0807c63cc38c24c53cf84496ee41a29e0b7011a48732be7150a0e293ceaba6",
+    "protocol.json": "97f89e6d3f17c7abf8fa9cb7362aeaf343f362ed36cb71954ba9ede8f80fb50b",
+    "rehearse.py": "25457b7fd253ba1d940dd611833ecc71717b953a9a0053c19d8c96a1f0441a9d",
+    "synthetic_gate.py": "e905a837f69452bcc9f4e5eb38fd6657a58f8e3be92d65eff2124b2def407fc5",
+    "validate.py": "86bdafb2bfe0245a290ace4f9a4a83562d76679ebd62cdbbba43545f62a2a224"
+  }
+}
