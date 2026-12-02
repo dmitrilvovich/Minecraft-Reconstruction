@@ -4,15 +4,15 @@ Minecraft Reconstruction is a personal project I'm working on to reconstruct Min
 
 ## How it works
 
-The idea is to reconstruct a structure directly using Minecraft's grid and legal block states.
+The idea is to reconstruct a structure directly using Minecraft's grid and legal block states, instead of first making a general 3D model and trying to turn that into blocks afterward.
 
 Given a screenshot, a known camera, and a region of the world to reconstruct, the program tries to find the block configuration that best explains the image. It traces rays through possible blocks to work out which surfaces would be visible, predicts their appearance using Minecraft's geometry and textures, and compares that prediction with the screenshot.
 
-The difficult part is the number of possibilities. Even a small structure can have an enormous number of possible block configurations (exponential), so checking every one isn't realistic. The solver uses constraint propagation and **branch-and-bound** to narrow things down. For each unexplored branch, it calculates an optimistic lower bound on the image error. If that best-case error is worse than the best solution found so far, the whole branch can be discarded without checking the individual worlds inside it.
+The difficult part is the number of possibilities. Even a small structure can have an enormous number of possible block configurations, so checking every one isn't realistic. The solver uses constraint propagation and **branch-and-bound** to narrow things down. For each unexplored branch, it calculates an optimistic lower bound on the image error. If even that best-case error is worse than the best solution found so far, the whole branch can be discarded without checking the individual worlds inside it.
 
-Since multiple block configurations can produce the same image, the solver also keeps track of which block states are uniquely determined and which remain ambiguous.
+There's also the problem of ambiguity. Different structures can produce the same image, especially when blocks are hidden. Instead of just returning one structure and assuming it's the right one, the solver can certify the global optimum and keep track of which block states are fixed across all optimal solutions and which ones remain uncertain.
 
-The current experiments use known cameras, a fixed reconstruction volume, and a limited palette of legal block states.
+The current experiments use known cameras, a fixed reconstruction volume, and a limited palette of legal block states. The main implementation is written in C++20.
 
 ## First results
 
@@ -20,7 +20,7 @@ I tested the reconstruction on a small house captured in Minecraft, first with a
 
 These are the resulting reconstructions placed back into Minecraft. The left column shows the exterior view, and the right column shows the opposite side, where the missing geometry is much more obvious.
 
-![The two certified Minecraft house reconstructions: open house above, filled house below; exterior views on the left and opposite-side views on the right.](images/house-reconstructions.webp)
+![The two certified Minecraft house reconstructions: open house above, filled house below; exterior views on the left and opposite-side views on the right.](images/house-reconstructions.png)
 
 Using the four-direction footprint model, the solver uniquely identified **80 of 150 block states** in the open house and **74 of 150** in the filled house. It identified both entrances correctly, and the original house was among the globally optimal solutions in both cases.
 
