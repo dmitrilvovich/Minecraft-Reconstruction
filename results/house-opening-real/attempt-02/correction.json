@@ -1,0 +1,130 @@
+{
+  "original_zip_sha256": "4354eb994df54074f53ff7842b6b82d1168c042d9a504f11ee5f73251826b858",
+  "corrected_zip_sha256": "23e3a9ca403ba04b36161811e721c0b7439f9f2b9773efa29ff1d66151f0a38c",
+  "original_size": 3580763,
+  "corrected_size": 3580769,
+  "members": [
+    {
+      "original": "oak_down.png",
+      "corrected": "oak_down.png",
+      "png_bytes": 20911,
+      "original_sha256": "af1adc97f4a5c71b09160df3ab2b1ffdaf77edffe5516840bf2257a7308b7577",
+      "corrected_sha256": "af1adc97f4a5c71b09160df3ab2b1ffdaf77edffe5516840bf2257a7308b7577",
+      "compressed_stream_sha256": "9ab5af3924a4296a26e498657090709aecb832cbabb84cbc6628d41265511a86"
+    },
+    {
+      "original": "oak_east.png",
+      "corrected": "oak_east.png",
+      "png_bytes": 150901,
+      "original_sha256": "44a9935148922bb000ab46eaaf9182b8d774e36af1c2b079d1850409ceb86829",
+      "corrected_sha256": "44a9935148922bb000ab46eaaf9182b8d774e36af1c2b079d1850409ceb86829",
+      "compressed_stream_sha256": "80c991f06bb32591506cffeb3324ce0a999416e57f2d6fd8bfdd4870b655ca1d"
+    },
+    {
+      "original": "oak_south.png",
+      "corrected": "oak_south.png",
+      "png_bytes": 150463,
+      "original_sha256": "9d0c2c5a01392975b4edc7620950c1b4775f0acde2cb648c58d6aec553b8ff37",
+      "corrected_sha256": "9d0c2c5a01392975b4edc7620950c1b4775f0acde2cb648c58d6aec553b8ff37",
+      "compressed_stream_sha256": "a0be53a801969811f43789319020ad65cd8630981655f9873c9dd719fadc808f"
+    },
+    {
+      "original": "oak_up.png",
+      "corrected": "oak_up.png",
+      "png_bytes": 629423,
+      "original_sha256": "e0c66a4c5da33a8648a2497d5bcd5ee3d1a9895c378f988b1a9ac951f5a4a7c4",
+      "corrected_sha256": "e0c66a4c5da33a8648a2497d5bcd5ee3d1a9895c378f988b1a9ac951f5a4a7c4",
+      "compressed_stream_sha256": "4f2693f5fe7f4a0980ce650ae6812d281bc8d1b654b83042d6bd7d77cfc2241a"
+    },
+    {
+      "original": "roof_control.png",
+      "corrected": "roof_control.png",
+      "png_bytes": 238988,
+      "original_sha256": "20932498a2a9e07104eeffc2ef6ae1fd5a04b904b090c80b7e257534524edf2e",
+      "corrected_sha256": "20932498a2a9e07104eeffc2ef6ae1fd5a04b904b090c80b7e257534524edf2e",
+      "compressed_stream_sha256": "5110569ad1de4fc33ddb8c7690d8e36d24380d0ac03bf5b5f7fc7c01428d355c"
+    },
+    {
+      "original": "a.png",
+      "corrected": "a.png",
+      "png_bytes": 268021,
+      "original_sha256": "8edfac1f8888fdf1925b32eec3a45f8c3ce0dc7d4814e663a9d6fe1d10fb974b",
+      "corrected_sha256": "8edfac1f8888fdf1925b32eec3a45f8c3ce0dc7d4814e663a9d6fe1d10fb974b",
+      "compressed_stream_sha256": "7973543eee4d1e38b44ba73a193556513e193f15b7792d32bd2b628bf6d442a3"
+    },
+    {
+      "original": "a_repeat.png",
+      "corrected": "a_repeat.png",
+      "png_bytes": 268021,
+      "original_sha256": "8edfac1f8888fdf1925b32eec3a45f8c3ce0dc7d4814e663a9d6fe1d10fb974b",
+      "corrected_sha256": "8edfac1f8888fdf1925b32eec3a45f8c3ce0dc7d4814e663a9d6fe1d10fb974b",
+      "compressed_stream_sha256": "7973543eee4d1e38b44ba73a193556513e193f15b7792d32bd2b628bf6d442a3"
+    },
+    {
+      "original": "b.png",
+      "corrected": "b.png",
+      "png_bytes": 267631,
+      "original_sha256": "62ba075e672c07837cbed7ffe7b79e7a570129be80b1a38cf4a6aa11badceaeb",
+      "corrected_sha256": "62ba075e672c07837cbed7ffe7b79e7a570129be80b1a38cf4a6aa11badceaeb",
+      "compressed_stream_sha256": "a25aaa079da953bd54d34c136c3b324065ac4665e2f0aad95a3244a8ed3f9b64"
+    },
+    {
+      "original": "b_png.png",
+      "corrected": "b_repeat.png",
+      "png_bytes": 267631,
+      "original_sha256": "62ba075e672c07837cbed7ffe7b79e7a570129be80b1a38cf4a6aa11badceaeb",
+      "corrected_sha256": "62ba075e672c07837cbed7ffe7b79e7a570129be80b1a38cf4a6aa11badceaeb",
+      "compressed_stream_sha256": "a25aaa079da953bd54d34c136c3b324065ac4665e2f0aad95a3244a8ed3f9b64"
+    },
+    {
+      "original": "empty_down.png",
+      "corrected": "empty_down.png",
+      "png_bytes": 20559,
+      "original_sha256": "4030c5c48591b22fbd600711e7a742ffdd99dfedf9cf9276bd3de3ca654095fd",
+      "corrected_sha256": "4030c5c48591b22fbd600711e7a742ffdd99dfedf9cf9276bd3de3ca654095fd",
+      "compressed_stream_sha256": "a55cd74dcd49a10ce3a9230ee7c86f3923573648ed0abde6f3efa5fb000cc7b1"
+    },
+    {
+      "original": "empty_east.png",
+      "corrected": "empty_east.png",
+      "png_bytes": 150744,
+      "original_sha256": "d1dc7b4a45a57de05116b8f52802a3963021f9e62cb9d31ad8daca9b29479fd7",
+      "corrected_sha256": "d1dc7b4a45a57de05116b8f52802a3963021f9e62cb9d31ad8daca9b29479fd7",
+      "compressed_stream_sha256": "2272bddda8eff34505bd3bc24d23cdfba46b585e6d6b43da51735c634f60d73a"
+    },
+    {
+      "original": "empty_end.png",
+      "corrected": "empty_end.png",
+      "png_bytes": 235999,
+      "original_sha256": "df77332070636b1bb9ebeee3bc36f1751dbc09cff7ad40de3d3110c441b0fc7f",
+      "corrected_sha256": "df77332070636b1bb9ebeee3bc36f1751dbc09cff7ad40de3d3110c441b0fc7f",
+      "compressed_stream_sha256": "24fa71749ea061cea0fdba941ea6fba788f356a25ad456e3635fc211dd9feba8"
+    },
+    {
+      "original": "empty_house.png",
+      "corrected": "empty_house.png",
+      "png_bytes": 235999,
+      "original_sha256": "df77332070636b1bb9ebeee3bc36f1751dbc09cff7ad40de3d3110c441b0fc7f",
+      "corrected_sha256": "df77332070636b1bb9ebeee3bc36f1751dbc09cff7ad40de3d3110c441b0fc7f",
+      "compressed_stream_sha256": "24fa71749ea061cea0fdba941ea6fba788f356a25ad456e3635fc211dd9feba8"
+    },
+    {
+      "original": "empty_south.png",
+      "corrected": "empty_south.png",
+      "png_bytes": 150090,
+      "original_sha256": "bb383c11bcbebe3f33c03d00d943b25601e5577096f3eb67265b7348954eb8da",
+      "corrected_sha256": "bb383c11bcbebe3f33c03d00d943b25601e5577096f3eb67265b7348954eb8da",
+      "compressed_stream_sha256": "fb1d9355b8e6371df4f830d08b8501f9b3812cef9956e2a650e1e4771d4f1af0"
+    },
+    {
+      "original": "empty_up.png",
+      "corrected": "empty_up.png",
+      "png_bytes": 639627,
+      "original_sha256": "6a25e651dddd5944089c8462d4704280130e7e8dedb2de4338f7c9bbbe396a5b",
+      "corrected_sha256": "6a25e651dddd5944089c8462d4704280130e7e8dedb2de4338f7c9bbbe396a5b",
+      "compressed_stream_sha256": "91a13e7765e8058b673daad8e45685b839c15e334c1dcfc46ab15aefad61304f"
+    }
+  ],
+  "operator_attestation": "b_png.png was a separate F2 exposure of the unchanged filled house; operator authorized the filename-only retry.",
+  "modification": "Only the filename in local/central headers, their name lengths and the required ZIP offsets/sizes changed. All 15 stored compressed streams and decoded PNG payload bytes are identical."
+}

@@ -1,0 +1,26 @@
+{
+  "phase": "All blind predictions locked and 80 independent-domain search records present. Independent truth audit has NOT been invoked.",
+  "recorded_utc": "2026-12-02T10:18:56.438002+00:00",
+  "protocol_commit": "62fa0fdcafa9a6fafcc2dada16527ff1b193e2db",
+  "as_received_attempt_01_commit": "86b9cb2285fdb0cddfab0db8f9332dd3a866fe5e",
+  "source_freeze_sha256": "fb5d7d4823fadd3ca165307222a66fcc0c9f35e2a7069678c72a0c8a4fb2f288",
+  "operator_original_zip_sha256": "4354eb994df54074f53ff7842b6b82d1168c042d9a504f11ee5f73251826b858",
+  "corrected_zip_sha256": "23e3a9ca403ba04b36161811e721c0b7439f9f2b9773efa29ff1d66151f0a38c",
+  "blind_manifest_sha256": "eafc53eef30a2b9213d7a18d97fe1cb3a9ddef0a17c42d5ae2c21e8d8796d61d",
+  "files_in_blind_manifest": 93,
+  "initial_worlds_per_unrestricted": "123453340530815451470995619872246159541747502936439120273982209794502470089921473302254057771904849444203707893266144028784240903003373883225650848840283895455448640249",
+  "unrestricted_calls": 8,
+  "conditional_calls": 72,
+  "timer": "external Bash time -p, one thread for OpenBLAS/OMP; build and whole blind CLI timed separately",
+  "source_tracking": "62fa0fdcafa9a6fafcc2dada16527ff1b193e2db",
+  "sealed_blind_inventory": "blind-seal.json",
+  "supplemental_sha256": {
+    "correct_zip.py": "89255f1c6a2017aa648ffd1873261df88b193cbab42ede5fd800be8312bfb1be",
+    "correction.json": "81defb3f844361972235f9b6b5bff15d779af609d3a334dc2db9ae5bb9fed95d",
+    "build.time": "fcf6b8c24a8ab18f68106771c10c72c9666f53f434c379cc3c3854cff5d792b8",
+    "predict.time": "7e1ce69d767c472fade208e13a63c67a7cabd0f82c3e668336b3048d5ed93cb9",
+    "predict.stdout": "89ad0e5125f497bb2604eb2da5780e50308211cbb5c1b71c495b6b2915ddd031",
+    "predict.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "controls.json": "c82011cae2a146eeea932e3185618ec8f150db8280b13c3a457ec1afbf49d6ff"
+  }
+}
