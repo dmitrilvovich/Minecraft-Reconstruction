@@ -24,9 +24,19 @@ These are the two Minecraft screenshots used as the reconstruction targets. The 
 |---|---|
 | ![Original Minecraft screenshot of the house with an open entrance](images/house-input-open.png) | ![Original Minecraft screenshot of the house with a filled entrance](images/house-input-filled.png) |
 
-These are the resulting reconstructions placed back into Minecraft. The left column shows the exterior view, and the right column shows the opposite side, where the missing geometry is much more obvious.
+These are the reconstructions placed back into Minecraft. I took screenshots from the front and from behind, where you can see the missing parts of the structures more clearly.
 
-![The two certified Minecraft house reconstructions: open house above, filled house below; exterior views on the left and opposite-side views on the right.](images/house-reconstructions.png)
+**Front views**
+
+| Open entrance — reconstruction | Filled entrance — reconstruction |
+|---|---|
+| ![Reconstructed open-entrance house, front view](images/house-open-front.png) | ![Reconstructed filled-entrance house, front view](images/house-filled-front.png) |
+
+**Views from behind**
+
+| Open entrance — reconstruction | Filled entrance — reconstruction |
+|---|---|
+| ![Reconstructed open-entrance house, view from behind](images/house-open-back.png) | ![Reconstructed filled-entrance house, view from behind](images/house-filled-back.png) |
 
 Using the four-direction footprint model, the solver uniquely identified **80 of 150 block states** in the open house and **74 of 150** in the filled house. It identified both entrances correctly, and the original house was among the globally optimal solutions in both cases.
 
