@@ -1,0 +1,50 @@
+{
+  "footprint": {
+    "geometry": {
+      "retained": {
+        "first_hit_changes": 0,
+        "silhouette_changes": 0,
+        "transitions": {},
+        "predicted_rgb_changes": 0,
+        "observed_rgb_changes": 0
+      },
+      "added": {
+        "first_hit_changes": 490,
+        "silhouette_changes": 0,
+        "transitions": {
+          "east->south": 381,
+          "up->south": 109
+        },
+        "predicted_rgb_changes": 490,
+        "observed_rgb_changes": 490
+      }
+    },
+    "improved_entrance": true,
+    "added_appearance_both": true,
+    "both_new_endpoints": true
+  },
+  "nearest": {
+    "geometry": {
+      "retained": {
+        "first_hit_changes": 0,
+        "silhouette_changes": 0,
+        "transitions": {},
+        "predicted_rgb_changes": 0,
+        "observed_rgb_changes": 0
+      },
+      "added": {
+        "first_hit_changes": 490,
+        "silhouette_changes": 0,
+        "transitions": {
+          "east->south": 381,
+          "up->south": 109
+        },
+        "predicted_rgb_changes": 490,
+        "observed_rgb_changes": 490
+      }
+    },
+    "improved_entrance": false,
+    "added_appearance_both": false,
+    "both_new_endpoints": false
+  }
+}

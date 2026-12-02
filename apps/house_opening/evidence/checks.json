@@ -1,0 +1,204 @@
+{
+  "scope": "synthetic only",
+  "exhaustive": {
+    "three/footprint": {
+      "scores": 2197,
+      "classes": {
+        "all": {
+          "min": 7319,
+          "optimal_worlds": 1
+        },
+        "AA": {
+          "min": 233884,
+          "optimal_worlds": 1
+        },
+        "AB": {
+          "min": 628792,
+          "optimal_worlds": 1
+        },
+        "AX": {
+          "min": 7319,
+          "optimal_worlds": 1
+        },
+        "BA": {
+          "min": 1189761,
+          "optimal_worlds": 1
+        },
+        "BB": {
+          "min": 1584669,
+          "optimal_worlds": 1
+        },
+        "BX": {
+          "min": 963196,
+          "optimal_worlds": 1
+        },
+        "XA": {
+          "min": 408860,
+          "optimal_worlds": 1
+        },
+        "XB": {
+          "min": 803768,
+          "optimal_worlds": 1
+        },
+        "XX": {
+          "min": 182295,
+          "optimal_worlds": 1
+        }
+      },
+      "conditional_bounds": 384,
+      "zero_budget_checked": true,
+      "corrupt_count_and_frontier_rejected": true,
+      "score_vector_sha256": "f0427b74a097f49dea8b42d5d7820687af007998e53c189c2baf5dccaa3dbac5"
+    },
+    "three/nearest": {
+      "scores": 2197,
+      "classes": {
+        "all": {
+          "min": 23342,
+          "optimal_worlds": 1
+        },
+        "AA": {
+          "min": 242448,
+          "optimal_worlds": 1
+        },
+        "AB": {
+          "min": 636356,
+          "optimal_worlds": 1
+        },
+        "AX": {
+          "min": 23342,
+          "optimal_worlds": 1
+        },
+        "BA": {
+          "min": 1196928,
+          "optimal_worlds": 1
+        },
+        "BB": {
+          "min": 1590836,
+          "optimal_worlds": 1
+        },
+        "BX": {
+          "min": 977822,
+          "optimal_worlds": 1
+        },
+        "XA": {
+          "min": 417634,
+          "optimal_worlds": 1
+        },
+        "XB": {
+          "min": 811542,
+          "optimal_worlds": 1
+        },
+        "XX": {
+          "min": 198528,
+          "optimal_worlds": 1
+        }
+      },
+      "conditional_bounds": 384,
+      "zero_budget_checked": true,
+      "corrupt_count_and_frontier_rejected": true,
+      "score_vector_sha256": "80833f4f11c92778c1c8e123feab26f1bcb857da4477be004fe2765e24ca01ec"
+    },
+    "four/footprint": {
+      "scores": 2197,
+      "classes": {
+        "all": {
+          "min": 20906,
+          "optimal_worlds": 1
+        },
+        "AA": {
+          "min": 899326,
+          "optimal_worlds": 1
+        },
+        "AB": {
+          "min": 1237841,
+          "optimal_worlds": 1
+        },
+        "AX": {
+          "min": 20906,
+          "optimal_worlds": 1
+        },
+        "BA": {
+          "min": 2050407,
+          "optimal_worlds": 1
+        },
+        "BB": {
+          "min": 2469693,
+          "optimal_worlds": 1
+        },
+        "BX": {
+          "min": 1252758,
+          "optimal_worlds": 1
+        },
+        "XA": {
+          "min": 1273362,
+          "optimal_worlds": 1
+        },
+        "XB": {
+          "min": 1679859,
+          "optimal_worlds": 1
+        },
+        "XX": {
+          "min": 462924,
+          "optimal_worlds": 1
+        }
+      },
+      "conditional_bounds": 384,
+      "zero_budget_checked": true,
+      "corrupt_count_and_frontier_rejected": true,
+      "score_vector_sha256": "3de0071ade6ce19d5390bc7f3c477b2c30e2366763536fdd2f80cc2bdea74d03"
+    },
+    "four/nearest": {
+      "scores": 2197,
+      "classes": {
+        "all": {
+          "min": 113618,
+          "optimal_worlds": 1
+        },
+        "AA": {
+          "min": 921374,
+          "optimal_worlds": 1
+        },
+        "AB": {
+          "min": 1269429,
+          "optimal_worlds": 1
+        },
+        "AX": {
+          "min": 113618,
+          "optimal_worlds": 1
+        },
+        "BA": {
+          "min": 2078435,
+          "optimal_worlds": 1
+        },
+        "BB": {
+          "min": 2502556,
+          "optimal_worlds": 1
+        },
+        "BX": {
+          "min": 1346745,
+          "optimal_worlds": 1
+        },
+        "XA": {
+          "min": 1293523,
+          "optimal_worlds": 1
+        },
+        "XB": {
+          "min": 1709240,
+          "optimal_worlds": 1
+        },
+        "XX": {
+          "min": 553429,
+          "optimal_worlds": 1
+        }
+      },
+      "conditional_bounds": 384,
+      "zero_budget_checked": true,
+      "corrupt_count_and_frontier_rejected": true,
+      "score_vector_sha256": "d0feddc4b97fefa1bfc4f3d6f33edce51731060e73656b27102246e923ce1371"
+    }
+  },
+  "baseline_identical_both_historical_synthetic_masks": true,
+  "correct_98_and_100_block_placements": true,
+  "missing_up_repeat_drift_and_bad_silhouette_rejected": true
+}

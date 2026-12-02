@@ -1,0 +1,13 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "threads": 1,
+  "commands_seconds": {
+    "build": 9.529711560999885,
+    "generate": 5.043272988999888,
+    "blind": 79.78265250500021,
+    "audit": 57.35558879900009,
+    "tests": 14.282714196999905
+  },
+  "total_wall_seconds": 166.01245022000012
+}

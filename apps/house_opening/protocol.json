@@ -1,0 +1,18 @@
+{
+  "trial": "java26.3-prospective-house-opening-v1",
+  "board": "../house_scale/capture/board.json",
+  "board_sha256": "b2ccb2f0fdafceaa33aa3449d38e4dce50d51f4ded456b0e3dcee69796a5e64a",
+  "cells": 150, "initial_domain": 8191,
+  "profiles": {"three": ["south","east","down"], "four": ["south","east","down","up"]},
+  "methods": ["footprint","nearest"], "targets": ["a","b"],
+  "mask_pixels": {"three":297884,"four":307200},
+  "mask_sha256": {"three":"d9427c733fb2e63ca6c7076bae3ee5bc26b6dca1900639de4f7f17be55614b97","four":"32dea1b8e211c0d9f8416aaf15e5e8d357e2c17afb18532eea2dd0ab38339914"},
+  "entrance_lower_upper": [[0,81,2],[0,82,2]],
+  "entrance_classes": {"A":1,"B":1024,"X":7166},
+  "repeats": [["empty_house","empty_end"],["a","a_repeat"],["b","b_repeat"]],
+  "search_nodes_per_call": 30000, "search_seconds_per_call": 90,
+  "region_mae_rgb8_max": 1.0, "allowed_silhouette_errors": 0, "minimum_integer_margin": 1,
+  "optional_control": "roof_control.png",
+  "loss":"integer twice-Huber RGB8 delta=8 summed over eligible centers; one coherent variant per cell",
+  "prior_results": ["37ec14fbfcc65c5f73e3f7bb4ec7c7594ca936ab","944166d54da2ffbaa3d61e3eddfc02631aef9021"]
+}

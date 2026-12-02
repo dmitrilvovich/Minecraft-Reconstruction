@@ -1,0 +1,8 @@
+{
+  "scope": "synthetic only; every blind output, all nine class sets/traces and audit",
+  "files": 106,
+  "archive_sha256": "6d8bb8499e965c42838dff8b204d8978a38a9d80553013cfe43f6208d9307fbd",
+  "bytes": 713828,
+  "blind_sha256": "a88752d6005f084269cbd7b25d810869865532d59c454afff05c692b4313cb4d",
+  "freeze": "fb5d7d4823fadd3ca165307222a66fcc0c9f35e2a7069678c72a0c8a4fb2f288"
+}
