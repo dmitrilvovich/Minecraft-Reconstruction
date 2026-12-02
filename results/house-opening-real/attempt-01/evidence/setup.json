@@ -1,0 +1,6 @@
+{
+  "status": "INVALID SETUP",
+  "reason": "expected named originals at the ZIP root",
+  "freeze": "fb5d7d4823fadd3ca165307222a66fcc0c9f35e2a7069678c72a0c8a4fb2f288",
+  "archive": "4354eb994df54074f53ff7842b6b82d1168c042d9a504f11ee5f73251826b858"
+}

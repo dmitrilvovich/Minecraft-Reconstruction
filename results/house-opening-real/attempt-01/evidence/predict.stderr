@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/a0047ede67b7/house-opening-real-01/frozen/apps/house_opening/predict.py", line 85, in <module>
+    p.add_argument('--deviation');a=p.parse_args();print(run(a.assets,a.raw,a.out,a.seal,a.deviation))
+                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/a0047ede67b7/house-opening-real-01/frozen/apps/house_opening/predict.py", line 56, in run
+    inputs=intake(raw,src);cal=setup(assets,src,deviation)
+           ^^^^^^^^^^^^^^^
+  File "/workspace/scratch/a0047ede67b7/house-opening-real-01/frozen/apps/house_opening/predict.py", line 23, in intake
+    check(ROLES<=names<=ROLES|{CARD['optional_control'],'settings.txt'} and len(names)==len(items),'expected named originals at the ZIP root')
+  File "/workspace/scratch/a0047ede67b7/house-opening-real-01/frozen/apps/house_opening/trial.py", line 20, in check
+    if not ok:raise ValueError(reason)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: expected named originals at the ZIP root

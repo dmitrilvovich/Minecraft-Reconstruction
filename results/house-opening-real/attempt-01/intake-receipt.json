@@ -1,0 +1,44 @@
+{
+  "experiment": "Java 26.3 genuine four-direction 150-cell house entrance; attempt 01 as received",
+  "kind": "intake evidence only; no prediction seal",
+  "protocol": "62fa0fdcafa9a6fafcc2dada16527ff1b193e2db",
+  "source_freeze": "fb5d7d4823fadd3ca165307222a66fcc0c9f35e2a7069678c72a0c8a4fb2f288",
+  "archive_sha256": "4354eb994df54074f53ff7842b6b82d1168c042d9a504f11ee5f73251826b858",
+  "archive_bytes": 3580763,
+  "official_status": "INVALID SETUP",
+  "exit_code": 1,
+  "reason": "expected named originals at the ZIP root",
+  "role_discrepancy": {
+    "missing_required": [
+      "b_repeat.png"
+    ],
+    "unexpected": [
+      "b_png.png"
+    ]
+  },
+  "searches_run": 0,
+  "planned_searches": 80,
+  "sealed_predictions": false,
+  "independent_search_or_truth_audit_invoked": false,
+  "target_or_optional_eave_scored": false,
+  "execution": {
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    },
+    "assertions_enabled": true,
+    "external_timing": "Bash time -p (GNU /usr/bin/time not installed); command arguments, search budgets and scientific implementation unchanged."
+  },
+  "standalone_diagnostic_script_sha256": "c2443d193e0aba05bfc48f49fb754a7f1c401e471d6d56db0c959808cd70ecc0",
+  "evidence_files_sha256": {
+    "build.time": "c8656f7d9396abda8668a762e1b4b037478697bcd42f6900aacc749b8195076a",
+    "inputs.json": "ef68a1f13b380f4b27ce66ece03edd3778f489f7609a72b2819cfc86709774bd",
+    "inputs.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "inputs.time": "4122b4689963a8dda2dcff3bae1c89922c01f052317855cfe087fdcc8a0c429e",
+    "predict.exit": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "predict.stderr": "9c996d6fca34ec043cf27afb7731b2203695ec70082560fb68f4469d782db15e",
+    "predict.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "predict.time": "dec828e5ba7949ab36545f90e34f8c86edebe5b76ec2f686a367af34a7f9f933",
+    "setup.json": "2b34075903414f7308366a829386b74c6f9daf661d8bf8d39cebc4d9c454f88e"
+  }
+}

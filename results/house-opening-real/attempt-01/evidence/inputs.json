@@ -1,0 +1,564 @@
+{
+  "source_commit": "62fa0fdcafa9a6fafcc2dada16527ff1b193e2db",
+  "source_freeze": "fb5d7d4823fadd3ca165307222a66fcc0c9f35e2a7069678c72a0c8a4fb2f288",
+  "archive_sha256": "4354eb994df54074f53ff7842b6b82d1168c042d9a504f11ee5f73251826b858",
+  "archive_bytes": 3580763,
+  "scope": "Separate as-received file/isolated-control diagnostics; no inference, substitution, roof appearance or truth audit.",
+  "original_png_provenance": "Original F2 capture as described by the operator; encoding and identity are verifiable, capture provenance is not authenticated by PNG or ZIP.",
+  "expected_role_discrepancy": {
+    "missing_required": [
+      "b_repeat.png"
+    ],
+    "unexpected": [
+      "b_png.png"
+    ]
+  },
+  "files": {
+    "a.png": {
+      "sha256": "8edfac1f8888fdf1925b32eec3a45f8c3ce0dc7d4814e663a9d6fe1d10fb974b",
+      "bytes": 268021,
+      "rgb_sha256": "fbe118bc159d14415d9b11e61d5fe950aaafe73afb2840a781f6da47559b7eec",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "8497e1c7",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        55,
+        30
+      ]
+    },
+    "a_repeat.png": {
+      "sha256": "8edfac1f8888fdf1925b32eec3a45f8c3ce0dc7d4814e663a9d6fe1d10fb974b",
+      "bytes": 268021,
+      "rgb_sha256": "fbe118bc159d14415d9b11e61d5fe950aaafe73afb2840a781f6da47559b7eec",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "8497e1c7",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        55,
+        34
+      ]
+    },
+    "b.png": {
+      "sha256": "62ba075e672c07837cbed7ffe7b79e7a570129be80b1a38cf4a6aa11badceaeb",
+      "bytes": 267631,
+      "rgb_sha256": "a5508229228115924d4f999fab18c210f802757f0970452b1dfdce8fca5e1731",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "c0bbf1aa",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        55,
+        56
+      ]
+    },
+    "b_png.png": {
+      "sha256": "62ba075e672c07837cbed7ffe7b79e7a570129be80b1a38cf4a6aa11badceaeb",
+      "bytes": 267631,
+      "rgb_sha256": "a5508229228115924d4f999fab18c210f802757f0970452b1dfdce8fca5e1731",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "c0bbf1aa",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        56,
+        2
+      ]
+    },
+    "empty_down.png": {
+      "sha256": "4030c5c48591b22fbd600711e7a742ffdd99dfedf9cf9276bd3de3ca654095fd",
+      "bytes": 20559,
+      "rgb_sha256": "2130365f3f9346f4e34beeb9fb33e85324ccdf1c461127c3aa90a0f7425df72d",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "ac1b6dd7",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        50,
+        26
+      ]
+    },
+    "empty_east.png": {
+      "sha256": "d1dc7b4a45a57de05116b8f52802a3963021f9e62cb9d31ad8daca9b29479fd7",
+      "bytes": 150744,
+      "rgb_sha256": "2e166d56c3a777b067640235e7586688863818cafead6a111e30df16dcfedcb5",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "9e752197",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        50,
+        12
+      ]
+    },
+    "empty_end.png": {
+      "sha256": "df77332070636b1bb9ebeee3bc36f1751dbc09cff7ad40de3d3110c441b0fc7f",
+      "bytes": 235999,
+      "rgb_sha256": "27894f36a0fbd2154b41f6be0a2508fd2a6084d37016490b260940e237d4bf9d",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "dc671359",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        1,
+        0,
+        24
+      ]
+    },
+    "empty_house.png": {
+      "sha256": "df77332070636b1bb9ebeee3bc36f1751dbc09cff7ad40de3d3110c441b0fc7f",
+      "bytes": 235999,
+      "rgb_sha256": "27894f36a0fbd2154b41f6be0a2508fd2a6084d37016490b260940e237d4bf9d",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "dc671359",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        52,
+        54
+      ]
+    },
+    "empty_south.png": {
+      "sha256": "bb383c11bcbebe3f33c03d00d943b25601e5577096f3eb67265b7348954eb8da",
+      "bytes": 150090,
+      "rgb_sha256": "2a79847ac6ae90a2991e7225ef2678d73a6aeec2ec0e416627e6e8f3b1237333",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "bb0c3b4a",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        50,
+        2
+      ]
+    },
+    "empty_up.png": {
+      "sha256": "6a25e651dddd5944089c8462d4704280130e7e8dedb2de4338f7c9bbbe396a5b",
+      "bytes": 639627,
+      "rgb_sha256": "f4b6c37f7ff56b38fa3cdf33def4d20f7454842eb58c6c33728d70568f6dc0c9",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "a2b1767f",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        50,
+        38
+      ]
+    },
+    "oak_down.png": {
+      "sha256": "af1adc97f4a5c71b09160df3ab2b1ffdaf77edffe5516840bf2257a7308b7577",
+      "bytes": 20911,
+      "rgb_sha256": "8257c426a6072236f9d446c9f81e52ea6216d5888caf88f505cb8799e49a355d",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "98298b75",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        51,
+        44
+      ]
+    },
+    "oak_east.png": {
+      "sha256": "44a9935148922bb000ab46eaaf9182b8d774e36af1c2b079d1850409ceb86829",
+      "bytes": 150901,
+      "rgb_sha256": "064723a382bab3b098cdb46b0e09a57f19b80a08104cc1ac7de821a6b68e6170",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "bd1e4af2",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        51,
+        18
+      ]
+    },
+    "oak_south.png": {
+      "sha256": "9d0c2c5a01392975b4edc7620950c1b4775f0acde2cb648c58d6aec553b8ff37",
+      "bytes": 150463,
+      "rgb_sha256": "634c897c7f36b3dfa3cdf177b99af40d2f6c53163ef455681d373a743eca2182",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "7e9fab7b",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        51,
+        8
+      ]
+    },
+    "oak_up.png": {
+      "sha256": "e0c66a4c5da33a8648a2497d5bcd5ee3d1a9895c378f988b1a9ac951f5a4a7c4",
+      "bytes": 629423,
+      "rgb_sha256": "f908328b7886620332a7158c194649c0adfb19ac0539e1b18549d7feaf3536e8",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "21221f81",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        52,
+        2
+      ]
+    },
+    "roof_control.png": {
+      "sha256": "20932498a2a9e07104eeffc2ef6ae1fd5a04b904b090c80b7e257534524edf2e",
+      "bytes": 238988,
+      "rgb_sha256": "8bc0a16c011587c8f78daf7db656f4cf0b0741fba738dc4ac7f9e7f1a9f2ee35",
+      "ihdr": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "zip_crc32": "0b4d62a7",
+      "zip_local_mtime_no_tz": [
+        2026,
+        12,
+        2,
+        0,
+        57,
+        0
+      ]
+    }
+  },
+  "silhouettes": {
+    "south": {
+      "changed_pixels": 6400,
+      "missing_rectangle": 0,
+      "outside_rectangle": 0,
+      "bbox_xyxy_inclusive": [
+        280,
+        200,
+        359,
+        279
+      ]
+    },
+    "east": {
+      "changed_pixels": 6400,
+      "missing_rectangle": 0,
+      "outside_rectangle": 0,
+      "bbox_xyxy_inclusive": [
+        280,
+        200,
+        359,
+        279
+      ]
+    },
+    "down": {
+      "changed_pixels": 6400,
+      "missing_rectangle": 0,
+      "outside_rectangle": 0,
+      "bbox_xyxy_inclusive": [
+        280,
+        200,
+        359,
+        279
+      ]
+    },
+    "up": {
+      "changed_pixels": 6400,
+      "missing_rectangle": 0,
+      "outside_rectangle": 0,
+      "bbox_xyxy_inclusive": [
+        280,
+        200,
+        359,
+        279
+      ]
+    }
+  },
+  "repeat_checks": {
+    "empty_house/empty_end": {
+      "different_rgb_pixels": 0,
+      "maximum_channel_difference": 0,
+      "identical_png_bytes": true
+    },
+    "a/a_repeat": {
+      "different_rgb_pixels": 0,
+      "maximum_channel_difference": 0,
+      "identical_png_bytes": true
+    },
+    "b/b_repeat": {
+      "status": "MISSING REQUIRED ROLE"
+    }
+  },
+  "zip_crcs_pass": true,
+  "settings_record": false,
+  "optional_roof_control_present": true,
+  "isolated_control_fits": {
+    "gains": {
+      "south": [
+        0.799608934500364,
+        0.8034435292282791,
+        0.8097144048440588
+      ],
+      "east": [
+        0.6023738135033895,
+        0.6030710409771002,
+        0.6096370104578755
+      ],
+      "down": [
+        0.5001254639001083,
+        0.501407105677693,
+        0.5053069286265878
+      ],
+      "up": [
+        1.0,
+        1.0,
+        1.004382981015651
+      ]
+    },
+    "controls": {
+      "south": {
+        "mae_rgb": [
+          0.1009349030470914,
+          0.0,
+          0.0
+        ],
+        "pixels": 5776,
+        "empty": "bb383c11bcbebe3f33c03d00d943b25601e5577096f3eb67265b7348954eb8da",
+        "oak": "9d0c2c5a01392975b4edc7620950c1b4775f0acde2cb648c58d6aec553b8ff37"
+      },
+      "east": {
+        "mae_rgb": [
+          0.0,
+          0.0,
+          0.1419667590027701
+        ],
+        "pixels": 5776,
+        "empty": "d1dc7b4a45a57de05116b8f52802a3963021f9e62cb9d31ad8daca9b29479fd7",
+        "oak": "44a9935148922bb000ab46eaaf9182b8d774e36af1c2b079d1850409ceb86829"
+      },
+      "down": {
+        "mae_rgb": [
+          0.1956371191135734,
+          0.0,
+          0.2429016620498615
+        ],
+        "pixels": 5776,
+        "empty": "4030c5c48591b22fbd600711e7a742ffdd99dfedf9cf9276bd3de3ca654095fd",
+        "oak": "af1adc97f4a5c71b09160df3ab2b1ffdaf77edffe5516840bf2257a7308b7577"
+      },
+      "up": {
+        "mae_rgb": [
+          0.0,
+          0.0,
+          0.45394736842105265
+        ],
+        "pixels": 5776,
+        "empty": "6a25e651dddd5944089c8462d4704280130e7e8dedb2de4338f7c9bbbe396a5b",
+        "oak": "e0c66a4c5da33a8648a2497d5bcd5ee3d1a9895c378f988b1a9ac951f5a4a7c4"
+      }
+    }
+  },
+  "independent_gains_match": true,
+  "unassigned_file_comparison": {
+    "files": [
+      "b.png",
+      "b_png.png"
+    ],
+    "different_rgb_pixels": 0,
+    "maximum_channel_difference": 0,
+    "identical_png_bytes": true,
+    "interpretation": "Equality is a file observation only. It does not assign the required b_repeat role or establish an independent exposure."
+  }
+}
