@@ -18,6 +18,12 @@ The current experiments use known cameras, a fixed reconstruction volume, and a 
 
 I tested the reconstruction on a small house captured in Minecraft, first with an open entrance and then with the entrance filled with stone bricks. Each screenshot was reconstructed independently, without giving the solver the layout of the house. The search covered a **5 × 6 × 5** region (150 block positions), with **13 possible states at every position**, including air.
 
+These are the two Minecraft screenshots used as the reconstruction targets. The entrance is open in the first one and filled with stone bricks in the second. Both were captured from the same camera position.
+
+| Open entrance — input screenshot | Filled entrance — input screenshot |
+|---|---|
+| ![Original Minecraft screenshot of the house with an open entrance](images/house-input-open.png) | ![Original Minecraft screenshot of the house with a filled entrance](images/house-input-filled.png) |
+
 These are the resulting reconstructions placed back into Minecraft. The left column shows the exterior view, and the right column shows the opposite side, where the missing geometry is much more obvious.
 
 ![The two certified Minecraft house reconstructions: open house above, filled house below; exterior views on the left and opposite-side views on the right.](images/house-reconstructions.png)
