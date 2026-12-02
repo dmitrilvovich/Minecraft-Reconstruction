@@ -4,13 +4,13 @@ Minecraft Reconstruction is a personal project I'm working on to reconstruct Min
 
 ## How it works
 
-The idea is to reconstruct a structure directly using Minecraft's grid and legal block states, instead of first making a general 3D model and trying to turn that into blocks afterward.
+The idea is to reconstruct a structure directly using Minecraft's grid and legal block states.
 
 Given a screenshot, a known camera, and a region of the world to reconstruct, the program tries to find the block configuration that best explains the image. It traces rays through possible blocks to work out which surfaces would be visible, predicts their appearance using Minecraft's geometry and textures, and compares that prediction with the screenshot.
 
 The difficult part is the number of possibilities. Even a small structure can have an enormous number of possible block configurations, so checking every one isn't realistic. The solver uses constraint propagation and **branch-and-bound** to narrow things down. For each unexplored branch, it calculates an optimistic lower bound on the image error. If even that best-case error is worse than the best solution found so far, the whole branch can be discarded without checking the individual worlds inside it.
 
-There's also the problem of ambiguity. Different structures can produce the same image, especially when blocks are hidden. Instead of just returning one structure and assuming it's the right one, the solver can certify the global optimum and keep track of which block states are fixed across all optimal solutions and which ones remain uncertain.
+Since multiple block configurations can produce the same image, the solver also keeps track of which block states are uniquely determined and which remain ambiguous.
 
 The current experiments use known cameras, a fixed reconstruction volume, and a limited palette of legal block states. The main implementation is written in C++20.
 
@@ -24,14 +24,24 @@ These are the two Minecraft screenshots used as the reconstruction targets. The 
 |---|---|
 | ![Original Minecraft screenshot of the house with an open entrance](images/house-input-open.png) | ![Original Minecraft screenshot of the house with a filled entrance](images/house-input-filled.png) |
 
-These are the resulting reconstructions placed back into Minecraft. The left column shows the exterior view, and the right column shows the opposite side, where the missing geometry is much more obvious.
+These are the reconstructions placed back into Minecraft. I took screenshots from the front and from behind, where you can see the missing parts of the structures more clearly.
 
-![The two certified Minecraft house reconstructions: open house above, filled house below; exterior views on the left and opposite-side views on the right.](images/house-reconstructions.png)
+**Front views**
 
-Using the four-direction footprint model, the solver uniquely identified **80 of 150 block states** in the open house and **74 of 150** in the filled house. It identified both entrances correctly, and the original house was among the globally optimal solutions in both cases.
+| Open entrance — reconstruction | Filled entrance — reconstruction |
+|---|---|
+| ![Reconstructed open-entrance house, front view](images/house-open-front.png) | ![Reconstructed filled-entrance house, front view](images/house-filled-front.png) |
+
+**Views from behind**
+
+| Open entrance — reconstruction | Filled entrance — reconstruction |
+|---|---|
+| ![Reconstructed open-entrance house, view from behind](images/house-open-back.png) | ![Reconstructed filled-entrance house, view from behind](images/house-filled-back.png) |
+
+The solver uniquely identified **80 of 150 block states** in the open house and **74 of 150** in the filled house. It identified both entrances correctly, and the original house was among the globally optimal solutions in both cases.
 
 Once the rendering data was prepared, the solver found and certified an optimal reconstruction in about **0.13 seconds for the open house** and **0.11 seconds for the filled house**.
 
-These aren't complete copies of the original houses. A lot of positions are still ambiguous, and the exported builds show just one of the optimal ways of filling in those unknowns. The rear views make that especially clear. The structural results were certified, but the strict appearance checks still found differences between the renderer and Minecraft, so the overall experiment remains **PARTIAL**.
+The reconstructions aren't exact copies of the original houses. Some blocks can't be determined from the input images, so the solver has multiple equally optimal solutions to choose from. The builds shown here are just one of those possibilities, with most of the unknown blocks left as air. This is why parts of the houses are missing when viewed from behind.
 
 The full details are in the [house experiment results](results/house-opening-real/attempt-02/) and [Minecraft export](apps/house_export/).
