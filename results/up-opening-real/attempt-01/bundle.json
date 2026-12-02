@@ -1,0 +1,8 @@
+{
+  "format": "tar.xz; 14 unchanged original input PNGs provided by operator separately",
+  "sha256": "f7993455928867d1712f08e68c4d919f7b112148ea4fbd0698438faaa03ce9af",
+  "bytes": 1058192,
+  "members": 81,
+  "blind_manifest_sha256": "74b811a481262ffdda1aa45a227c7564e9443d36784fd66ca097bbfbfaf4c8eb",
+  "protocol_commit": "ba7aabb7631b8827cad4ce1a908688f146167809"
+}

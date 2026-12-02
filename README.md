@@ -18,7 +18,7 @@ The [first genuine house submission](results/house-real/attempt-01/) stopped at 
 
 The [original-PNG retry of the genuine house](results/house-real/attempt-02/) passed its controls. Both samplers certified that the generating house was optimal; footprint uniquely identified 41 of 150 cells and nearest identified 35. Both earned **PARTIAL** because regional color errors exceeded the frozen limit. The entrance and windows remained indistinguishable from filled openings.
 
-A [new synthetic entrance experiment](apps/up_opening/) tests what an independently calibrated top face can add. The old mask ties open and filled entrances; the four-direction footprint model distinguishes both and preserves all 13 states of a hidden rear block. The [genuine capture protocol](apps/up_opening/CAPTURE.md) is frozen for a future test.
+A [synthetic entrance experiment](apps/up_opening/) tests what an independently calibrated top face can add. In the [genuine 19-cell gate trial](results/up-opening-real/attempt-01/) under the [frozen protocol](apps/up_opening/CAPTURE.md), adding up distinguished both entrances while preserving all 13 states of the hidden rear block. The baseline tied every entrance class. Both samplers remained **PARTIAL** because the new color predictions missed the regional tolerance, including on the spruce roof.
 
 A **working PNG-to-scene demonstration** is now available: an exact-color PNG plus known camera/grid metadata produces a legal A2 scene witness and exact supported block states. The [demo guide](docs/png-reconstruction-demo.md) includes a one-command invocation, committed examples and end-to-end validation. It distinguishes uniquely recovered cells from hidden or ambiguous states.
 

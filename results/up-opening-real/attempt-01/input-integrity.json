@@ -1,0 +1,324 @@
+{
+  "archive_sha256": "6bff6b4e2bcc1d60846172003d27c9572ed9393db7ff61a37faef6ae69cd9406",
+  "archive_bytes": 3761707,
+  "pinned_commit": "ba7aabb7631b8827cad4ce1a908688f146167809",
+  "frozen_manifest_sha256": "437124c767c02d846f4073a5f60f361dc4cf067e02ab67e77cd751b437656643",
+  "files": {
+    "a.png": {
+      "sha256": "83f6c5ac7f1a9659c9b45518708421b0089e32041a0773364f343e999f145b13",
+      "bytes": 332670,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "f4cc15d86368d692d237c340fd94309e02deeca1610ce39a934b7d7ec0ef2905"
+    },
+    "a_repeat.png": {
+      "sha256": "83f6c5ac7f1a9659c9b45518708421b0089e32041a0773364f343e999f145b13",
+      "bytes": 332670,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "f4cc15d86368d692d237c340fd94309e02deeca1610ce39a934b7d7ec0ef2905"
+    },
+    "b.png": {
+      "sha256": "e641db1390a750686fbae0cc26fba9341d8c2dbb9f84d1e28f714ce54aa5c897",
+      "bytes": 331945,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "f30b0eb8cf6b3e1bb4f969be4735d1568761029f2e8a45315ecfc626e5d4df92"
+    },
+    "b_repeat.png": {
+      "sha256": "e641db1390a750686fbae0cc26fba9341d8c2dbb9f84d1e28f714ce54aa5c897",
+      "bytes": 331945,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "f30b0eb8cf6b3e1bb4f969be4735d1568761029f2e8a45315ecfc626e5d4df92"
+    },
+    "empty_down.png": {
+      "sha256": "4030c5c48591b22fbd600711e7a742ffdd99dfedf9cf9276bd3de3ca654095fd",
+      "bytes": 20559,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "2130365f3f9346f4e34beeb9fb33e85324ccdf1c461127c3aa90a0f7425df72d"
+    },
+    "empty_east.png": {
+      "sha256": "d1dc7b4a45a57de05116b8f52802a3963021f9e62cb9d31ad8daca9b29479fd7",
+      "bytes": 150744,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "2e166d56c3a777b067640235e7586688863818cafead6a111e30df16dcfedcb5"
+    },
+    "empty_end.png": {
+      "sha256": "eb1147e864b3278f19fd0d225257e3bf20037812858c1c0292788da9560cd12e",
+      "bytes": 320260,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "fc09368c97b29e6fed9cf1cffbab5dc358e2ecb26bf6293c61eea066281347c2"
+    },
+    "empty_south.png": {
+      "sha256": "bb383c11bcbebe3f33c03d00d943b25601e5577096f3eb67265b7348954eb8da",
+      "bytes": 150090,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "2a79847ac6ae90a2991e7225ef2678d73a6aeec2ec0e416627e6e8f3b1237333"
+    },
+    "empty_up.png": {
+      "sha256": "6a25e651dddd5944089c8462d4704280130e7e8dedb2de4338f7c9bbbe396a5b",
+      "bytes": 639627,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "f4b6c37f7ff56b38fa3cdf33def4d20f7454842eb58c6c33728d70568f6dc0c9"
+    },
+    "empty_view.png": {
+      "sha256": "eb1147e864b3278f19fd0d225257e3bf20037812858c1c0292788da9560cd12e",
+      "bytes": 320260,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "fc09368c97b29e6fed9cf1cffbab5dc358e2ecb26bf6293c61eea066281347c2"
+    },
+    "oak_down.png": {
+      "sha256": "af1adc97f4a5c71b09160df3ab2b1ffdaf77edffe5516840bf2257a7308b7577",
+      "bytes": 20911,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "8257c426a6072236f9d446c9f81e52ea6216d5888caf88f505cb8799e49a355d"
+    },
+    "oak_east.png": {
+      "sha256": "44a9935148922bb000ab46eaaf9182b8d774e36af1c2b079d1850409ceb86829",
+      "bytes": 150901,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "064723a382bab3b098cdb46b0e09a57f19b80a08104cc1ac7de821a6b68e6170"
+    },
+    "oak_south.png": {
+      "sha256": "9d0c2c5a01392975b4edc7620950c1b4775f0acde2cb648c58d6aec553b8ff37",
+      "bytes": 150463,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "634c897c7f36b3dfa3cdf177b99af40d2f6c53163ef455681d373a743eca2182"
+    },
+    "oak_up.png": {
+      "sha256": "e0c66a4c5da33a8648a2497d5bcd5ee3d1a9895c378f988b1a9ac951f5a4a7c4",
+      "bytes": 629423,
+      "IHDR": [
+        640,
+        480,
+        8,
+        6,
+        0,
+        0,
+        0
+      ],
+      "opaque_alpha_range": [
+        255,
+        255
+      ],
+      "rgb_sha256": "f908328b7886620332a7158c194649c0adfb19ac0539e1b18549d7feaf3536e8"
+    }
+  },
+  "silhouettes": {
+    "south": {
+      "changed_pixels": 6400,
+      "missing_in_rectangle": 0,
+      "unexpected_outside_rectangle": 0,
+      "bbox_xyxy_inclusive": [
+        280,
+        200,
+        359,
+        279
+      ]
+    },
+    "east": {
+      "changed_pixels": 6400,
+      "missing_in_rectangle": 0,
+      "unexpected_outside_rectangle": 0,
+      "bbox_xyxy_inclusive": [
+        280,
+        200,
+        359,
+        279
+      ]
+    },
+    "down": {
+      "changed_pixels": 6400,
+      "missing_in_rectangle": 0,
+      "unexpected_outside_rectangle": 0,
+      "bbox_xyxy_inclusive": [
+        280,
+        200,
+        359,
+        279
+      ]
+    },
+    "up": {
+      "changed_pixels": 6400,
+      "missing_in_rectangle": 0,
+      "unexpected_outside_rectangle": 0,
+      "bbox_xyxy_inclusive": [
+        280,
+        200,
+        359,
+        279
+      ]
+    }
+  },
+  "repeats": {
+    "empty_view/empty_end": {
+      "changed_pixels": 0,
+      "max_channel_change": 0,
+      "bytes_identical": true
+    },
+    "a/a_repeat": {
+      "changed_pixels": 0,
+      "max_channel_change": 0,
+      "bytes_identical": true
+    },
+    "b/b_repeat": {
+      "changed_pixels": 0,
+      "max_channel_change": 0,
+      "bytes_identical": true
+    }
+  },
+  "provenance": "Operator supplied as original Minecraft F2 PNGs; ZIP and decoded bytes verified. No separate settings record or signed provenance supplied."
+}
