@@ -12,7 +12,7 @@ The difficult part is the number of possibilities. Even a small structure can ha
 
 Since multiple block configurations can produce the same image, the solver also keeps track of which block states are uniquely determined and which remain ambiguous.
 
-The current experiments use known cameras, a fixed reconstruction volume, and a limited palette of legal block states. The main implementation is written in C++20.
+The current experiments use known cameras, a fixed reconstruction volume, and a limited palette of legal block states. The main implementation is written in C++23.
 
 ## First results
 
