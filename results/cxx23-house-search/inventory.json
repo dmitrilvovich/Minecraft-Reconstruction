@@ -1,0 +1,15 @@
+{
+  "prepared-factors.tar.xz": {
+    "sha256": "ebad6ea9d0b58d5ddc13d3ee13857b16616d657503cca3cfa29119b18456e181",
+    "bytes": 693256,
+    "members": 20
+  },
+  "native-searches.tar.xz": {
+    "sha256": "2a47ce9d29b5cf1a8d1f4d82c7ae05f80d4d6bb0594a7f7e3f3033d6573bd1a6",
+    "bytes": 128752,
+    "members": 168
+  },
+  "proof-replay.json": {
+    "sha256": "179324452aea9f7645d59f8b835d12e5094164dd85c5da5504a8f19b01c427dd"
+  }
+}
