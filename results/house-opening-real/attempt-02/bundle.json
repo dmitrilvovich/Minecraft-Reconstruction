@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "ed981a08c03ca4c3b70db18ff2b3383cf0f5c1430fe103748f7a8a1db5a4505a",
+  "bytes": 1525764,
+  "members": 93,
+  "blind_manifest_sha256": "eafc53eef30a2b9213d7a18d97fe1cb3a9ddef0a17c42d5ae2c21e8d8796d61d",
+  "audit_sha256": "14cc993b06e4d7d7436328ac7171cf7644c2ea69d52617aa926f86cf9c84ec92",
+  "proofs_sha256": "22fb3e6b3028279de1ddd75090605989d7c159a5134ae7843d7cd31d478afe9b",
+  "originals": "The 15 operator PNGs are in the original ZIP and are restored without re-encoding. All 78 other sealed files are included."
+}

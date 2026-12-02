@@ -1,0 +1,13 @@
+run,subset,scored,foreground,background,south,east,up,down,spruce_roof_up,silhouette_errors,regions_above_limit
+three/footprint/a,retained,297884,1891,295993,1215,676,0,0,0,0,29
+three/footprint/b,retained,297884,1891,295993,1215,676,0,0,0,0,29
+three/nearest/a,retained,297884,1891,295993,1215,676,0,0,0,0,33
+three/nearest/b,retained,297884,1891,295993,1215,676,0,0,0,0,33
+four/footprint/a,retained,297884,1891,295993,1215,676,0,0,0,0,29
+four/footprint/a,added,9316,8698,618,4692,3307,699,0,569,0,82
+four/footprint/b,retained,297884,1891,295993,1215,676,0,0,0,0,29
+four/footprint/b,added,9316,8698,618,5182,2926,590,0,569,0,75
+four/nearest/a,retained,297884,1891,295993,1215,676,0,0,0,0,33
+four/nearest/a,added,9316,8698,618,4692,3307,699,0,569,0,86
+four/nearest/b,retained,297884,1891,295993,1215,676,0,0,0,0,33
+four/nearest/b,added,9316,8698,618,5182,2926,590,0,569,0,80
