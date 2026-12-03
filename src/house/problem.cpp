@@ -1,14 +1,9 @@
 #include "mcr/house/search.hpp"
+#include "frozen_kernels.hpp"
 
 #include <algorithm>
 #include <climits>
 #include <stdexcept>
-
-// Directly link the frozen kernel; these signatures match apps/house_scale/kernel.cpp.
-extern "C" std::int64_t hs_exact(int, int, const int*, const int*, const int*, const std::int64_t*,
-                                  const std::int64_t*, std::int64_t, const int*, int*);
-extern "C" void hs_bounds(int, int, const int*, const int*, const int*, const std::int64_t*,
-                          const std::int64_t*, std::int64_t, const int*, std::int64_t*, std::int64_t*, std::int64_t*);
 
 namespace mcr::house {
 Problem::Problem(int n, Score constant, std::span<const Group> groups) : n_(n), constant_(constant) {

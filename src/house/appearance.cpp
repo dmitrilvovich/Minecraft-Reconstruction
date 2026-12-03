@@ -1,10 +1,10 @@
 #include "mcr/house/render.hpp"
 #include "render_math.hpp"
+#include "frozen_kernels.hpp"
 #include <algorithm>
 #include <cmath>
 #include <stdexcept>
 
-extern "C" int mf_sample(int,int,const int*,const int*,const double*,const double*,const double*,const unsigned char*,double*);
 namespace mcr::house {
 namespace {
 Matrix3 multiply(const Matrix3& a,const Matrix3& b){

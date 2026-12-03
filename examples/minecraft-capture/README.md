@@ -1,11 +1,11 @@
 # Controlled capture kit — Java Edition 1.21.1
 
 `first-real/original.png` is the first user-provided Minecraft F2 screenshot.
-Its [partial-observation reconstruction](../../docs/minecraft-capture-interpretation.md)
+Its [partial-observation reconstruction](https://github.com/dmitrilvovich/Minecraft-Reconstruction/blob/5af4b39ddb6d02d8ecbda861c2f4e7f3e4e716cb/docs/minecraft-capture-interpretation.md)
 is exploratory and uses a separate historical camera. The corrected kit applies
 to future captures. Independent real-game compatibility remains unvalidated.
 
-See the [complete setup and diagnostic guide](../../docs/minecraft-capture-compatibility.md).
+See the [complete setup and diagnostic guide](https://github.com/dmitrilvovich/Minecraft-Reconstruction/blob/5af4b39ddb6d02d8ecbda861c2f4e7f3e4e716cb/docs/minecraft-capture-compatibility.md).
 
 - `first-real/`: original mixed-material PNG, command-derived camera, capture
   context and same-image exploratory appearance calibration.
@@ -40,8 +40,8 @@ preserves all original crop samples and does not feed truth to the solver.
 
 Ideal **synthetic** fixture:
 
-![Synthetic ideal crop, expected truth and categories](../../results/minecraft-capture/ideal-diagnostic/comparison.png)
+![Synthetic ideal crop, expected truth and categories](https://raw.githubusercontent.com/dmitrilvovich/Minecraft-Reconstruction/5af4b39ddb6d02d8ecbda861c2f4e7f3e4e716cb/results/minecraft-capture/ideal-diagnostic/comparison.png)
 
 Shifted **synthetic** fixture:
 
-![Synthetic shifted crop, expected truth and discrepancies](../../results/minecraft-capture/shifted-diagnostic/comparison.png)
+![Synthetic shifted crop, expected truth and discrepancies](https://raw.githubusercontent.com/dmitrilvovich/Minecraft-Reconstruction/5af4b39ddb6d02d8ecbda861c2f4e7f3e4e716cb/results/minecraft-capture/shifted-diagnostic/comparison.png)

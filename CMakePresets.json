@@ -1,13 +1,121 @@
 {
   "version": 2,
   "configurePresets": [
-    {"name": "release", "generator": "Ninja", "binaryDir": "${sourceDir}/build/release", "cacheVariables": {"CMAKE_BUILD_TYPE": "Release", "BUILD_TESTING": "ON"}},
-    {"name": "sanitize", "inherits": "release", "binaryDir": "${sourceDir}/build/sanitize", "cacheVariables": {"CMAKE_BUILD_TYPE": "Debug", "MCR_ENABLE_SANITIZERS": "ON"}},
-    {"name": "a2-sanitize", "inherits": "sanitize", "binaryDir": "${sourceDir}/build/a2-sanitize", "cacheVariables": {"CMAKE_CXX_FLAGS_DEBUG": "-O1 -g"}},
-    {"name": "png-demo", "inherits": "release", "binaryDir": "${sourceDir}/build/png-demo", "cacheVariables": {"MCR_ENABLE_PYTHON_ORACLE": "OFF", "MCR_BUILD_RECONSTRUCT": "ON"}}
+    {
+      "name": "production",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/production",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "BUILD_TESTING": "OFF"
+      }
+    },
+    {
+      "name": "native-dev",
+      "inherits": "release",
+      "binaryDir": "${sourceDir}/build/native-dev",
+      "cacheVariables": {
+        "MCR_BUILD_RECONSTRUCT": "OFF",
+        "MCR_ENABLE_PYTHON_ORACLE": "OFF"
+      }
+    },
+    {
+      "name": "release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "BUILD_TESTING": "ON"
+      }
+    },
+    {
+      "name": "sanitize",
+      "inherits": "release",
+      "binaryDir": "${sourceDir}/build/sanitize",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "MCR_ENABLE_SANITIZERS": "ON"
+      }
+    },
+    {
+      "name": "a2-sanitize",
+      "inherits": "sanitize",
+      "binaryDir": "${sourceDir}/build/a2-sanitize",
+      "cacheVariables": {
+        "CMAKE_CXX_FLAGS_DEBUG": "-O1 -g"
+      }
+    },
+    {
+      "name": "png-demo",
+      "inherits": "release",
+      "binaryDir": "${sourceDir}/build/png-demo",
+      "cacheVariables": {
+        "MCR_ENABLE_PYTHON_ORACLE": "OFF",
+        "MCR_BUILD_RECONSTRUCT": "ON"
+      }
+    }
   ],
-  "buildPresets": [{"name": "release", "configurePreset": "release"}, {"name": "sanitize", "configurePreset": "sanitize"}, {"name": "a2-sanitize", "configurePreset": "a2-sanitize"},
-    {"name": "png-demo", "configurePreset": "png-demo", "targets": ["house_search_tests", "house_factor_tests", "house_render_tests", "mcr_house_search", "mcr_reconstruct", "mcr_reconstruct_observations", "geometry_tests", "render_tests", "a1_render_tests", "a1_geometry_tests", "a2_geometry_tests", "a2_inference_tests", "constraint_tests", "a1_constraint_tests", "a1_propagation_tests", "a1_feasibility_tests", "a1_support_query_tests", "a1_projection_tests", "inference_tests", "adversarial_tests"]}],
-  "testPresets": [{"name": "release", "configurePreset": "release", "output": {"outputOnFailure": true}}, {"name": "sanitize", "configurePreset": "sanitize", "output": {"outputOnFailure": true}}, {"name": "a2-sanitize", "configurePreset": "a2-sanitize", "output": {"outputOnFailure": true}},
-    {"name": "png-demo", "configurePreset": "png-demo", "filter": {"exclude": {"name": "^a1_benchmark_smoke$"}}, "output": {"outputOnFailure": true}}]
+  "buildPresets": [
+    {
+      "name": "production",
+      "configurePreset": "production"
+    },
+    {
+      "name": "native-dev",
+      "configurePreset": "native-dev"
+    },
+    {
+      "name": "release",
+      "configurePreset": "release"
+    },
+    {
+      "name": "sanitize",
+      "configurePreset": "sanitize"
+    },
+    {
+      "name": "a2-sanitize",
+      "configurePreset": "a2-sanitize"
+    },
+    {
+      "name": "png-demo",
+      "configurePreset": "png-demo"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "native-dev",
+      "configurePreset": "native-dev",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "release",
+      "configurePreset": "release",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "sanitize",
+      "configurePreset": "sanitize",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "a2-sanitize",
+      "configurePreset": "a2-sanitize",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "png-demo",
+      "configurePreset": "png-demo",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
 }

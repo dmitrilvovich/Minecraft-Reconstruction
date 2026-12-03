@@ -57,5 +57,5 @@ projection, direct support queries and actual witnesses. The test-only
 exhaustive family restricted by the current assumptions. Existing focused
 feasibility/projection audits additionally enforce the local rule and correct
 query/projection context transitions. Enumeration data never enters the library.
-See [the correctness gate](../../docs/milestone-2c-correctness.md) for exact counts,
+See [the correctness gate](https://github.com/dmitrilvovich/Minecraft-Reconstruction/blob/5af4b39ddb6d02d8ecbda861c2f4e7f3e4e716cb/docs/milestone-2c-correctness.md) for exact counts,
 coverage limits, source hashes, commands and sanitizer recovery evidence.

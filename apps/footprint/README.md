@@ -47,7 +47,8 @@ python3 apps/footprint/evaluate.py --assets "$ASSETS" --sealed "$RUN/sealed" \
 ```sh
 python3 apps/footprint/check.py "$ASSETS"
 python3 apps/four_cell/check.py "$ASSETS"
-python3 apps/distance_probe/check.py "$ASSETS"
 ```
+
+The [original distance-transfer study](https://github.com/dmitrilvovich/Minecraft-Reconstruction/tree/5af4b39ddb6d02d8ecbda861c2f4e7f3e4e716cb/apps/distance_probe) includes its standalone check and evidence; run it from the [archive checkout](../../docs/history.md).
 
 [Source and protocol freeze](freeze.json) · [Synthetic results](synthetic-checks.json). The rehearsal uses independently painted PNGs and deliberately adds a known RGB difference to far stone bricks; it must report PARTIAL there. Those files are not real validation data. No historical captures, game assets or compiled binaries are required in version control.

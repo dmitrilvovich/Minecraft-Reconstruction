@@ -1,0 +1,281 @@
+{
+  "kind": "retrospective repository cleanup verification; no new reconstruction experiment",
+  "archive_and_baseline_commit": "5af4b39ddb6d02d8ecbda861c2f4e7f3e4e716cb",
+  "tree_inventory": {
+    "measure": "sum of the byte lengths of tracked files at their Git paths, excluding .git, builds and untracked inputs",
+    "before": {
+      "tracked_files": 1182,
+      "tracked_working_tree_bytes": 89334838,
+      "allocated_file_bytes_on_this_filesystem": 92278784
+    },
+    "after": {
+      "tracked_files": 564,
+      "tracked_working_tree_bytes": 29870695,
+      "allocated_file_bytes_on_this_filesystem": 31248384
+    },
+    "files_by_top_level_before_after": {
+      "(root files)": [
+        5,
+        5
+      ],
+      ".github": [
+        1,
+        1
+      ],
+      "apps": [
+        315,
+        192
+      ],
+      "cmake": [
+        0,
+        2
+      ],
+      "docs": [
+        28,
+        3
+      ],
+      "examples": [
+        41,
+        41
+      ],
+      "experiments": [
+        46,
+        6
+      ],
+      "images": [
+        8,
+        6
+      ],
+      "include": [
+        35,
+        35
+      ],
+      "reference": [
+        13,
+        13
+      ],
+      "results": [
+        565,
+        115
+      ],
+      "src": [
+        43,
+        50
+      ],
+      "tests": [
+        69,
+        69
+      ],
+      "third_party": [
+        7,
+        7
+      ],
+      "tools": [
+        6,
+        19
+      ]
+    }
+  },
+  "integrity": {
+    "root_readme_sha256": "5f5c21abb205fc8830f03c0f792eaed8678d16e78cb0cbfc974ec1086306ccde",
+    "root_readme_bytes": 4088,
+    "root_readme_local_images": 6,
+    "root_readme_local_directory_links": 2,
+    "local_markdown_destinations_checked": 356,
+    "explicit_archive_destinations_checked": 27,
+    "configure_rejects_modified_search_kernel_and_sampler": true,
+    "unchanged_live_hash_locked_paths": 95,
+    "unchanged_archived_only_hash_locked_paths": 7,
+    "live_manifests": [
+      "apps/doorway/freeze.json",
+      "apps/faces/freeze.json",
+      "apps/footprint/freeze.json",
+      "apps/up_opening/freeze.json",
+      "apps/house_opening/freeze.json",
+      "apps/house_scale/capture/manifest.json"
+    ],
+    "archived_manifest": "apps/neutral_color/freeze.json",
+    "frozen_phase_a_oracle_files": 11,
+    "pinned_vendored_files": 5,
+    "unchanged_full_original_subtrees": [
+      "results/house-opening-real",
+      "results/house-real",
+      "results/up-opening-real",
+      "results/cxx23-house-native",
+      "results/cxx23-house-search",
+      "results/cxx23-house-factors",
+      "results/cxx23-house-render",
+      "apps/faces",
+      "apps/doorway",
+      "apps/up_opening",
+      "apps/house_opening",
+      "apps/house_scale",
+      "apps/house_export",
+      "reference/python",
+      "experiments/small_house_preflight"
+    ]
+  },
+  "build_and_tests": {
+    "production": "Fresh GCC 14.2.0 / CMake 4.1.3 + Ninja; isolated Linux build namespace without python, python3, java or javac. Isolated runtime mounts only executable, its shared libraries, fresh input, and output.",
+    "production_executables": [
+      "mcr_house_native"
+    ],
+    "production_compilation_units": 19,
+    "production_tool_or_test_units": 0,
+    "release": {
+      "tests": 43,
+      "passed": true,
+      "elapsed_seconds": 148.87
+    },
+    "asan_ubsan": {
+      "tests": 43,
+      "passed": true,
+      "local_asan_detect_leaks": false,
+      "execution": "42 unique tests passed in the first invocation. After a session interruption, CTest reran the remaining A2 acceptance test and its original oracle fixture.",
+      "resumed_ctest_seconds": 497.86
+    },
+    "all_ctest_definitions_unchanged_except_indentation": true,
+    "all_test_names_and_fixture_properties_match": true,
+    "test_code_and_fixture_bytes_unchanged": true,
+    "local_replay_commands_built": [
+      "mcr_house_render",
+      "mcr_house_search"
+    ],
+    "standalone_developer_replay": "The opt-in, no-tests, no-interpreter-discovery build reproduced the four/footprint/a unrestricted certified result and ordered trace from the archived factors.",
+    "portability": "The push workflow runs the Windows native tests and the Emscripten Node core including the pinned-asset test with -sFILESYSTEM=0; see Actions for this commit."
+  },
+  "genuine_campaign": {
+    "protocol": "unchanged house opening Attempt 02",
+    "source_freeze": "fb5d7d4823fadd3ca165307222a66fcc0c9f35e2a7069678c72a0c8a4fb2f288",
+    "historical_scientific_seal": "eafc53eef30a2b9213d7a18d97fe1cb3a9ddef0a17c42d5ae2c21e8d8796d61d",
+    "fresh_prediction_seal": "80003b7f48aab9366576c5b28d87864e3e9927e54e74ebb9ec47437c85652c70",
+    "fresh_export_seal": "bd6548830466b25b70319b34df6a33ebbc190d9f9c4d89fa1667e251dfef0765",
+    "fresh_independent_proofs_sha256": "9b82f72f8644d71e743e36100719442380fabe944ba237fc97943b7e204e9f27",
+    "fresh_independent_audit_sha256": "cf3d6af08af26fd7002eba0bc943ceb948833a5714f792ba32665feaa2d1555e",
+    "fresh_java_report_sha256": "3969b8149e20d1822608063e49f7935c406f591ab411210dda51a4540c317ff1",
+    "elapsed_seconds": 11.1406126,
+    "one_run_not_a_performance_benchmark": true,
+    "independently_verified_nodes": 8180,
+    "objectives": {
+      "four/footprint/a": {
+        "objective_sha256": "a469294af6f5ee48d415d8dc27c3fb62e05f1b1a40c2244ad3af3760f4fb99a7",
+        "unrestricted_cost": 211345,
+        "verdict": "PARTIAL"
+      },
+      "four/footprint/b": {
+        "objective_sha256": "0213b002a548ec0febca1717996f8b272437203b6e0ea2020b25629d5490d296",
+        "unrestricted_cost": 205119,
+        "verdict": "PARTIAL"
+      },
+      "four/nearest/a": {
+        "objective_sha256": "cb0bdf6e6230832a10cc1da57c41ad88639f4495bd3bea4199a1fb935cfd51ff",
+        "unrestricted_cost": 1096746,
+        "verdict": "PARTIAL"
+      },
+      "four/nearest/b": {
+        "objective_sha256": "981018810f11eefd4766074237ab2c8b0c19c0de2f832aeafc0b9fa065f60de7",
+        "unrestricted_cost": 1062147,
+        "verdict": "PARTIAL"
+      },
+      "three/footprint/a": {
+        "objective_sha256": "5fea28a262ebc6fb149d1dc2d240f45d70e161698bd7359fdbc41fc3fdf64914",
+        "unrestricted_cost": 23250,
+        "verdict": "PARTIAL"
+      },
+      "three/footprint/b": {
+        "objective_sha256": "5fea28a262ebc6fb149d1dc2d240f45d70e161698bd7359fdbc41fc3fdf64914",
+        "unrestricted_cost": 23250,
+        "verdict": "PARTIAL"
+      },
+      "three/nearest/a": {
+        "objective_sha256": "bf34a0cb94cee19d6838e13355dcc7479a50c53994189ce8f402fae4a9b47caa",
+        "unrestricted_cost": 153323,
+        "verdict": "PARTIAL"
+      },
+      "three/nearest/b": {
+        "objective_sha256": "bf34a0cb94cee19d6838e13355dcc7479a50c53994189ce8f402fae4a9b47caa",
+        "unrestricted_cost": 153323,
+        "verdict": "PARTIAL"
+      }
+    },
+    "direct_stage4_comparison": {
+      "baseline_prediction_seal": "06deef1b3093c004db373e96ab7f75f04f0038f6a0e2dc711b005301cf4a52c3",
+      "baseline_exports_seal": "c7d7dadd231c86146ba9fe211756b8ca1219094dc23334e75c3bbf55c61c8b39",
+      "exact_search_results_excluding_clocks": 80,
+      "byte_identical_ordered_traces": 80,
+      "byte_identical_decoded_diagnostic_images": 46,
+      "original_pngs": 15,
+      "byte_identical_gzipped_and_decoded_structure_templates": 4,
+      "data_pack_sha256": "c0e83856b354934f4bf99702f7f384ce64db01d2ec79d2f0b38562067e3596b1",
+      "excluded_search_fields": [
+        "certified_seconds",
+        "first_best_seconds",
+        "search_seconds",
+        "seed_seconds"
+      ]
+    },
+    "independent_java_decoder_and_witness_reprojection": {
+      "open_supported": {
+        "java_decoded_positions": 80,
+        "nonair": 52,
+        "explicit_air": 28,
+        "omitted": 70,
+        "all_ambiguous_positions_left_untouched": true
+      },
+      "open_witness": {
+        "java_decoded_positions": 150,
+        "nonair": 57,
+        "explicit_air": 93,
+        "omitted": 0,
+        "reprojected_cost": 211345,
+        "masked_pixels": 307200,
+        "identical_witness_rgb_normals_owners_variants": true,
+        "joint_box_membership": true
+      },
+      "filled_supported": {
+        "java_decoded_positions": 74,
+        "nonair": 53,
+        "explicit_air": 21,
+        "omitted": 76,
+        "all_ambiguous_positions_left_untouched": true
+      },
+      "filled_witness": {
+        "java_decoded_positions": 150,
+        "nonair": 54,
+        "explicit_air": 96,
+        "omitted": 0,
+        "reprojected_cost": 205119,
+        "masked_pixels": 307200,
+        "identical_witness_rgb_normals_owners_variants": true,
+        "joint_box_membership": true
+      }
+    },
+    "original_as_received_rejected": "b_png.png",
+    "setup_rejections": {
+      "departure": "declared setup departure: FOV changed",
+      "duplicate": "duplicate ZIP member",
+      "unsafe": "unexpected capture role or unsafe name: ../a.png",
+      "not-png": "invalid PNG signature/size",
+      "repeat": "repeat/background mismatch: a.png",
+      "background": "repeat/background mismatch: empty_house.png",
+      "silhouette": "calibration silhouette mismatch",
+      "bad-gain": "unsupported calibration appearance"
+    },
+    "paired_target_and_optional_control_invariance": true
+  },
+  "historical_workflows": {
+    "current_four_cell": "existing synthetic checker passed from its retained paths",
+    "archive_a0_benchmark_records_verified": 29032,
+    "archive_a1_benchmark_records_verified": 196132,
+    "archive_single_face": "original build and check passed",
+    "archive_distance_transfer": "original checker passed; 46,080 pixel rows",
+    "archive_eight_cell_dataset": {
+      "check": "original unpack command restored all raw job files and verified the CSV and gzip hashes; the study itself was not rerun",
+      "raw_tables": 148,
+      "table_records": 13116039,
+      "parts": 15,
+      "bytes": 29777920,
+      "sha256": "f388eb8902c24eecc46f87de0004daac697b5ce4b89becda93bbe3b315b0cc9a"
+    }
+  }
+}

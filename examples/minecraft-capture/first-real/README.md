@@ -10,8 +10,8 @@ model eye `(0.5,1,14.5)`. **Never replace it with the corrected future kit camer
 tokens, crop and world reflection. `calibration.json` is a versioned, same-image
 exploratory RGB allowlist. The pipeline never reads `kit/truth.json`.
 
-See [the command and limitations](../../../docs/minecraft-capture-interpretation.md)
-and [executed outputs](../../../results/minecraft-capture-interpretation/real/).
+See [the command and limitations](https://github.com/dmitrilvovich/Minecraft-Reconstruction/blob/5af4b39ddb6d02d8ecbda861c2f4e7f3e4e716cb/docs/minecraft-capture-interpretation.md)
+and [executed outputs](https://github.com/dmitrilvovich/Minecraft-Reconstruction/tree/5af4b39ddb6d02d8ecbda861c2f4e7f3e4e716cb/results/minecraft-capture-interpretation/real).
 No RGB values were repaired. The partial-observation result is conditional and
 ambiguous, and requires a second independently held-out real capture before
 reliable compatibility can be claimed.

@@ -4,28 +4,42 @@ on:
   pull_request:
   workflow_dispatch:
 jobs:
-  focused:
+  linux:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Build the production default (no test or interpreter discovery)
+        run: |
+          cmake --preset production
+          cmake --build --preset production --parallel 2
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install build tools
-        run: python -m pip install cmake ninja
-      - name: Configure focused development checks
-        run: cmake -S . -B build/focused -G Ninja -DCMAKE_BUILD_TYPE=Release -DMCR_ENABLE_PYTHON_ORACLE=OFF
-      - name: Build focused targets
-        run: cmake --build build/focused --parallel 2 --target mcr_house_native house_pipeline_tests house_seal_tests mcr_house_render house_render_tests mcr_house_search house_search_tests house_factor_tests a2_geometry_tests a2_inference_tests geometry_tests a1_geometry_tests constraint_tests a1_constraint_tests inference_tests adversarial_tests
-      - name: Run focused A2 checks and A0/A1 regressions
-        run: ctest --test-dir build/focused --output-on-failure -R '^(house_pipeline_tests|house_seal_tests|house_render_tests|house_factor_cli|house_factor_tests|house_search_tests|a2_geometry_tests|a2_inference_tests|geometry_tests|a1_geometry_tests|constraint_tests|a1_constraint_tests|inference_tests|adversarial_tests)$'
+      - name: Install independent development oracles
+        run: python -m pip install numpy
+      - name: Prepare pinned assets for the portable renderer check
+        run: python tests/house_render/portable_inputs.py --mirror --out build/renderer-fixture/assets.inc
+      - name: Build and run all development and acceptance tests
+        run: |
+          cmake --preset release -DMCR_HOUSE_TEST_EMBED="$PWD/build/renderer-fixture"
+          cmake --build --preset release --parallel 2
+          ctest --preset release --parallel 2
+      - name: Record release acceptance evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-acceptance
+          path: |
+            build/release/*_acceptance.json
+            build/release/oracle*/*metadata.json
+            build/release/Testing/Temporary/LastTest.log
   native-windows:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
       - name: Prepare the pinned raw assets for the memory-only renderer test
         run: python tests/house_render/portable_inputs.py --mirror --out build/renderer-fixture/assets.inc
-      - run: cmake -S . -B build/house -DMCR_HOUSE_TEST_EMBED="${{ github.workspace }}/build/renderer-fixture" -DMCR_BUILD_RECONSTRUCT=OFF -DMCR_ENABLE_PYTHON_ORACLE=OFF
+      - run: cmake -S . -B build/house -DBUILD_TESTING=ON -DMCR_HOUSE_TEST_EMBED="${{ github.workspace }}/build/renderer-fixture" -DMCR_BUILD_RECONSTRUCT=OFF -DMCR_ENABLE_PYTHON_ORACLE=OFF
       - run: cmake --build build/house --config Release --target mcr_house_native house_pipeline_tests house_seal_tests mcr_house_render house_render_tests house_render_portable mcr_house_search house_search_tests house_factor_tests
       - run: ctest --test-dir build/house -C Release --output-on-failure -R '^(house_pipeline_tests|house_seal_tests|house_render_portable|house_render_tests|house_search_tests|house_factor_tests|house_factor_cli)$'
   portable-house:
@@ -38,13 +52,10 @@ jobs:
         run: python3 tests/house_render/portable_inputs.py --mirror --out build/renderer-fixture/assets.inc
       - name: Run the C++ core tests under WebAssembly
         run: MCR_HOUSE_TEST_EMBED="$PWD/build/renderer-fixture" sh tests/house_search/wasm-smoke.sh
-  full:
-    # Deliberate milestone gate; ordinary development pushes use focused checks.
+  sanitizers:
+    # Full release already runs on every push; opt into the full sanitizer gate.
     if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
-    strategy:
-      matrix:
-        preset: [release, a2-sanitize]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -53,28 +64,28 @@ jobs:
       - name: Install test tools
         run: python -m pip install numpy cmake ninja
       - name: Configure
-        run: cmake --preset ${{ matrix.preset }}
+        run: cmake --preset a2-sanitize
       - name: Build
-        run: cmake --build --preset ${{ matrix.preset }} --parallel 2
+        run: cmake --build --preset a2-sanitize --parallel 2
       - name: Test complete A0, A1 and A2 correctness gates
         env:
           UBSAN_OPTIONS: halt_on_error=1:print_stacktrace=1
-        run: ctest --preset ${{ matrix.preset }} --parallel 2
+        run: ctest --preset a2-sanitize --parallel 2
       - name: Record acceptance evidence
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: a0-a1-a2-${{ matrix.preset }}
+          name: a0-a1-a2-a2-sanitize
           path: |
-            build/${{ matrix.preset }}/a0_acceptance.json
-            build/${{ matrix.preset }}/a1_acceptance.json
-            build/${{ matrix.preset }}/a2_acceptance.json
-            build/${{ matrix.preset }}/oracle_a2/metadata.json
-            build/${{ matrix.preset }}/oracle/metadata.json
-            build/${{ matrix.preset }}/oracle_a1/metadata.json
-            build/${{ matrix.preset }}/oracle_a1/acceptance_metadata.json
-            build/${{ matrix.preset }}/oracle_a1/propagation_metadata.json
-            build/${{ matrix.preset }}/oracle_a1/feasibility_metadata.json
-            build/${{ matrix.preset }}/oracle_a1/support_query_metadata.json
-            build/${{ matrix.preset }}/oracle_a1/projection_metadata.json
-            build/${{ matrix.preset }}/Testing/Temporary/LastTest.log
+            build/a2-sanitize/a0_acceptance.json
+            build/a2-sanitize/a1_acceptance.json
+            build/a2-sanitize/a2_acceptance.json
+            build/a2-sanitize/oracle_a2/metadata.json
+            build/a2-sanitize/oracle/metadata.json
+            build/a2-sanitize/oracle_a1/metadata.json
+            build/a2-sanitize/oracle_a1/acceptance_metadata.json
+            build/a2-sanitize/oracle_a1/propagation_metadata.json
+            build/a2-sanitize/oracle_a1/feasibility_metadata.json
+            build/a2-sanitize/oracle_a1/support_query_metadata.json
+            build/a2-sanitize/oracle_a1/projection_metadata.json
+            build/a2-sanitize/Testing/Temporary/LastTest.log

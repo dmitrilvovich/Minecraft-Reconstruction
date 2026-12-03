@@ -32,5 +32,5 @@ always one jointly valid assignment.
 ![Exact synthetic occlusion input](occluded-oak/image.png)
 
 These are intentionally small 32×32 inputs; view at an integer zoom with nearest
-neighbor scaling to inspect pixels. The [pipeline documentation](../../docs/png-reconstruction-demo.md)
+neighbor scaling to inspect pixels. The [pipeline documentation](https://github.com/dmitrilvovich/Minecraft-Reconstruction/blob/5af4b39ddb6d02d8ecbda861c2f4e7f3e4e716cb/docs/png-reconstruction-demo.md)
 specifies RGB labels, camera conventions, build/test commands and limitations.

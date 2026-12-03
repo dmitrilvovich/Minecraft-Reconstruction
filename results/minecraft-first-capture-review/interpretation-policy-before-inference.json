@@ -1,8 +1,0 @@
-{
-  "policy": "exact finite allowlist, one pixel union of all legal slab geometry edges, one pixel image class/unknown transition plus crop border",
-  "camera_sha256": "0fb767ce2816eb0de9092f69119d3578a838869a90c7c075d6628db90aab89c9",
-  "calibration_sha256": "c05f611213b2e41d2d79ead447c950ab926293a77d11670511d92d48c2f8c7a4",
-  "adapter_sha256": "378be184d57d3f7e7ec8f229d55c6101841058a015fdf7061c318b25f5b2aa0e",
-  "solver_has_not_yet_run_on_real_capture": true,
-  "threshold_tuning_against_SAT_forbidden": true
-}
