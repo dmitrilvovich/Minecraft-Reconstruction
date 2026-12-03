@@ -1,0 +1,30 @@
+{
+  "cells": 150,
+  "pixel_shapes": 29491200,
+  "samples": 63929,
+  "finite_depth_values": 274480,
+  "unequal_finite_depths": 0,
+  "maximum_absolute_depth_difference": 0.0,
+  "maximum_ulp": 0.0,
+  "face_counts": [
+    68218,
+    0,
+    43234,
+    0,
+    25788,
+    0
+  ],
+  "exclusions": {
+    "three": {
+      "0": 56220,
+      "4": 9316
+    },
+    "four": {
+      "0": 65536
+    }
+  },
+  "ordered_multiowner_rays": {
+    "three": 1262,
+    "four": 10224
+  }
+}

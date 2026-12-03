@@ -1,0 +1,22 @@
+{
+  "south/footprint": {
+    "cells": 10,
+    "samples": 67794,
+    "rgb8_channels_matched": 3254112
+  },
+  "south/nearest": {
+    "cells": 10,
+    "samples": 67794,
+    "rgb8_channels_matched": 3254112
+  },
+  "oblique/footprint": {
+    "cells": 3,
+    "samples": 6418,
+    "rgb8_channels_matched": 308064
+  },
+  "oblique/nearest": {
+    "cells": 3,
+    "samples": 6418,
+    "rgb8_channels_matched": 308064
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "stage2_commit": "b02de55a190f6fac80f35553a79e8b822e7b5069",
+  "historical_reference_commit": "62fa0fdcafa9a6fafcc2dada16527ff1b193e2db",
+  "unchanged_readme_blob": "dbd6b0124c9adb171949b83cf27160f96b97789b",
+  "unchanged_checker_driver_blob": "879bf3fb9966698363e1bbf8e289bdb2c6dcbc66",
+  "unchanged_sampler_blob": "1a07e471ab3271e3c562610c2a3062da010c72b3",
+  "unchanged_solver_blob": "0d25bc668cb90c48d87e2659e5b9ed5f86cc3903",
+  "unchanged_factor_builder_blob": "9ac21a705efbeb52dadfcc49b323765574072624",
+  "verified_raw_assets": 32,
+  "calibration_diagnostics_equal": true,
+  "layer_sets": 4,
+  "rgb8_channels_per_pass": 12274368,
+  "complete_layer_bytes_identical_frozen_and_native_calibration": true,
+  "objectives": 8,
+  "complete_searches": 80,
+  "verified_trace_nodes": 8180,
+  "verified_unfinished_frontiers": {
+    "XX_n0": 1,
+    "AA_n1": 10,
+    "AA_s0": 1
+  },
+  "non_clock_proof_report_equals_stage1_and_2": true,
+  "linux": {
+    "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+    "machine": "x86_64",
+    "cmake": "4.1.3",
+    "release_ctest": {
+      "passed": 41,
+      "failed": 0
+    },
+    "asan_ubsan_renderer_ctest": {
+      "passed": 2,
+      "failed": 0,
+      "ASAN_OPTIONS": "detect_leaks=0:halt_on_error=1",
+      "UBSAN_OPTIONS": "halt_on_error=1",
+      "leak_check_claimed": false
+    },
+    "cli_sha256": "2d372c8a2ac9b73719b14959ec84d803b6a13e0a01e2e10a4caaffef187889a3",
+    "no_python_build": "BUILD_TESTING=OFF, MCR_BUILD_RECONSTRUCT=OFF, CMAKE_DISABLE_FIND_PACKAGE_Python3=TRUE; no Python package discovery",
+    "no_python_binary_sha256": "2d372c8a2ac9b73719b14959ec84d803b6a13e0a01e2e10a4caaffef187889a3",
+    "empty_path_open_footprint_complete_trace_equal": true
+  },
+  "separate_commands_80": {
+    "external_seconds": {
+      "sum_seconds": 43.69291090999923,
+      "median_seconds": 0.5002876789999391,
+      "min_seconds": 0.1446453000000929,
+      "max_seconds": 2.9878865929999847
+    },
+    "appearance": {
+      "sum_seconds": 24.559407017,
+      "median_seconds": 0.22247347650000002,
+      "min_seconds": 0.02995552,
+      "max_seconds": 0.846920172
+    },
+    "assets_and_config": {
+      "sum_seconds": 0.079703888,
+      "median_seconds": 0.00092489,
+      "min_seconds": 0.000845733,
+      "max_seconds": 0.001822989
+    },
+    "calibration": {
+      "sum_seconds": 7.013927665,
+      "median_seconds": 0.08376441300000001,
+      "min_seconds": 0.080004911,
+      "max_seconds": 0.155476417
+    },
+    "factors": {
+      "sum_seconds": 1.009111991,
+      "median_seconds": 0.014372887,
+      "min_seconds": 0.007582371,
+      "max_seconds": 0.029308625
+    },
+    "frame_decode": {
+      "sum_seconds": 1.46753707,
+      "median_seconds": 0.0172435765,
+      "min_seconds": 0.015245139,
+      "max_seconds": 0.025819804
+    },
+    "geometry": {
+      "sum_seconds": 0.361858359,
+      "median_seconds": 0.0041160605,
+      "min_seconds": 0.003907506,
+      "max_seconds": 0.017288415
+    },
+    "problem_search_and_write": {
+      "sum_seconds": 8.855088449,
+      "median_seconds": 0.012248235500000001,
+      "min_seconds": 0.002360276,
+      "max_seconds": 2.819998531
+    }
+  },
+  "upstream_asset_mirror_commit": "79962f2b091fb6213b425b277a8725d737f3def8",
+  "evidence": {
+    "equivalence.json": {
+      "bytes": 38820,
+      "sha256": "9101dcbd457ec33d1187214240ede599ac0d01d97f4c3a73a8e513d5351ba882"
+    },
+    "geometry.json": {
+      "bytes": 462,
+      "sha256": "f6b84861e309adecf92b7752476e844847214fbd47939118cd4c7cfdc65761a9"
+    },
+    "native-searches.tar.xz": {
+      "bytes": 113924,
+      "sha256": "20d129a86537d4141a1dc3259ede5e1d675adf7a33c8ecc3cc46c59ec7fba064"
+    },
+    "proof-replay.json": {
+      "bytes": 116109,
+      "sha256": "179324452aea9f7645d59f8b835d12e5094164dd85c5da5504a8f19b01c427dd"
+    },
+    "small-views.json": {
+      "bytes": 413,
+      "sha256": "74d47f8f5be67469e7d00e67beb7f2301e39aa7da56ab6663e0d254bab24a271"
+    }
+  }
+}

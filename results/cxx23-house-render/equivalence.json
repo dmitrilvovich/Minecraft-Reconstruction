@@ -1,0 +1,1149 @@
+{
+  "calibration": {
+    "controls": {
+      "down": {
+        "empty": "4030c5c48591b22fbd600711e7a742ffdd99dfedf9cf9276bd3de3ca654095fd",
+        "mae_rgb": [
+          0.1956371191135734,
+          0,
+          0.2429016620498615
+        ],
+        "oak": "af1adc97f4a5c71b09160df3ab2b1ffdaf77edffe5516840bf2257a7308b7577",
+        "pixels": 5776
+      },
+      "east": {
+        "empty": "d1dc7b4a45a57de05116b8f52802a3963021f9e62cb9d31ad8daca9b29479fd7",
+        "mae_rgb": [
+          0,
+          0,
+          0.1419667590027701
+        ],
+        "oak": "44a9935148922bb000ab46eaaf9182b8d774e36af1c2b079d1850409ceb86829",
+        "pixels": 5776
+      },
+      "south": {
+        "empty": "bb383c11bcbebe3f33c03d00d943b25601e5577096f3eb67265b7348954eb8da",
+        "mae_rgb": [
+          0.1009349030470914,
+          0,
+          0
+        ],
+        "oak": "9d0c2c5a01392975b4edc7620950c1b4775f0acde2cb648c58d6aec553b8ff37",
+        "pixels": 5776
+      },
+      "up": {
+        "empty": "6a25e651dddd5944089c8462d4704280130e7e8dedb2de4338f7c9bbbe396a5b",
+        "mae_rgb": [
+          0,
+          0,
+          0.45394736842105265
+        ],
+        "oak": "e0c66a4c5da33a8648a2497d5bcd5ee3d1a9895c378f988b1a9ac951f5a4a7c4",
+        "pixels": 5776
+      }
+    },
+    "gains": {
+      "down": [
+        0.5001254639001083,
+        0.501407105677693,
+        0.5053069286265878
+      ],
+      "east": [
+        0.6023738135033895,
+        0.6030710409771002,
+        0.6096370104578755
+      ],
+      "south": [
+        0.799608934500364,
+        0.8034435292282791,
+        0.8097144048440588
+      ],
+      "up": [
+        1,
+        1,
+        1.004382981015651
+      ]
+    }
+  },
+  "calibration_command": {
+    "external_seconds": 0.09795989200006261
+  },
+  "asset_lock_sha256": "06d59fab29bbaa7c9772b7c6cc8a43eb084dbeff1cec95533dd22950a9223450",
+  "input_seal_sha256": "eafc53eef30a2b9213d7a18d97fe1cb3a9ddef0a17c42d5ae2c21e8d8796d61d",
+  "layers": {
+    "three/footprint": {
+      "reference-layers": {
+        "cells": 150,
+        "samples": 63929,
+        "rgb8_channels": 3068592,
+        "unequal_rgb8_channels": 0,
+        "max_depth_difference": 0.0,
+        "portable_fingerprint": "cd50e65542e604bfb3d150ae049f4b3548059bcd8356eb82012181ad545b36e8",
+        "native_sha256": "74086d154d852f80b6e055905c82aec634bd0a204037a2b648b9ddaa2d1ce51d",
+        "archive_sha256": "74086d154d852f80b6e055905c82aec634bd0a204037a2b648b9ddaa2d1ce51d",
+        "byte_identical": true,
+        "command": {
+          "external_seconds": 0.4072415489999912
+        }
+      },
+      "layers": {
+        "cells": 150,
+        "samples": 63929,
+        "rgb8_channels": 3068592,
+        "unequal_rgb8_channels": 0,
+        "max_depth_difference": 0.0,
+        "portable_fingerprint": "cd50e65542e604bfb3d150ae049f4b3548059bcd8356eb82012181ad545b36e8",
+        "native_sha256": "74086d154d852f80b6e055905c82aec634bd0a204037a2b648b9ddaa2d1ce51d",
+        "archive_sha256": "74086d154d852f80b6e055905c82aec634bd0a204037a2b648b9ddaa2d1ce51d",
+        "byte_identical": true,
+        "command": {
+          "external_seconds": 0.48387787599995136
+        }
+      }
+    },
+    "three/nearest": {
+      "reference-layers": {
+        "cells": 150,
+        "samples": 63929,
+        "rgb8_channels": 3068592,
+        "unequal_rgb8_channels": 0,
+        "max_depth_difference": 0.0,
+        "portable_fingerprint": "a6bb07878cc17465e2f5243c2ace7e2278422daaae0f482ceb31482d39e8ef03",
+        "native_sha256": "57dbbe3c4a82585ae1f4c87fa9a26bce22ae48b288993b6ac4cde5880428a71c",
+        "archive_sha256": "57dbbe3c4a82585ae1f4c87fa9a26bce22ae48b288993b6ac4cde5880428a71c",
+        "byte_identical": true,
+        "command": {
+          "external_seconds": 0.08339588299986644
+        }
+      },
+      "layers": {
+        "cells": 150,
+        "samples": 63929,
+        "rgb8_channels": 3068592,
+        "unequal_rgb8_channels": 0,
+        "max_depth_difference": 0.0,
+        "portable_fingerprint": "a6bb07878cc17465e2f5243c2ace7e2278422daaae0f482ceb31482d39e8ef03",
+        "native_sha256": "57dbbe3c4a82585ae1f4c87fa9a26bce22ae48b288993b6ac4cde5880428a71c",
+        "archive_sha256": "57dbbe3c4a82585ae1f4c87fa9a26bce22ae48b288993b6ac4cde5880428a71c",
+        "byte_identical": true,
+        "command": {
+          "external_seconds": 0.1747964559999673
+        }
+      }
+    },
+    "four/footprint": {
+      "reference-layers": {
+        "cells": 150,
+        "samples": 63929,
+        "rgb8_channels": 3068592,
+        "unequal_rgb8_channels": 0,
+        "max_depth_difference": 0.0,
+        "portable_fingerprint": "ab3bfa086e24d95dbe5c95aeac06f37932e2c3573d4b18f8bc8857eb743c5ebc",
+        "native_sha256": "a3c649cf889efc103296e41d7e91c97fad2661d7d659a9ae65b4451df50e47e1",
+        "archive_sha256": "a3c649cf889efc103296e41d7e91c97fad2661d7d659a9ae65b4451df50e47e1",
+        "byte_identical": true,
+        "command": {
+          "external_seconds": 0.8042893280000953
+        }
+      },
+      "layers": {
+        "cells": 150,
+        "samples": 63929,
+        "rgb8_channels": 3068592,
+        "unequal_rgb8_channels": 0,
+        "max_depth_difference": 0.0,
+        "portable_fingerprint": "ab3bfa086e24d95dbe5c95aeac06f37932e2c3573d4b18f8bc8857eb743c5ebc",
+        "native_sha256": "a3c649cf889efc103296e41d7e91c97fad2661d7d659a9ae65b4451df50e47e1",
+        "archive_sha256": "a3c649cf889efc103296e41d7e91c97fad2661d7d659a9ae65b4451df50e47e1",
+        "byte_identical": true,
+        "command": {
+          "external_seconds": 0.9231563559999358
+        }
+      }
+    },
+    "four/nearest": {
+      "reference-layers": {
+        "cells": 150,
+        "samples": 63929,
+        "rgb8_channels": 3068592,
+        "unequal_rgb8_channels": 0,
+        "max_depth_difference": 0.0,
+        "portable_fingerprint": "ff2123073799442658334f816efca4bdea86180cdecede702247b3bb8fc1295f",
+        "native_sha256": "dd4165293a415d257ca21a20c48f08f8eba5ff94587b33b8e60851c9c0974a20",
+        "archive_sha256": "dd4165293a415d257ca21a20c48f08f8eba5ff94587b33b8e60851c9c0974a20",
+        "byte_identical": true,
+        "command": {
+          "external_seconds": 0.0954190859999926
+        }
+      },
+      "layers": {
+        "cells": 150,
+        "samples": 63929,
+        "rgb8_channels": 3068592,
+        "unequal_rgb8_channels": 0,
+        "max_depth_difference": 0.0,
+        "portable_fingerprint": "ff2123073799442658334f816efca4bdea86180cdecede702247b3bb8fc1295f",
+        "native_sha256": "dd4165293a415d257ca21a20c48f08f8eba5ff94587b33b8e60851c9c0974a20",
+        "archive_sha256": "dd4165293a415d257ca21a20c48f08f8eba5ff94587b33b8e60851c9c0974a20",
+        "byte_identical": true,
+        "command": {
+          "external_seconds": 0.18263734400011344
+        }
+      }
+    }
+  },
+  "objectives": {
+    "three/footprint/a": {
+      "factor_sha256": "5fea28a262ebc6fb149d1dc2d240f45d70e161698bd7359fdbc41fc3fdf64914",
+      "crop_mask_sha256": "dd503d4ba8ce6f4565387c342f030e442b95107484f07c63325c3cbbbb320a41",
+      "command": {
+        "external_seconds": 0.5280104630001006,
+        "appearance": 0.403131432,
+        "assets_and_config": 0.001000032,
+        "calibration": 0.082673391,
+        "factors": 0.012445225,
+        "frame_decode": 0.01964769,
+        "geometry": 0.003971946
+      }
+    },
+    "three/footprint/b": {
+      "factor_sha256": "5fea28a262ebc6fb149d1dc2d240f45d70e161698bd7359fdbc41fc3fdf64914",
+      "crop_mask_sha256": "dd503d4ba8ce6f4565387c342f030e442b95107484f07c63325c3cbbbb320a41",
+      "command": {
+        "external_seconds": 0.5000621970000338,
+        "appearance": 0.379240911,
+        "assets_and_config": 0.0010465,
+        "calibration": 0.083490374,
+        "factors": 0.008338252,
+        "frame_decode": 0.020090082,
+        "geometry": 0.003919416
+      }
+    },
+    "three/nearest/a": {
+      "factor_sha256": "bf34a0cb94cee19d6838e13355dcc7479a50c53994189ce8f402fae4a9b47caa",
+      "crop_mask_sha256": "dd503d4ba8ce6f4565387c342f030e442b95107484f07c63325c3cbbbb320a41",
+      "command": {
+        "external_seconds": 0.1523044860000482,
+        "appearance": 0.031985123,
+        "assets_and_config": 0.000917018,
+        "calibration": 0.085881286,
+        "factors": 0.007807075,
+        "frame_decode": 0.016331814,
+        "geometry": 0.005220544
+      }
+    },
+    "three/nearest/b": {
+      "factor_sha256": "bf34a0cb94cee19d6838e13355dcc7479a50c53994189ce8f402fae4a9b47caa",
+      "crop_mask_sha256": "dd503d4ba8ce6f4565387c342f030e442b95107484f07c63325c3cbbbb320a41",
+      "command": {
+        "external_seconds": 0.15203418500004773,
+        "appearance": 0.031550169,
+        "assets_and_config": 0.000930849,
+        "calibration": 0.087277233,
+        "factors": 0.007818993,
+        "frame_decode": 0.016556417,
+        "geometry": 0.00403694
+      }
+    },
+    "four/footprint/a": {
+      "factor_sha256": "a469294af6f5ee48d415d8dc27c3fb62e05f1b1a40c2244ad3af3760f4fb99a7",
+      "crop_mask_sha256": "916b144867c340614f515c7b0e5415c74832d899c05264ded2a277a6e81d81ff",
+      "command": {
+        "external_seconds": 0.9219081290000304,
+        "appearance": 0.782734211,
+        "assets_and_config": 0.000943937,
+        "calibration": 0.086497861,
+        "factors": 0.016209213,
+        "frame_decode": 0.017515787,
+        "geometry": 0.004267657
+      }
+    },
+    "four/footprint/b": {
+      "factor_sha256": "0213b002a548ec0febca1717996f8b272437203b6e0ea2020b25629d5490d296",
+      "crop_mask_sha256": "916b144867c340614f515c7b0e5415c74832d899c05264ded2a277a6e81d81ff",
+      "command": {
+        "external_seconds": 0.874514556000122,
+        "appearance": 0.733044079,
+        "assets_and_config": 0.000983335,
+        "calibration": 0.086140017,
+        "factors": 0.016447717,
+        "frame_decode": 0.020343462,
+        "geometry": 0.004131555
+      }
+    },
+    "four/nearest/a": {
+      "factor_sha256": "cb0bdf6e6230832a10cc1da57c41ad88639f4495bd3bea4199a1fb935cfd51ff",
+      "crop_mask_sha256": "916b144867c340614f515c7b0e5415c74832d899c05264ded2a277a6e81d81ff",
+      "command": {
+        "external_seconds": 0.2501462109999011,
+        "appearance": 0.097732476,
+        "assets_and_config": 0.000960652,
+        "calibration": 0.092672246,
+        "factors": 0.018042808,
+        "frame_decode": 0.022019223,
+        "geometry": 0.004200938
+      }
+    },
+    "four/nearest/b": {
+      "factor_sha256": "981018810f11eefd4766074237ab2c8b0c19c0de2f832aeafc0b9fa065f60de7",
+      "crop_mask_sha256": "916b144867c340614f515c7b0e5415c74832d899c05264ded2a277a6e81d81ff",
+      "command": {
+        "external_seconds": 0.18093028199996297,
+        "appearance": 0.041871159,
+        "assets_and_config": 0.001077645,
+        "calibration": 0.08993224,
+        "factors": 0.014439184,
+        "frame_decode": 0.015581103,
+        "geometry": 0.005852908
+      }
+    }
+  },
+  "search_timings": {
+    "three/footprint/a": {
+      "all": {
+        "external_seconds": 0.5455818529999306,
+        "appearance": 0.408468945,
+        "assets_and_config": 0.001008773,
+        "calibration": 0.09275578,
+        "factors": 0.008530217,
+        "frame_decode": 0.02229374,
+        "geometry": 0.006044657,
+        "problem_search_and_write": 0.002450827
+      },
+      "AA": {
+        "external_seconds": 0.5042379950000395,
+        "appearance": 0.382761212,
+        "assets_and_config": 0.000985068,
+        "calibration": 0.084031055,
+        "factors": 0.007761789,
+        "frame_decode": 0.018103136,
+        "geometry": 0.003949516,
+        "problem_search_and_write": 0.002838352
+      },
+      "AB": {
+        "external_seconds": 0.4827212039999722,
+        "appearance": 0.362940201,
+        "assets_and_config": 0.000957417,
+        "calibration": 0.083581699,
+        "factors": 0.007953793,
+        "frame_decode": 0.016795602,
+        "geometry": 0.004533472,
+        "problem_search_and_write": 0.002440312
+      },
+      "AX": {
+        "external_seconds": 0.49104094600011194,
+        "appearance": 0.372431025,
+        "assets_and_config": 0.000936707,
+        "calibration": 0.08211621,
+        "factors": 0.007941754,
+        "frame_decode": 0.016567763,
+        "geometry": 0.004210082,
+        "problem_search_and_write": 0.003394688
+      },
+      "BA": {
+        "external_seconds": 0.5074258919999011,
+        "appearance": 0.382208747,
+        "assets_and_config": 0.001030136,
+        "calibration": 0.085673338,
+        "factors": 0.00932274,
+        "frame_decode": 0.01765335,
+        "geometry": 0.004378616,
+        "problem_search_and_write": 0.002527154
+      },
+      "BB": {
+        "external_seconds": 0.5229858010000044,
+        "appearance": 0.384948144,
+        "assets_and_config": 0.001041012,
+        "calibration": 0.094178427,
+        "factors": 0.008696562,
+        "frame_decode": 0.023366744,
+        "geometry": 0.004425606,
+        "problem_search_and_write": 0.002469248
+      },
+      "BX": {
+        "external_seconds": 0.5175803740000902,
+        "appearance": 0.391657373,
+        "assets_and_config": 0.000925621,
+        "calibration": 0.084064466,
+        "factors": 0.010263574,
+        "frame_decode": 0.01855774,
+        "geometry": 0.004772369,
+        "problem_search_and_write": 0.003378304
+      },
+      "XA": {
+        "external_seconds": 0.5627361639999435,
+        "appearance": 0.424906862,
+        "assets_and_config": 0.000963317,
+        "calibration": 0.084032007,
+        "factors": 0.008192455,
+        "frame_decode": 0.020118031,
+        "geometry": 0.003917462,
+        "problem_search_and_write": 0.002804585
+      },
+      "XB": {
+        "external_seconds": 0.5126691890000075,
+        "appearance": 0.380144589,
+        "assets_and_config": 0.001443007,
+        "calibration": 0.094803538,
+        "factors": 0.008621963,
+        "frame_decode": 0.016907004,
+        "geometry": 0.003979295,
+        "problem_search_and_write": 0.002624277
+      },
+      "XX": {
+        "external_seconds": 0.5193062019998251,
+        "appearance": 0.391085468,
+        "assets_and_config": 0.000993792,
+        "calibration": 0.08518188,
+        "factors": 0.008191931,
+        "frame_decode": 0.023364821,
+        "geometry": 0.004196442,
+        "problem_search_and_write": 0.00265641
+      }
+    },
+    "three/footprint/b": {
+      "all": {
+        "external_seconds": 0.48775112900011663,
+        "appearance": 0.371546087,
+        "assets_and_config": 0.00091204,
+        "calibration": 0.080929423,
+        "factors": 0.007834872,
+        "frame_decode": 0.016548005,
+        "geometry": 0.003938768,
+        "problem_search_and_write": 0.002658554
+      },
+      "AA": {
+        "external_seconds": 0.524189498999931,
+        "appearance": 0.396292807,
+        "assets_and_config": 0.000856948,
+        "calibration": 0.088216711,
+        "factors": 0.008861211,
+        "frame_decode": 0.018670745,
+        "geometry": 0.003987581,
+        "problem_search_and_write": 0.002891148
+      },
+      "AB": {
+        "external_seconds": 0.5053253119999681,
+        "appearance": 0.370857013,
+        "assets_and_config": 0.001267565,
+        "calibration": 0.096522906,
+        "factors": 0.0083671,
+        "frame_decode": 0.017757083,
+        "geometry": 0.003914221,
+        "problem_search_and_write": 0.002375815
+      },
+      "AX": {
+        "external_seconds": 0.5218802970000525,
+        "appearance": 0.371730685,
+        "assets_and_config": 0.001401614,
+        "calibration": 0.105532066,
+        "factors": 0.007885597,
+        "frame_decode": 0.018290508,
+        "geometry": 0.004463084,
+        "problem_search_and_write": 0.003305952
+      },
+      "BA": {
+        "external_seconds": 0.5000119009998798,
+        "appearance": 0.371139735,
+        "assets_and_config": 0.000954403,
+        "calibration": 0.091022542,
+        "factors": 0.00825863,
+        "frame_decode": 0.016522006,
+        "geometry": 0.004113317,
+        "problem_search_and_write": 0.002637833
+      },
+      "BB": {
+        "external_seconds": 0.5295173770000474,
+        "appearance": 0.40666906,
+        "assets_and_config": 0.000936696,
+        "calibration": 0.084139373,
+        "factors": 0.008603149,
+        "frame_decode": 0.018886044,
+        "geometry": 0.004032767,
+        "problem_search_and_write": 0.002685914
+      },
+      "BX": {
+        "external_seconds": 0.5228598070000317,
+        "appearance": 0.372196935,
+        "assets_and_config": 0.001272232,
+        "calibration": 0.114818977,
+        "factors": 0.007882033,
+        "frame_decode": 0.015988847,
+        "geometry": 0.004118804,
+        "problem_search_and_write": 0.002567629
+      },
+      "XA": {
+        "external_seconds": 0.5005634569999984,
+        "appearance": 0.380632332,
+        "assets_and_config": 0.001003415,
+        "calibration": 0.082820521,
+        "factors": 0.008685932,
+        "frame_decode": 0.015838604,
+        "geometry": 0.005275646,
+        "problem_search_and_write": 0.002803187
+      },
+      "XB": {
+        "external_seconds": 0.4696164449999287,
+        "appearance": 0.35363734,
+        "assets_and_config": 0.001006449,
+        "calibration": 0.081231531,
+        "factors": 0.007587097,
+        "frame_decode": 0.016402326,
+        "geometry": 0.004024936,
+        "problem_search_and_write": 0.002488607
+      },
+      "XX": {
+        "external_seconds": 0.5025240420000046,
+        "appearance": 0.382393713,
+        "assets_and_config": 0.000893503,
+        "calibration": 0.082223668,
+        "factors": 0.008974703,
+        "frame_decode": 0.018458721,
+        "geometry": 0.004000756,
+        "problem_search_and_write": 0.002406054
+      }
+    },
+    "three/nearest/a": {
+      "all": {
+        "external_seconds": 0.16162960700012263,
+        "appearance": 0.033183831,
+        "assets_and_config": 0.000894845,
+        "calibration": 0.080261642,
+        "factors": 0.014093235,
+        "frame_decode": 0.021797646,
+        "geometry": 0.003909761,
+        "problem_search_and_write": 0.003734231
+      },
+      "AA": {
+        "external_seconds": 0.15523268699985238,
+        "appearance": 0.031551904,
+        "assets_and_config": 0.00089798,
+        "calibration": 0.090099493,
+        "factors": 0.0076764,
+        "frame_decode": 0.015525816,
+        "geometry": 0.004010441,
+        "problem_search_and_write": 0.002422208
+      },
+      "AB": {
+        "external_seconds": 0.17421018599998206,
+        "appearance": 0.030389923,
+        "assets_and_config": 0.001381136,
+        "calibration": 0.108699969,
+        "factors": 0.00777785,
+        "frame_decode": 0.01595339,
+        "geometry": 0.004024771,
+        "problem_search_and_write": 0.002394427
+      },
+      "AX": {
+        "external_seconds": 0.14561571299987008,
+        "appearance": 0.030107665,
+        "assets_and_config": 0.00089767,
+        "calibration": 0.081535839,
+        "factors": 0.007598655,
+        "frame_decode": 0.015882545,
+        "geometry": 0.003993204,
+        "problem_search_and_write": 0.002422268
+      },
+      "BA": {
+        "external_seconds": 0.1464791169998989,
+        "appearance": 0.030052804,
+        "assets_and_config": 0.000941745,
+        "calibration": 0.081664389,
+        "factors": 0.007768447,
+        "frame_decode": 0.015282245,
+        "geometry": 0.005296866,
+        "problem_search_and_write": 0.002360276
+      },
+      "BB": {
+        "external_seconds": 0.1446453000000929,
+        "appearance": 0.030053304,
+        "assets_and_config": 0.000900765,
+        "calibration": 0.080004911,
+        "factors": 0.007582371,
+        "frame_decode": 0.015654648,
+        "geometry": 0.004744027,
+        "problem_search_and_write": 0.002383079
+      },
+      "BX": {
+        "external_seconds": 0.17299978300002294,
+        "appearance": 0.039309855,
+        "assets_and_config": 0.00120147,
+        "calibration": 0.094939072,
+        "factors": 0.008844921,
+        "frame_decode": 0.017943658,
+        "geometry": 0.004027815,
+        "problem_search_and_write": 0.00307159
+      },
+      "XA": {
+        "external_seconds": 0.18132807400002093,
+        "appearance": 0.046047895,
+        "assets_and_config": 0.001057847,
+        "calibration": 0.091158652,
+        "factors": 0.008612707,
+        "frame_decode": 0.023639815,
+        "geometry": 0.004648616,
+        "problem_search_and_write": 0.002567202
+      },
+      "XB": {
+        "external_seconds": 0.189640461999943,
+        "appearance": 0.054582486,
+        "assets_and_config": 0.000903558,
+        "calibration": 0.080705469,
+        "factors": 0.015137061,
+        "frame_decode": 0.025082862,
+        "geometry": 0.003927258,
+        "problem_search_and_write": 0.00450346
+      },
+      "XX": {
+        "external_seconds": 0.18543213299994932,
+        "appearance": 0.051874165,
+        "assets_and_config": 0.001277793,
+        "calibration": 0.092607007,
+        "factors": 0.008419841,
+        "frame_decode": 0.021283384,
+        "geometry": 0.003936321,
+        "problem_search_and_write": 0.002495547
+      }
+    },
+    "three/nearest/b": {
+      "all": {
+        "external_seconds": 0.15265876100011155,
+        "appearance": 0.032361583,
+        "assets_and_config": 0.000903879,
+        "calibration": 0.082104131,
+        "factors": 0.007822858,
+        "frame_decode": 0.019031258,
+        "geometry": 0.003960787,
+        "problem_search_and_write": 0.002437981
+      },
+      "AA": {
+        "external_seconds": 0.21557798800017736,
+        "appearance": 0.088221001,
+        "assets_and_config": 0.00109378,
+        "calibration": 0.087298815,
+        "factors": 0.008838441,
+        "frame_decode": 0.017905682,
+        "geometry": 0.004720862,
+        "problem_search_and_write": 0.002996729
+      },
+      "AB": {
+        "external_seconds": 0.14900443299984545,
+        "appearance": 0.030318166,
+        "assets_and_config": 0.000946081,
+        "calibration": 0.081422271,
+        "factors": 0.008768929,
+        "frame_decode": 0.017261307,
+        "geometry": 0.004042648,
+        "problem_search_and_write": 0.00244407
+      },
+      "AX": {
+        "external_seconds": 0.15087092199996732,
+        "appearance": 0.033782227,
+        "assets_and_config": 0.000911219,
+        "calibration": 0.082082068,
+        "factors": 0.007822306,
+        "frame_decode": 0.015953691,
+        "geometry": 0.004593935,
+        "problem_search_and_write": 0.002515185
+      },
+      "BA": {
+        "external_seconds": 0.1525773549999485,
+        "appearance": 0.02995552,
+        "assets_and_config": 0.000912672,
+        "calibration": 0.083400245,
+        "factors": 0.012112811,
+        "frame_decode": 0.015865129,
+        "geometry": 0.003909611,
+        "problem_search_and_write": 0.002966024
+      },
+      "BB": {
+        "external_seconds": 0.16752253499998915,
+        "appearance": 0.044232256,
+        "assets_and_config": 0.000903288,
+        "calibration": 0.08130645,
+        "factors": 0.008231553,
+        "frame_decode": 0.02333322,
+        "geometry": 0.003959665,
+        "problem_search_and_write": 0.002411712
+      },
+      "BX": {
+        "external_seconds": 0.15705343900003754,
+        "appearance": 0.032436141,
+        "assets_and_config": 0.000900534,
+        "calibration": 0.088187552,
+        "factors": 0.007937259,
+        "frame_decode": 0.017225846,
+        "geometry": 0.004660188,
+        "problem_search_and_write": 0.002427393
+      },
+      "XA": {
+        "external_seconds": 0.14578586500010715,
+        "appearance": 0.030608905,
+        "assets_and_config": 0.000902887,
+        "calibration": 0.081183774,
+        "factors": 0.007747207,
+        "frame_decode": 0.015771495,
+        "geometry": 0.004025579,
+        "problem_search_and_write": 0.002430507
+      },
+      "XB": {
+        "external_seconds": 0.14517423500001314,
+        "appearance": 0.030100444,
+        "assets_and_config": 0.000937978,
+        "calibration": 0.08042418,
+        "factors": 0.007614801,
+        "frame_decode": 0.016412833,
+        "geometry": 0.0040269,
+        "problem_search_and_write": 0.002462235
+      },
+      "XX": {
+        "external_seconds": 0.1483969910000269,
+        "appearance": 0.031355951,
+        "assets_and_config": 0.000868195,
+        "calibration": 0.081847256,
+        "factors": 0.007897559,
+        "frame_decode": 0.015687651,
+        "geometry": 0.004876999,
+        "problem_search_and_write": 0.002501122
+      }
+    },
+    "four/footprint/a": {
+      "all": {
+        "external_seconds": 0.9165131299998848,
+        "appearance": 0.72870841,
+        "assets_and_config": 0.001054531,
+        "calibration": 0.093309572,
+        "factors": 0.021745247,
+        "frame_decode": 0.02140327,
+        "geometry": 0.006123865,
+        "problem_search_and_write": 0.040436011
+      },
+      "AA": {
+        "external_seconds": 0.9110652619999655,
+        "appearance": 0.74810475,
+        "assets_and_config": 0.000929636,
+        "calibration": 0.085292977,
+        "factors": 0.015362789,
+        "frame_decode": 0.016317733,
+        "geometry": 0.004537626,
+        "problem_search_and_write": 0.036307301
+      },
+      "AB": {
+        "external_seconds": 0.9223379610000393,
+        "appearance": 0.763973438,
+        "assets_and_config": 0.000928104,
+        "calibration": 0.08220065,
+        "factors": 0.015192647,
+        "frame_decode": 0.017663405,
+        "geometry": 0.00424989,
+        "problem_search_and_write": 0.034392546
+      },
+      "AX": {
+        "external_seconds": 0.9391537980000066,
+        "appearance": 0.75740157,
+        "assets_and_config": 0.000907773,
+        "calibration": 0.098660473,
+        "factors": 0.016614953,
+        "frame_decode": 0.019793778,
+        "geometry": 0.004162952,
+        "problem_search_and_write": 0.036892697
+      },
+      "BA": {
+        "external_seconds": 0.9227852680000979,
+        "appearance": 0.760240488,
+        "assets_and_config": 0.00100675,
+        "calibration": 0.083350612,
+        "factors": 0.018051159,
+        "frame_decode": 0.01707958,
+        "geometry": 0.004167188,
+        "problem_search_and_write": 0.034223365
+      },
+      "BB": {
+        "external_seconds": 0.8850137140000243,
+        "appearance": 0.729785795,
+        "assets_and_config": 0.000907423,
+        "calibration": 0.082420766,
+        "factors": 0.014923842,
+        "frame_decode": 0.015776093,
+        "geometry": 0.00399326,
+        "problem_search_and_write": 0.033660651
+      },
+      "BX": {
+        "external_seconds": 0.8682732479999231,
+        "appearance": 0.709667836,
+        "assets_and_config": 0.000917329,
+        "calibration": 0.081772821,
+        "factors": 0.01567218,
+        "frame_decode": 0.016668375,
+        "geometry": 0.003981837,
+        "problem_search_and_write": 0.036041766
+      },
+      "XA": {
+        "external_seconds": 0.9393450569998549,
+        "appearance": 0.755226135,
+        "assets_and_config": 0.000989345,
+        "calibration": 0.083276439,
+        "factors": 0.029308625,
+        "frame_decode": 0.020955554,
+        "geometry": 0.00486855,
+        "problem_search_and_write": 0.041064054
+      },
+      "XB": {
+        "external_seconds": 0.9261711269998614,
+        "appearance": 0.765021706,
+        "assets_and_config": 0.000907905,
+        "calibration": 0.082672043,
+        "factors": 0.014630345,
+        "frame_decode": 0.020792509,
+        "geometry": 0.003921056,
+        "problem_search_and_write": 0.034524202
+      },
+      "XX": {
+        "external_seconds": 0.9237383869999576,
+        "appearance": 0.754319875,
+        "assets_and_config": 0.000875957,
+        "calibration": 0.082851535,
+        "factors": 0.017158408,
+        "frame_decode": 0.020638982,
+        "geometry": 0.003944191,
+        "problem_search_and_write": 0.038795157
+      }
+    },
+    "four/footprint/b": {
+      "all": {
+        "external_seconds": 0.9077206539998315,
+        "appearance": 0.750461512,
+        "assets_and_config": 0.000910027,
+        "calibration": 0.083073635,
+        "factors": 0.015074932,
+        "frame_decode": 0.016284324,
+        "geometry": 0.003987093,
+        "problem_search_and_write": 0.034102399
+      },
+      "AA": {
+        "external_seconds": 1.1075512390000313,
+        "appearance": 0.745142976,
+        "assets_and_config": 0.00089793,
+        "calibration": 0.080368749,
+        "factors": 0.019302383,
+        "frame_decode": 0.024841555,
+        "geometry": 0.003907506,
+        "problem_search_and_write": 0.227743589
+      },
+      "AB": {
+        "external_seconds": 0.9660434820000319,
+        "appearance": 0.777352507,
+        "assets_and_config": 0.001119328,
+        "calibration": 0.093532932,
+        "factors": 0.015534303,
+        "frame_decode": 0.016475527,
+        "geometry": 0.004173179,
+        "problem_search_and_write": 0.050509924
+      },
+      "AX": {
+        "external_seconds": 1.488925146999918,
+        "appearance": 0.795156605,
+        "assets_and_config": 0.000914995,
+        "calibration": 0.09171192,
+        "factors": 0.017169113,
+        "frame_decode": 0.025819804,
+        "geometry": 0.005364985,
+        "problem_search_and_write": 0.548743311
+      },
+      "BA": {
+        "external_seconds": 0.9278910410000663,
+        "appearance": 0.747112693,
+        "assets_and_config": 0.000950337,
+        "calibration": 0.090109303,
+        "factors": 0.01872653,
+        "frame_decode": 0.017702644,
+        "geometry": 0.004030507,
+        "problem_search_and_write": 0.045614375
+      },
+      "BB": {
+        "external_seconds": 0.9084868649999862,
+        "appearance": 0.749668637,
+        "assets_and_config": 0.000905091,
+        "calibration": 0.081699288,
+        "factors": 0.015756652,
+        "frame_decode": 0.016943921,
+        "geometry": 0.0042338,
+        "problem_search_and_write": 0.034892469
+      },
+      "BX": {
+        "external_seconds": 0.9143975740000769,
+        "appearance": 0.742603005,
+        "assets_and_config": 0.000845733,
+        "calibration": 0.080879605,
+        "factors": 0.020395065,
+        "frame_decode": 0.024255183,
+        "geometry": 0.003978963,
+        "problem_search_and_write": 0.037346462
+      },
+      "XA": {
+        "external_seconds": 1.3572169839999333,
+        "appearance": 0.764244647,
+        "assets_and_config": 0.000921906,
+        "calibration": 0.081168282,
+        "factors": 0.018889866,
+        "frame_decode": 0.022962909,
+        "geometry": 0.003973605,
+        "problem_search_and_write": 0.460040266
+      },
+      "XB": {
+        "external_seconds": 0.901283064999916,
+        "appearance": 0.746948355,
+        "assets_and_config": 0.000927604,
+        "calibration": 0.081414588,
+        "factors": 0.014414208,
+        "frame_decode": 0.015630199,
+        "geometry": 0.004066993,
+        "problem_search_and_write": 0.03390215
+      },
+      "XX": {
+        "external_seconds": 1.0274717610000152,
+        "appearance": 0.846920172,
+        "assets_and_config": 0.000902506,
+        "calibration": 0.089073782,
+        "factors": 0.014331566,
+        "frame_decode": 0.020855137,
+        "geometry": 0.004365425,
+        "problem_search_and_write": 0.047168177
+      }
+    },
+    "four/nearest/a": {
+      "all": {
+        "external_seconds": 0.23255849699989994,
+        "appearance": 0.056522301,
+        "assets_and_config": 0.000908346,
+        "calibration": 0.082437542,
+        "factors": 0.014933377,
+        "frame_decode": 0.019835848,
+        "geometry": 0.017288415,
+        "problem_search_and_write": 0.03656215
+      },
+      "AA": {
+        "external_seconds": 0.20639813799994045,
+        "appearance": 0.044611971,
+        "assets_and_config": 0.000970047,
+        "calibration": 0.0840765,
+        "factors": 0.015198199,
+        "frame_decode": 0.016224179,
+        "geometry": 0.004534336,
+        "problem_search_and_write": 0.037365329
+      },
+      "AB": {
+        "external_seconds": 0.19775626799992096,
+        "appearance": 0.041881718,
+        "assets_and_config": 0.000895376,
+        "calibration": 0.083271258,
+        "factors": 0.014752258,
+        "frame_decode": 0.015245139,
+        "geometry": 0.004007685,
+        "problem_search_and_write": 0.034129417
+      },
+      "AX": {
+        "external_seconds": 0.22179629800007206,
+        "appearance": 0.042183816,
+        "assets_and_config": 0.000892442,
+        "calibration": 0.088716482,
+        "factors": 0.014565031,
+        "frame_decode": 0.015961299,
+        "geometry": 0.004041385,
+        "problem_search_and_write": 0.051588315
+      },
+      "BA": {
+        "external_seconds": 0.1878370880001512,
+        "appearance": 0.041847288,
+        "assets_and_config": 0.000902077,
+        "calibration": 0.086778542,
+        "factors": 0.01482109,
+        "frame_decode": 0.0158336,
+        "geometry": 0.004211857,
+        "problem_search_and_write": 0.019993011
+      },
+      "BB": {
+        "external_seconds": 0.1826814020000711,
+        "appearance": 0.041949399,
+        "assets_and_config": 0.000923138,
+        "calibration": 0.081890282,
+        "factors": 0.014832377,
+        "frame_decode": 0.015810335,
+        "geometry": 0.003925043,
+        "problem_search_and_write": 0.020062073
+      },
+      "BX": {
+        "external_seconds": 0.19115355899998576,
+        "appearance": 0.042593262,
+        "assets_and_config": 0.000909877,
+        "calibration": 0.085718052,
+        "factors": 0.015501538,
+        "frame_decode": 0.016240984,
+        "geometry": 0.004388459,
+        "problem_search_and_write": 0.022049967
+      },
+      "XA": {
+        "external_seconds": 0.19430628899999647,
+        "appearance": 0.042098149,
+        "assets_and_config": 0.001167079,
+        "calibration": 0.082747802,
+        "factors": 0.014647764,
+        "frame_decode": 0.016377676,
+        "geometry": 0.004058471,
+        "problem_search_and_write": 0.029455194
+      },
+      "XB": {
+        "external_seconds": 0.18041246699999647,
+        "appearance": 0.041457981,
+        "assets_and_config": 0.000867245,
+        "calibration": 0.080412924,
+        "factors": 0.014640212,
+        "frame_decode": 0.015318177,
+        "geometry": 0.003975628,
+        "problem_search_and_write": 0.020458039
+      },
+      "XX": {
+        "external_seconds": 0.23485461199993551,
+        "appearance": 0.055920124,
+        "assets_and_config": 0.000916938,
+        "calibration": 0.082560595,
+        "factors": 0.01496208,
+        "frame_decode": 0.0156986,
+        "geometry": 0.005587405,
+        "problem_search_and_write": 0.055676018
+      }
+    },
+    "four/nearest/b": {
+      "all": {
+        "external_seconds": 0.2852212130001135,
+        "appearance": 0.091309613,
+        "assets_and_config": 0.000915857,
+        "calibration": 0.110606657,
+        "factors": 0.015267111,
+        "frame_decode": 0.021041763,
+        "geometry": 0.006374451,
+        "problem_search_and_write": 0.034731554
+      },
+      "AA": {
+        "external_seconds": 2.9878865929999847,
+        "appearance": 0.042499043,
+        "assets_and_config": 0.000924159,
+        "calibration": 0.083490832,
+        "factors": 0.015387389,
+        "frame_decode": 0.015760992,
+        "geometry": 0.00517868,
+        "problem_search_and_write": 2.819998531
+      },
+      "AA_n1": {
+        "external_seconds": 0.20696196200015038,
+        "appearance": 0.04258825,
+        "assets_and_config": 0.001171585,
+        "calibration": 0.082757267,
+        "factors": 0.01537594,
+        "frame_decode": 0.015916031,
+        "geometry": 0.004067483,
+        "problem_search_and_write": 0.041215016
+      },
+      "AA_s0": {
+        "external_seconds": 0.23334117399986098,
+        "appearance": 0.06727591,
+        "assets_and_config": 0.001306795,
+        "calibration": 0.10086983,
+        "factors": 0.017403674,
+        "frame_decode": 0.023263771,
+        "geometry": 0.005601686,
+        "problem_search_and_write": 0.010852642
+      },
+      "AB": {
+        "external_seconds": 0.36191290700003265,
+        "appearance": 0.042674297,
+        "assets_and_config": 0.000923107,
+        "calibration": 0.083817496,
+        "factors": 0.014939234,
+        "frame_decode": 0.016082347,
+        "geometry": 0.004237816,
+        "problem_search_and_write": 0.194034198
+      },
+      "AX": {
+        "external_seconds": 1.5340153269999064,
+        "appearance": 0.043632786,
+        "assets_and_config": 0.000901935,
+        "calibration": 0.08371133,
+        "factors": 0.016072613,
+        "frame_decode": 0.015883532,
+        "geometry": 0.004237325,
+        "problem_search_and_write": 1.362127344
+      },
+      "BA": {
+        "external_seconds": 0.5382347559998379,
+        "appearance": 0.057215241,
+        "assets_and_config": 0.001822989,
+        "calibration": 0.09070041,
+        "factors": 0.01724583,
+        "frame_decode": 0.0209535,
+        "geometry": 0.005508948,
+        "problem_search_and_write": 0.33828389
+      },
+      "BB": {
+        "external_seconds": 0.24438773699989724,
+        "appearance": 0.055049344,
+        "assets_and_config": 0.001280607,
+        "calibration": 0.108365691,
+        "factors": 0.018335834,
+        "frame_decode": 0.019194956,
+        "geometry": 0.004820939,
+        "problem_search_and_write": 0.030505876
+      },
+      "BX": {
+        "external_seconds": 0.3134959810001874,
+        "appearance": 0.057881047,
+        "assets_and_config": 0.001297692,
+        "calibration": 0.155476417,
+        "factors": 0.01759401,
+        "frame_decode": 0.023997819,
+        "geometry": 0.005534186,
+        "problem_search_and_write": 0.046807128
+      },
+      "XA": {
+        "external_seconds": 0.8231851670000196,
+        "appearance": 0.054446089,
+        "assets_and_config": 0.001103915,
+        "calibration": 0.086752212,
+        "factors": 0.017558734,
+        "frame_decode": 0.018985856,
+        "geometry": 0.00401719,
+        "problem_search_and_write": 0.63566786
+      },
+      "XB": {
+        "external_seconds": 0.2502863790000447,
+        "appearance": 0.054258192,
+        "assets_and_config": 0.001120089,
+        "calibration": 0.089510197,
+        "factors": 0.016896212,
+        "frame_decode": 0.016703826,
+        "geometry": 0.004309182,
+        "problem_search_and_write": 0.063281474
+      },
+      "XX": {
+        "external_seconds": 1.1907849960000476,
+        "appearance": 0.052139945,
+        "assets_and_config": 0.000915726,
+        "calibration": 0.085237169,
+        "factors": 0.015983971,
+        "frame_decode": 0.017941219,
+        "geometry": 0.004014836,
+        "problem_search_and_write": 1.007558113
+      },
+      "XX_n0": {
+        "external_seconds": 0.22531532900006823,
+        "appearance": 0.053087168,
+        "assets_and_config": 0.001294206,
+        "calibration": 0.090554264,
+        "factors": 0.016789063,
+        "frame_decode": 0.019526136,
+        "geometry": 0.00426113,
+        "problem_search_and_write": 0.034385552
+      }
+    }
+  }
+}
