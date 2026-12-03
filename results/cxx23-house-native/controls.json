@@ -1,0 +1,15 @@
+{
+  "rejections": {
+    "departure": "declared setup departure: FOV changed",
+    "duplicate": "duplicate ZIP member",
+    "unsafe": "unexpected capture role or unsafe name: ../a.png",
+    "not-png": "invalid PNG signature/size",
+    "repeat": "repeat/background mismatch: a.png",
+    "background": "repeat/background mismatch: empty_house.png",
+    "silhouette": "calibration silhouette mismatch",
+    "bad-gain": "unsupported calibration appearance"
+  },
+  "standalone_searches": 1,
+  "paired_target_and_optional_control_invariance": true,
+  "native_binary": "83208e1b56dd53eb4c5c38a3b3cf81c50561e8c13fbd5af2a4046e72ab8dd6a4"
+}

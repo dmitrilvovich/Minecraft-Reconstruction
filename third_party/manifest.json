@@ -18,6 +18,18 @@
       "upstream_commit": "111c9be5188f7350c2eac9ddaedd8cca3d7bf394",
       "sha256": "eecfb89d1a72ab38a20322e4f959210c432167350fc84956856d94dfe6e4a526",
       "bytes": 34027
+    },
+    {
+      "path": "third_party/puff/puff.c",
+      "upstream_commit": "51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf",
+      "sha256": "5b9d75aeb5baf3575415bc6ade3f2a02e50b6b971b3f8b4fda2b03543bc6e52f",
+      "bytes": 37882
+    },
+    {
+      "path": "third_party/puff/puff.h",
+      "upstream_commit": "51b7f2abdade71cd9bb0e7a373ef2610ec6f9daf",
+      "sha256": "969b7be2a930db0cdcb19b0e5b29ae6741f5a8f663b6dba6d647e12ec60cfa8e",
+      "bytes": 1415
     }
   ]
 }

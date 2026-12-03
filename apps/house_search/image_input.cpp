@@ -68,8 +68,7 @@ ImageFactors compile_files(const Path& path,const Path& plate,const Path& observ
     const auto bg=image(plate,area),target=image(observed,area);
     return compile_image(w,cells,bg,target);
 }
-void dump_factors(const ImageFactors& f,const Path& path,const Path& mask) {
-    std::ofstream out(path,std::ios::binary);out.exceptions(std::ios::failbit|std::ios::badbit);out.imbue(std::locale::classic());
+void write_factors(std::ostream& out,const ImageFactors& f) {
     out<<"MCRF1 "<<f.cells<<' '<<f.groups.size()<<' '<<f.constant<<'\n';
     for (const auto& g:f.groups) {
         out<<g.background<<' '<<g.front_to_back.size()<<'\n';
@@ -79,6 +78,10 @@ void dump_factors(const ImageFactors& f,const Path& path,const Path& mask) {
             out<<'\n';
         }
     }
+}
+void dump_factors(const ImageFactors& f,const Path& path,const Path& mask) {
+    std::ofstream out(path,std::ios::binary);out.exceptions(std::ios::failbit|std::ios::badbit);out.imbue(std::locale::classic());
+    write_factors(out,f);
     out.close();
     std::ofstream m(mask,std::ios::binary);m.exceptions(std::ios::failbit|std::ios::badbit);
     m.write(reinterpret_cast<const char*>(f.crop_eligible.data()),static_cast<std::streamsize>(f.crop_eligible.size()));m.close();

@@ -79,6 +79,10 @@ V node_json(const Node& n) {
 }
 }
 namespace mcr::house::cli {
+std::string result_text(const Result& r){return result_json(r).serialize();}
+std::string trace_text(const Result& r){
+    A a;for(const auto& n:r.trace)a.push_back(node_json(n));return V(std::move(a)).serialize();
+}
 void new_pair(const std::filesystem::path& first_out,const std::filesystem::path& second_out){
     namespace fs=std::filesystem;
     if (fs::exists(first_out) || fs::exists(second_out) ||
