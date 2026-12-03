@@ -1,0 +1,78 @@
+{
+  "accepted_stage1": "f55ccfec048be21c8973c1bd8a85a0cbe7c610a6",
+  "integration_parent": "81e59d077411d424c26d67a0b20d728a9277af55",
+  "historical_source_commit": "62fa0fdcafa9a6fafcc2dada16527ff1b193e2db",
+  "unchanged_root_readme_git_blob": "dbd6b0124c9adb171949b83cf27160f96b97789b",
+  "input_cases": 8,
+  "factor_totals": {
+    "groups": 9204,
+    "owner_edges": 66132,
+    "variant_cost_entries": 1058112
+  },
+  "complete_searches": 80,
+  "all_verified_trace_nodes": 8180,
+  "unfinished_controls": {
+    "XX_n0": {
+      "status": "UNRESOLVED",
+      "open_boxes": 1,
+      "visited_nodes": 0
+    },
+    "AA_n1": {
+      "status": "UNRESOLVED",
+      "open_boxes": 10,
+      "visited_nodes": 1
+    },
+    "AA_s0": {
+      "status": "UNRESOLVED",
+      "open_boxes": 1,
+      "visited_nodes": 0
+    }
+  },
+  "unchanged_proof_replay_sha256": "179324452aea9f7645d59f8b835d12e5094164dd85c5da5504a8f19b01c427dd",
+  "linux": {
+    "arch": "x86_64",
+    "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+    "cmake": "4.1.3",
+    "release_ctest": {
+      "passed": 39,
+      "failed": 0
+    },
+    "sanitizer_factor_ctest": {
+      "passed": 2,
+      "failed": 0,
+      "ASAN_OPTIONS": "detect_leaks=0:halt_on_error=1",
+      "UBSAN_OPTIONS": "halt_on_error=1:print_stacktrace=1",
+      "leak_check_claimed": false
+    },
+    "production_build": "BUILD_TESTING=OFF; no Python package discovery; unrestricted four/footprint/a from layers under env -i PATH= LC_ALL=C",
+    "standalone_cli_sha256": "0b210a235b8e7175a177b1cdaa1b02b5137b8afd8cd7d59183d05e6cbb197bd8",
+    "cmake_cli_sha256": "d5f6be8410b2417bdd5a157122fcb16ce39d10c219df449246ae4fbd067bed40",
+    "cmake_smoke_non_clock_fields_and_trace_equal": true
+  },
+  "external_command_seconds_80": {
+    "count": 80,
+    "sum": 9.473791376999941,
+    "min": 0.018620499999997264,
+    "median": 0.04260952399999951,
+    "max": 2.526959879000003,
+    "includes": "native process startup, image and layer reads, factor construction, search, result and trace writes; separate sequential processes"
+  },
+  "archive_files": {
+    "equivalence.json": {
+      "sha256": "bbf621f7d9147f08ead0e2ff390df811f0e01574c15fe04005f0d7414e20f05b",
+      "bytes": 9311
+    },
+    "native-searches.tar.xz": {
+      "sha256": "db50d20a991867a2fa6df1823bbe2bd22f97aa240ea57f94b3f49a55056feea8",
+      "bytes": 113944
+    },
+    "projected-layers.tar.xz": {
+      "sha256": "433a2665af19286c84c5adb1ebd57da286f4090ef9412c9aaedfd57ee58831f7",
+      "bytes": 1625836
+    },
+    "proof-replay.json": {
+      "sha256": "179324452aea9f7645d59f8b835d12e5094164dd85c5da5504a8f19b01c427dd",
+      "bytes": 116109
+    }
+  }
+}

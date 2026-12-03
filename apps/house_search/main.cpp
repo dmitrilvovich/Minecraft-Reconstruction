@@ -1,4 +1,4 @@
-#include "mcr/house/search.hpp"
+#include "image_input.hpp"
 
 #define PICOJSON_USE_INT64
 #include "picojson.h"
@@ -102,25 +102,40 @@ V node_json(const Node& n) {
 }
 } // namespace
 int main(int argc,char** argv) {
-    if (argc!=5 && argc!=7) {
-        std::cerr<<"Usage: mcr_house_search FACTORS DOMAINS|- NEW_RESULT.json NEW_TRACE.json [MAX_NODES SECONDS]\n"; return 2;
+    const auto mode=argc>1?std::string_view(argv[1]):std::string_view{};
+    const bool dump=mode=="--dump-factors",image=mode=="--image";
+    const int shift=image?3:0;
+    if (dump ? argc!=7 : (argc!=5+shift && argc!=7+shift)) {
+        std::cerr<<"Usage: mcr_house_search FACTORS DOMAINS|- NEW_RESULT NEW_TRACE [MAX_NODES SECONDS]\n"
+                   "       mcr_house_search --image LAYERS BG.rgb TARGET.rgb DOMAINS|- NEW_RESULT NEW_TRACE [MAX_NODES SECONDS]\n"
+                   "       mcr_house_search --dump-factors LAYERS BG.rgb TARGET.rgb NEW_FACTORS NEW_CROP_MASK\n";
+        return 2;
     }
     try {
         namespace fs=std::filesystem;
-        if (fs::exists(argv[3]) || fs::exists(argv[4]) ||
-            fs::weakly_canonical(fs::absolute(argv[3]))==fs::weakly_canonical(fs::absolute(argv[4])))
+        const char* first_out=argv[dump?5:3+shift];const char* second_out=argv[dump?6:4+shift];
+        if (fs::exists(first_out) || fs::exists(second_out) ||
+            fs::weakly_canonical(fs::absolute(first_out))==fs::weakly_canonical(fs::absolute(second_out)))
             throw std::runtime_error("choose two separate, new output files");
-        auto f=read_problem(argv[1]); auto d=read_domains(argv[2],f.cells());
+        if (dump) {
+            auto factors=cli::compile_files(argv[2],argv[3],argv[4]);
+            cli::dump_factors(factors,first_out,second_out);
+            std::cout<<"groups="<<factors.groups.size()<<" active_pixels="<<factors.active_pixels<<" constant="<<factors.constant<<'\n';
+            return 0;
+        }
+        // The image path constructs the Problem in memory. It never reads or writes an MCRF1 file.
+        auto f=image?cli::compile_files(argv[2],argv[3],argv[4]).problem():read_problem(argv[1]);
+        auto d=read_domains(argv[2+shift],f.cells());
         Budget budget;
-        if (argc==7) {
-            budget.nodes=argument<std::uint64_t>(argv[5]); budget.seconds=argument<double>(argv[6]);
+        if (argc==7+shift) {
+            budget.nodes=argument<std::uint64_t>(argv[5+shift]); budget.seconds=argument<double>(argv[6+shift]);
             if (budget.nodes>std::uint64_t(INT64_MAX)) throw std::invalid_argument("node budget outside the JSON integer range");
         }
         auto r=search(f,d,budget);
-        std::ofstream trace(argv[4]); trace.exceptions(std::ios::badbit|std::ios::failbit); trace<<'[';
+        std::ofstream trace(second_out); trace.exceptions(std::ios::badbit|std::ios::failbit); trace<<'[';
         for (std::size_t i=0;i<r.trace.size();++i) trace<<(i?",":"")<<node_json(r.trace[i]).serialize();
         trace<<"]\n"; trace.close();
-        std::ofstream out(argv[3]); out.exceptions(std::ios::badbit|std::ios::failbit); out<<result_json(r).serialize()<<'\n'; out.close();
+        std::ofstream out(first_out); out.exceptions(std::ios::badbit|std::ios::failbit); out<<result_json(r).serialize()<<'\n'; out.close();
         std::cout<<(r.certified?"CERTIFIED":"UNRESOLVED")<<" upper="<<r.best_cost<<" lower="<<r.global_lower<<" nodes="<<r.trace.size()<<'\n';
     } catch (const std::exception& e) { std::cerr<<"house search: "<<e.what()<<'\n'; return 1; }
 }

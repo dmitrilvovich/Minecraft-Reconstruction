@@ -47,7 +47,7 @@ if(MCR_ENABLE_SANITIZERS)
 endif()
 
 # The calibrated house solver is independent of the A0/A1/A2 library and all I/O.
-add_library(mcr_house STATIC src/house/problem.cpp src/house/search.cpp apps/house_scale/kernel.cpp)
+add_library(mcr_house STATIC src/house/image_factors.cpp src/house/problem.cpp src/house/search.cpp apps/house_scale/kernel.cpp)
 target_include_directories(mcr_house PUBLIC include)
 target_compile_features(mcr_house PUBLIC cxx_std_23)
 if(MSVC)
@@ -63,7 +63,7 @@ if(EMSCRIPTEN)
     target_compile_options(mcr_house PUBLIC -fexceptions)
     target_link_options(mcr_house PUBLIC -fexceptions)
 endif()
-add_executable(mcr_house_search apps/house_search/main.cpp)
+add_executable(mcr_house_search apps/house_search/main.cpp apps/house_search/image_input.cpp)
 target_include_directories(mcr_house_search SYSTEM PRIVATE third_party/picojson)
 target_link_libraries(mcr_house_search PRIVATE mcr_house)
 
@@ -105,6 +105,12 @@ if(BUILD_TESTING)
     add_executable(house_search_tests tests/house_search/core.cpp)
     target_link_libraries(house_search_tests PRIVATE mcr_house)
     add_test(NAME house_search_tests COMMAND house_search_tests)
+    add_executable(house_factor_tests tests/house_factors/core.cpp)
+    target_link_libraries(house_factor_tests PRIVATE mcr_house)
+    add_test(NAME house_factor_tests COMMAND house_factor_tests)
+    add_test(NAME house_factor_cli COMMAND "${CMAKE_COMMAND}" "-DCLI=$<TARGET_FILE:mcr_house_search>"
+        "-DDATA=${CMAKE_CURRENT_SOURCE_DIR}/tests/house_factors/smoke"
+        "-DWORK=${CMAKE_CURRENT_BINARY_DIR}/house-factor-smoke" -P "${CMAKE_CURRENT_SOURCE_DIR}/tests/house_factors/cli.cmake")
     if(MCR_BUILD_RECONSTRUCT)
         find_package(Python3 3.10 COMPONENTS Interpreter REQUIRED)
         add_test(NAME png_reconstruct_e2e COMMAND "${Python3_EXECUTABLE}"

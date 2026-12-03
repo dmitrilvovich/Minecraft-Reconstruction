@@ -16,16 +16,16 @@ jobs:
       - name: Configure focused development checks
         run: cmake -S . -B build/focused -G Ninja -DCMAKE_BUILD_TYPE=Release -DMCR_ENABLE_PYTHON_ORACLE=OFF
       - name: Build focused targets
-        run: cmake --build build/focused --parallel 2 --target mcr_house_search house_search_tests a2_geometry_tests a2_inference_tests geometry_tests a1_geometry_tests constraint_tests a1_constraint_tests inference_tests adversarial_tests
+        run: cmake --build build/focused --parallel 2 --target mcr_house_search house_search_tests house_factor_tests a2_geometry_tests a2_inference_tests geometry_tests a1_geometry_tests constraint_tests a1_constraint_tests inference_tests adversarial_tests
       - name: Run focused A2 checks and A0/A1 regressions
-        run: ctest --test-dir build/focused --output-on-failure -R '^(house_search_tests|a2_geometry_tests|a2_inference_tests|geometry_tests|a1_geometry_tests|constraint_tests|a1_constraint_tests|inference_tests|adversarial_tests)$'
+        run: ctest --test-dir build/focused --output-on-failure -R '^(house_factor_cli|house_factor_tests|house_search_tests|a2_geometry_tests|a2_inference_tests|geometry_tests|a1_geometry_tests|constraint_tests|a1_constraint_tests|inference_tests|adversarial_tests)$'
   native-windows:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
       - run: cmake -S . -B build/house -DMCR_BUILD_RECONSTRUCT=OFF -DMCR_ENABLE_PYTHON_ORACLE=OFF
-      - run: cmake --build build/house --config Release --target mcr_house_search house_search_tests
-      - run: ctest --test-dir build/house -C Release --output-on-failure -R '^house_search_tests$'
+      - run: cmake --build build/house --config Release --target mcr_house_search house_search_tests house_factor_tests
+      - run: ctest --test-dir build/house -C Release --output-on-failure -R '^(house_search_tests|house_factor_tests|house_factor_cli)$'
   portable-house:
     runs-on: ubuntu-24.04
     steps:
