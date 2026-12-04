@@ -59,7 +59,7 @@ void configured_cases(){
         check(south.spec.yaw==180 && south.forward==Vector3{0,0,-1});
     }
     SingleImageConfig cfg;cfg.board.camera=spec;cfg.excluded_rectangles={{2,3,26,15}};
-    auto none=scoring_region(cfg);check(std::ranges::count(none,1)==0);
+    auto none=scoring_region(cfg);check(std::count(none.begin(),none.end(),1)==0);
     ProjectedCell layer;layer.eligible.assign(26*15,1);std::vector<Rgb8> plate(31*21),different(31*21,{255,255,255});
     auto factors=compile_image(spec.window,{&layer,1},plate,different,none);
     auto answer=search(factors.problem(),{all_states});check(answer.best_cost==0&&answer.optimal_scene_count=="13");
