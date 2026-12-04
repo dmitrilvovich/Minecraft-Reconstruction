@@ -54,9 +54,9 @@ Structure export_structure(const Reconstruction& rec,std::string_view expected,E
         if(mode==ExportMode::supported&&!std::has_single_bit(unsigned(r.supported_masks->at(i))))continue;
         included.push_back(i);palette.insert(r.witness[i]);s.air+=r.witness[i]==0;
     }
-    std::size_t volume=1;
-    for(int j=0;j<3;++j){auto d=std::int64_t(hi[j])-s.origin[j]+1;require(d<=INT_MAX&&std::uint64_t(d)<=cells.size()/volume,"invalid board extents");s.size[j]=int(d);volume*=std::size_t(d);}
-    require(volume==cells.size(),"sparse board");s.listed=included.size();
+    // The template bounds enclose the ledger. Unlisted positions are never emitted, even in a witness.
+    for(int j=0;j<3;++j){auto d=std::int64_t(hi[j])-s.origin[j]+1;require(d<=INT_MAX,"unrepresentable structure extent");s.size[j]=int(d);}
+    s.listed=included.size();
     Nbt n;n.tag(10,"");n.tag(3,"DataVersion");n.integer(5023);n.xyz("size",s.size);
     n.list("palette",10,unsigned(palette.size()));for(auto id:palette)n.state(names[id]);
     n.list("blocks",10,unsigned(s.listed));for(auto i:included){CellPos xyz=cells[i];for(int j=0;j<3;++j)xyz[j]-=s.origin[j];n.xyz("pos",xyz);

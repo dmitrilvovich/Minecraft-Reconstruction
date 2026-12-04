@@ -2,12 +2,13 @@
 #include "format.hpp"
 namespace mcr::house::host {
 void export_pack(const fs::path& root,const std::vector<Selected>& selected,const O& inv,
-                 const std::string& seal_id,const std::string& board_hash,const std::string& ledger_hash){
+                 const std::string& seal_id,const std::string& board_hash,const std::string& ledger_hash,bool general){
     need(!selected.empty(),"no certified target selected for export");Files pack,sidecars;
-    pack["pack.mcmeta"]=bytes_of(text(J(O{{"pack",J(O{{"description",J("MCR certified house reconstructions (Java 26.3)")},
+    pack["pack.mcmeta"]=bytes_of(text(J(O{{"pack",J(O{{"description",J(general?"MCR certified reconstruction (Java 26.3)":"MCR certified house reconstructions (Java 26.3)")},
         {"min_format",array(std::array{121,0})},{"max_format",array(std::array{121,0})}})}})));
-    for(auto& selected_target:selected){auto& [rec,key,target,profile,method,result_sha,trace_sha]=selected_target;
-        auto name=target=="a"?std::string("open"):std::string("filled");need(target=="a"||target=="b","unknown target role");
+    for(auto& selected_target:selected){auto& [rec,key,target,profile,method,result_sha,trace_sha,original_file]=selected_target;
+        need(general?target=="scene":(target=="a"||target=="b"),"unknown target role");
+        std::string name=general?"scene":(target=="a"?"open":"filled");
         need(inv.at(key+"/results.json")==J(result_sha)&&inv.at(key+"/traces.json")==J(trace_sha),"sealed result/trace identity mismatch");
         // Match the actual serialized unrestricted result and ordered trace back to the live solve.
         // A valid inventory for another run is not sufficient authority to export this witness.
@@ -15,9 +16,10 @@ void export_pack(const fs::path& root,const std::vector<Selected>& selected,cons
         auto results=source(tree/key/"results.json"),traces=source(tree/key/"traces.json");
         need(sha(results)==result_sha&&sha(traces)==trace_sha&&detail::json(results).get("all")==detail::json(format::result_text(rec.result()))&&
              detail::json(traces).get("all")==detail::json(format::trace_text(rec.result())),"sealed unrestricted result differs from live solve");
-        auto input=inv.at("originals/"+target+".png").get<std::string>();
+        auto input=inv.at("originals/"+original_file).get<std::string>();
         auto objective=inv.at(key+"/objective.mcrf").get<std::string>();
-        auto expected=sha(board_hash+"\n"+ledger_hash+"\n"+key+"\n"+input+"\n"+objective);
+        auto expected=result_identity(board_hash,ledger_hash,key,input,objective,
+            general?inv.at("configuration.json").get<std::string>():"");
         const auto& r=rec.result();O templates;Structure s;
         for(auto mode:{ExportMode::supported,ExportMode::witness}){
             auto kind=mode==ExportMode::supported?"supported":"witness";s=export_structure(rec,expected,mode);
@@ -38,7 +40,7 @@ void export_pack(const fs::path& root,const std::vector<Selected>& selected,cons
             {"input_sha256",J(input)},{"objective_sha256",J(objective)},{"objective_identity",J(expected)},{"state_ledger",array(rec.ledger())},
             {"templates",J(templates)},{"joint_boxes",J(boxes)},{"cells",J(cells)}})));
     }
-    sidecars["mcr-house-reconstruction-26.3.zip"]=stored_zip(pack);
+    sidecars[general?"mcr-reconstruction-26.3.zip":"mcr-house-reconstruction-26.3.zip"]=stored_zip(pack);
     need(fs::create_directory(root),"choose a new export directory");for(auto& [n,b]:sidecars)write(root/n,b);
 }
 }

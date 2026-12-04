@@ -40,15 +40,18 @@ std::size_t ImageWindow::pixel_count() const {
 }
 
 ImageFactors compile_image(ImageWindow w,std::span<const ProjectedCell> cells,
-                           std::span<const Rgb8> background,std::span<const Rgb8> target) {
+                           std::span<const Rgb8> background,std::span<const Rgb8> target,
+                           std::span<const std::uint8_t> selection) {
     const auto area=w.pixel_count(), crop=std::size_t(w.crop_width)*w.crop_height;
-    if (background.size()!=area || target.size()!=area || cells.empty() ||
+    if ((!selection.empty() && selection.size()!=area) || background.size()!=area || target.size()!=area || cells.empty() ||
         cells.size()>std::size_t(std::numeric_limits<int>::max()/states))
         throw std::invalid_argument("incompatible image or cell dimensions");
 
     ImageFactors out{};
     out.cells=static_cast<int>(cells.size());
     out.crop_eligible.assign(crop,1);
+    if (!selection.empty()) for (std::size_t p=0;p<crop;++p)
+        out.crop_eligible[p]=selection[(w.y+p/w.crop_width)*w.width+w.x+p%w.crop_width]!=0;
     for (const auto& cell:cells) {
         if (cell.eligible.size()!=crop) throw std::invalid_argument("cell mask dimensions");
         for (std::size_t p=0;p<crop;++p) out.crop_eligible[p]&=(cell.eligible[p]!=0);
@@ -69,12 +72,13 @@ ImageFactors compile_image(ImageWindow w,std::span<const ProjectedCell> cells,
         }
     }
 
-    // Outside the crop and on eligible ownerless rays the background cost is constant.
-    // Excluded crop pixels never enter the objective. Active rays may still see the background.
+    // On selected ownerless rays the measured background cost is constant.
+    // The enclosed house profile also selects the background outside its working crop.
     std::map<Owners,Group> buckets; // lexicographic Python tuple order, including shorter prefixes first
     Owners key;
     for (std::size_t y=0;y<w.height;++y) for (std::size_t x=0;x<w.width;++x) {
         const auto i=y*w.width+x;
+        if (!selection.empty() && !selection[i]) continue;
         if (x<w.x || x>=w.x+w.crop_width || y<w.y || y>=w.y+w.crop_height) {
             out.constant+=loss(background[i],target[i]); continue;
         }

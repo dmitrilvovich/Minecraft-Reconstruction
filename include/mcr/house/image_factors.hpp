@@ -23,13 +23,14 @@ struct ImageFactors {
     int cells;
     Score constant{};
     std::vector<Group> groups;
-    std::vector<std::uint8_t> crop_eligible; // exact intersection (0 or 1); outside is always eligible
+    std::vector<std::uint8_t> crop_eligible; // exact intersection (0 or 1); outside follows the optional viewport selection
     std::size_t active_pixels{};
     Problem problem() const { return Problem(cells,constant,groups); }
 };
 
 // No file access, renderer, search domains, true scene or paired observation.
 ImageFactors compile_image(ImageWindow window, std::span<const ProjectedCell> cells,
-                           std::span<const Rgb8> background, std::span<const Rgb8> target);
+                           std::span<const Rgb8> background, std::span<const Rgb8> target,
+                           std::span<const std::uint8_t> selection={}); // empty = whole viewport
 
 } // namespace mcr::house

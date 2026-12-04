@@ -21,8 +21,12 @@ std::string seal(const fs::path& tree,const fs::path& external);
 O verify(const fs::path& tree,const fs::path& external,std::string_view digest);
 struct Selected {
     Reconstruction rec;
-    std::string key,target,profile,sampler,result_sha,trace_sha;
+    std::string key,target,profile,sampler,result_sha,trace_sha,original_file;
 };
+inline std::string result_identity(const std::string& board,const std::string& ledger,const std::string& key,
+                                   const std::string& input,const std::string& objective,const std::string& config){
+    return sha(board+"\n"+ledger+"\n"+key+"\n"+input+"\n"+objective+(config.empty()?"":"\n"+config));
+}
 void export_pack(const fs::path& root,const std::vector<Selected>& selected,const O& inventory,
-                 const std::string& seal_id,const std::string& board_hash,const std::string& ledger_hash);
+                 const std::string& seal_id,const std::string& board_hash,const std::string& ledger_hash,bool general=false);
 }

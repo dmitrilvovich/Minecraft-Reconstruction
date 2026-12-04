@@ -66,7 +66,7 @@ std::vector<ProjectedCell> project_layers(const Camera& cam,std::span<const Cell
         dirs[f]=true;
     }
     const auto& s=cam.spec;const auto& w=s.window;
-    const bool south=s.eye==Vector3{.5,81.5,4}&&s.yaw==180&&s.pitch==0&&s.vertical_fov==90&&w.x==192&&w.y==112;
+    const bool south=s.eye==Vector3{.5,81.5,4}&&s.yaw==180&&s.pitch==0&&s.vertical_fov==90&&w.width==640&&w.height==480;
     std::vector<ProjectedCell> layers;layers.reserve(geometry.size());
     for(const auto& c:geometry){
         auto& layer=layers.emplace_back();layer.eligible.assign(w.crop_width*w.crop_height,1);layer.samples.resize(c.pixels.size());

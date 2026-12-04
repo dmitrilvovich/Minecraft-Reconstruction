@@ -1,6 +1,6 @@
 # Reconstruction engine
 
-`mcr_house_native` is the production command. It takes a Java 26.3 capture ZIP, the matching game assets and a frozen capture protocol, reconstructs one observation, and exports the certified result into Minecraft. It needs a C++23 toolchain to build and no Python or Java to run. [Published data pack and independently checked results](../results/cxx23-house-native/) · [capture instructions](../apps/house_opening/CAPTURE.md) · [historical research and reproduction](history.md).
+`mcr_house_native` is the production command. It takes a Java 26.3 capture ZIP, the matching game assets and a [general single-image configuration](single-image.md) or the frozen house protocol, reconstructs one observation, and exports the certified result into Minecraft. It needs a C++23 toolchain to build and no Python or Java to run. [Published data pack and independently checked results](../results/cxx23-house-native/) · [capture instructions](../apps/house_opening/CAPTURE.md) · [historical research and reproduction](history.md).
 
 ## Build and run
 
@@ -50,6 +50,6 @@ The runtime card and freeze remain in `apps/house_opening/`, the board in `apps/
 
 ## What an export establishes
 
-The active profile assumes the published 640×480 camera and 150 candidate cells, each admitting all 13 legal states. Three directions are south/east/down; four adds up. North and west remain unsupported. The mask is determined by possible geometry and directions. The objective is the eligible-pixel integer twice-Huber RGB loss with coherent variants. Individual searches retain their 30,000-node / 90-second budgets. An unresolved search retains its frontier; no unresolved unrestricted result is exported as certified.
+The frozen house profile assumes the published 640×480 camera and 150 candidate cells, each admitting all 13 legal states. Three directions are south/east/down; four adds up. North and west remain unsupported. The mask is determined by possible geometry and directions. The objective is the eligible-pixel integer twice-Huber RGB loss with coherent variants. Individual searches retain their 30,000-node / 90-second budgets. An unresolved search retains its frontier; no unresolved unrestricted result is exported as certified.
 
 Supported-only places a state, including explicit air, only if it is fixed in every joint optimum. A complete witness places the solver's selected optimum, including choices the image does not distinguish. Neither mode fills from the generating house. A solver certificate and an independent verification report are different artifacts. The genuine trials' **PARTIAL** appearance grades still apply; exact optimization does not establish a perfect color model.

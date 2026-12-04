@@ -32,7 +32,9 @@ struct GeometryPixel {
 };
 struct CellGeometry {CellPos pos; std::vector<GeometryPixel> pixels;};
 struct Camera {
-    explicit Camera(CameraSpec);
+    enum class Coverage { enclosed, clipped };
+    explicit Camera(CameraSpec, Coverage = Coverage::enclosed);
+    Coverage coverage;
     CameraSpec spec;
     Vector3 forward,right,down,horizon;
     double focal;
@@ -54,7 +56,7 @@ struct Catalog {
 using AssetBytes=std::map<std::string,std::vector<std::uint8_t>>;
 Catalog prepare_catalog(std::string_view lock_json,const AssetBytes&);
 std::vector<std::string> locked_asset_names(std::string_view lock_json);
-std::vector<Rgb8> decode_frame(std::span<const std::uint8_t> png); // opaque 640x480 RGB(A)8, not a capture-provenance check
+std::vector<Rgb8> decode_frame(std::span<const std::uint8_t> png,unsigned width=640,unsigned height=480); // opaque RGB(A)8, not a capture-provenance check
 // Geometry must come from this camera. Eligibility is local to each candidate here;
 // Stage 2 intersects those masks before the image objective is built.
 std::vector<ProjectedCell> project_layers(const Camera&,std::span<const CellGeometry>,

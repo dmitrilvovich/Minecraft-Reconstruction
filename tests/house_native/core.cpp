@@ -42,6 +42,50 @@ void capture_cases(){
     big(id-4,unsigned(length));big(id+4+length,lodepng_crc32(bad.data()+id,length+4));rejects([&]{capture_png(bad);}); // valid CRC but extra deflate byte
     black[0]=7;f["empty_end.png"]=png(black,640,480,true);rejects([&]{intake(stored_zip(f));});
 }
+void configured_cases(){
+    // A box straddles the eye plane but not the eye. Compare clipped sparse indices
+    // against all physical center rays, including absolute offset and a non-square stride.
+    CameraSpec spec{{-.1,.5,.6},0,0,120,{31,21,2,3,26,15}};
+    Camera cam(spec,Camera::Coverage::clipped);CellPos at{0,0,0};auto cell=cam.project(at);
+    std::vector<unsigned> expected;
+    for(int y=3;y<18;++y)for(int x=2;x<28;++x)
+        if(cam.intersect(cam.ray(x,y),at,cube).face>=0)expected.push_back((y-3)*26+x-2);
+    check(!expected.empty()&&expected.size()==cell.pixels.size());
+    for(std::size_t i=0;i<expected.size();++i)check(expected[i]==cell.pixels[i].pixel);
+    check(cam.project({0,0,-2}).pixels.empty()&&cam.project({100,0,2}).pixels.empty());
+    rejects([&]{cam.project({-1,0,0});});
+    for(double yaw:{-180.,180.,540.}){
+        auto wrapped=spec;wrapped.yaw=yaw;Camera south(wrapped,Camera::Coverage::clipped);
+        check(south.spec.yaw==180 && south.forward==Vector3{0,0,-1});
+    }
+    SingleImageConfig cfg;cfg.board.camera=spec;cfg.excluded_rectangles={{2,3,26,15}};
+    auto none=scoring_region(cfg);check(std::ranges::count(none,1)==0);
+    ProjectedCell layer;layer.eligible.assign(26*15,1);std::vector<Rgb8> plate(31*21),different(31*21,{255,255,255});
+    auto factors=compile_image(spec.window,{&layer,1},plate,different,none);
+    auto answer=search(factors.problem(),{all_states});check(answer.best_cost==0&&answer.optimal_scene_count=="13");
+    cfg.excluded_rectangles={{30,1,2,1}};rejects([&]{scoring_region(cfg);});
+    rejects([&]{read_single_config(R"({"schema":"mcr.single-image.v1","truth":[3]})");});
+    rejects([]{read_board(R"({"viewport":[2,2],"eye":[0,0,3],"yaw":180,"pitch":0,"vertical_fov":90,"volume":{"origin":[2147483647,0,0],"size":[2,1,1]}})");});
+    // Owner 255 must differ from an excluded pixel and an ownerless pixel.
+    std::vector<ProjectedCell> layers(255);std::vector<CellGeometry> geo(255);Box world(255),variants(255);
+    for(auto& l:layers)l.eligible={1,1,1};
+    auto& sample=layers.back().samples.emplace_back();sample.pixel=0;sample.depth[0]=1;sample.rgb[1]={1,2,3};
+    auto& pixel=geo.back().pixels.emplace_back();pixel.pixel=0;pixel.shapes[0].face=0;world.back()=1;
+    auto raster=draw({3,1,0,0,3,1},geo,layers,Bytes{1,0,1},world,variants,std::vector<Rgb8>(3));
+    check(raster.owner==std::vector<std::uint32_t>{255,UINT32_MAX,0});
+}
+void configured_intake(){
+    CaptureRoles roles{};roles.background="Plate.1.PNG";roles.target="scene.png";roles.controls[0]=OakPair{"empty.png","oak.png"};
+    auto frame=png(Bytes(3*5*3),5,3,true);auto control=png(Bytes(640*480*3),640,480,true);
+    Files files{{roles.background,frame},{roles.target,frame},{"empty.png",control},{"oak.png",control}};
+    auto archive=stored_zip(files);check(intake_single(archive,roles,5,3).originals==files);
+    rejects([&]{intake_single(archive,roles,3,5);});auto dup=roles;dup.target="plate.1.png";rejects([&]{intake_single(archive,dup,5,3);});
+    for(auto bad:{"../x.png","CON.test.png"}){auto r=roles;r.target=bad;auto f=files;f.erase(roles.target);f[bad]=frame;
+        rejects([&]{intake_single(stored_zip(f),r,5,3);});}
+    auto missing=files;missing.erase("oak.png");rejects([&]{intake_single(stored_zip(missing),roles,5,3);});
+    roles.target_repeat="repeat.png";files[*roles.target_repeat]=png(Bytes(45,1),5,3,true);
+    rejects([&]{intake_single(stored_zip(files),roles,5,3);});
+}
 void export_cases(){
     Edge e{0,all_states-1,{}};e.cost.fill(5);std::vector<Group> groups{{0,{e}}};
     Problem p(2,0,groups);Ledger ledger{"air","oak_planks","oak_slab[type=bottom,waterlogged=false]","oak_slab[type=top,waterlogged=false]",
@@ -59,4 +103,4 @@ void export_cases(){
     auto restricted=solve({1,1},{});check(restricted.result().certified);rejects([&]{export_structure(restricted,restricted.identity(),ExportMode::witness);});
 }
 }
-int main(){try{capture_cases();export_cases();std::cout<<"capture and export checks passed\n";}catch(const std::exception& e){std::cerr<<e.what()<<'\n';return 1;}}
+int main(){try{capture_cases();configured_intake();configured_cases();export_cases();std::cout<<"capture and export checks passed\n";}catch(const std::exception& e){std::cerr<<e.what()<<'\n';return 1;}}

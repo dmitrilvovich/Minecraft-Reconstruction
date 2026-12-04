@@ -11,12 +11,17 @@ constexpr double eps=1e-9;
 constexpr std::array<int,3> low_face{3,5,1},high_face{2,4,0};
 double dot(const Vector3& a,const Vector3& b){return a[0]*b[0]+a[1]*b[1]+a[2]*b[2];}
 }
-Camera::Camera(CameraSpec s):spec(s) {
+Camera::Camera(CameraSpec s,Coverage c):coverage(c),spec(s) {
     const auto w=s.window;w.pixel_count();
-    if(w.width!=640 || w.height!=480 || w.crop_width!=256 || w.crop_height!=256)
-        throw std::invalid_argument("expected enclosed 256-square in 640x480");
+    if(w.width>std::numeric_limits<int>::max() || w.height>std::numeric_limits<int>::max() ||
+       !(s.vertical_fov>0 && s.vertical_fov<180) || !(s.pitch>=-90 && s.pitch<=90))
+        throw std::invalid_argument("invalid raster size, pitch or vertical FOV");
     constexpr double rad=std::numbers::pi/180.;
-    const double y=s.yaw*rad,p=s.pitch*rad;
+    if(coverage==Coverage::clipped){
+        spec.yaw=std::remainder(spec.yaw,360.);
+        if(spec.yaw==-180.)spec.yaw=180.; // equivalent headings select the same south sampling convention
+    }
+    const double y=spec.yaw*rad,p=s.pitch*rad;
     focal=w.height/(2*std::tan(s.vertical_fov*rad/2));
     if(!std::isfinite(y)||!std::isfinite(p)||!std::isfinite(focal)||focal<=0 ||
        !std::all_of(s.eye.begin(),s.eye.end(),[](double v){return std::isfinite(v);}))
@@ -66,22 +71,35 @@ std::uint8_t GeometryPixel::reason(const Directions& supported) const {
 }
 CellGeometry Camera::project(const CellPos& c) const {
     const auto w=spec.window; const int rx=int(w.x),ry=int(w.y);
-    double l=rx+256,t=ry+256,b=ry,r=rx;
+    const int ex=int(w.x+w.crop_width),ey=int(w.y+w.crop_height);
+    const bool clipped=coverage==Coverage::clipped;
+    CellGeometry out{c,{}};
+    bool eye_in_box=true;
+    for(int i=0;i<3;++i)eye_in_box &= spec.eye[i]>=c[i]-eps && spec.eye[i]<=double(c[i])+1+eps;
+    if(eye_in_box)throw std::invalid_argument("camera inside/on candidate cell");
+    double l=ex,t=ey,r=rx,b=ry;int front=0;
     for(int corner=0;corner<8;++corner) {
         Vector3 q;for(int i=0;i<3;++i) q[i]=double(c[i])+((corner>>i)&1)-spec.eye[i];
-        const double z=dot(matrix[2],q);if(z<=eps) throw std::invalid_argument("camera intersects/behind candidate");
+        const double z=dot(matrix[2],q);
+        if(z<=eps){if(!clipped)throw std::invalid_argument("camera intersects/behind candidate");continue;}
+        ++front;
         const double x=dot(matrix[0],q)/z,y=dot(matrix[1],q)/z;
+        if(!std::isfinite(x)||!std::isfinite(y))throw std::invalid_argument("nonfinite screen projection");
         l=std::min(l,x);r=std::max(r,x);t=std::min(t,y);b=std::max(b,y);
     }
-    if(l<rx-eps||r>rx+256+eps||t<ry-eps||b>ry+256+eps)
+    if(!front)return out;
+    if(!clipped&&(l<rx-eps||r>ex+eps||t<ry-eps||b>ey+eps))
         throw std::invalid_argument("candidate silhouette leaves working rectangle");
-    CellGeometry out{c,{}};
-    // A convex box entirely in front of the eye projects inside its eight screen corners.
-    // Include a spare border on both sides; classification still uses the physical ray test.
-    for(int y=std::max(ry,int(std::floor(t))-1);y<std::min(ry+256,int(std::ceil(b))+1);++y)
-        for(int x=std::max(rx,int(std::floor(l))-1);x<std::min(rx+256,int(std::ceil(r))+1);++x) {
+    // A box crossing the camera plane has no finite projected corner hull. Ray-test
+    // the whole observation window in this case. Completely off-screen cells stay free.
+    if(front<8){l=rx;r=ex;t=ry;b=ey;}
+    auto bound=[](double x,int lo,int hi){return int(std::clamp(x,double(lo),double(hi)));};
+    const int x0=bound(std::floor(l)-1,rx,ex), x1=bound(std::ceil(r)+1,rx,ex);
+    const int y0=bound(std::floor(t)-1,ry,ey), y1=bound(std::ceil(b)+1,ry,ey);
+    for(int y=y0;y<y1;++y)
+        for(int x=x0;x<x1;++x) {
             const auto v=ray(x,y);auto full=intersect(v,c,cube);if(full.face<0) continue;
-            GeometryPixel p{static_cast<std::uint32_t>((y-ry)*256+x-rx),
+            GeometryPixel p{static_cast<std::uint32_t>(std::uint32_t(y-ry)*w.crop_width+std::uint32_t(x-rx)),
                             {full,intersect(v,c,bottom_slab),intersect(v,c,top_slab)}};
             for(const auto& h:p.shapes) if(h.face>=0 && (h.entry<full.entry-eps || h.exit>full.exit+eps))
                 throw std::invalid_argument("shape escapes cell");

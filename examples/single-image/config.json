@@ -1,0 +1,18 @@
+{
+  "schema": "mcr.single-image.v1",
+  "asset_lock": "../../apps/vanilla_face/asset-lock.json",
+  "board": {
+    "viewport": [154, 110],
+    "eye": [-0.2, 10.2, 7.7],
+    "yaw": 149, "pitch": 20, "vertical_fov": 67,
+    "volume": {"origin": [-5, 7, 1], "size": [2, 1, 1]}
+  },
+  "capture": {
+    "background": "plate.png", "target": "snapshot.png",
+    "controls": {
+      "south": {"empty": "s0.png", "oak": "s1.png"},
+      "up": {"empty": "u0.png", "oak": "u1.png"}
+    }
+  },
+  "sampler": "footprint"
+}

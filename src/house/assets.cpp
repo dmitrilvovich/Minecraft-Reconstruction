@@ -100,8 +100,8 @@ FaceRecipe recipe(int face,int rot,const Json& el,const Object& slots,Shape shap
 std::vector<std::string> locked_asset_names(std::string_view text){
     std::vector<std::string> out;for(auto& [k,v]:lock(text))out.push_back(k);return out;
 }
-std::vector<Rgb8> decode_frame(std::span<const std::uint8_t> png){
-    const auto data=rgba(png,640,480,true);std::vector<Rgb8> out(data.size()/4);
+std::vector<Rgb8> decode_frame(std::span<const std::uint8_t> png,unsigned width,unsigned height){
+    const auto data=rgba(png,width,height,true);std::vector<Rgb8> out(data.size()/4);
     for(std::size_t i=0;i<out.size();++i)std::copy_n(data.begin()+4*i,3,out[i].begin());
     return out;
 }
